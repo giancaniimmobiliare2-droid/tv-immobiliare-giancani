@@ -6,6 +6,9 @@
   <title>📱 DIRETTA VENDITORI 9:16 — Vista Mobile Verticale | Immobiliare Giancani</title>
   <script src="diretta_live_project/assets_antonio_fullbody.js" defer></script>
   <script src="antonio_fluid_engine.js" defer></script>
+  <script src="vendor_d3.min.js" defer></script>
+  <script src="vendor_topojson.min.js" defer></script>
+  <script src="world_countries_110m.js" defer></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
@@ -479,7 +482,150 @@
       white-space: nowrap;
     }
 
-    /* 🕴️ ANTONIO FIGURA INTERA (IN PRIMO PIANO AL CENTRO IN BENVENUTO -> CO-HOST IN BASSO A DESTRA) */
+    /* 🌍 MAPPAMONDO 3D METÀ SCHERMO SUPERIORE CON BANDIERINE AGENZIA (9:16) */
+    .world-stage-wrap {
+      display: none;
+      position: fixed;
+      top: 74px;
+      left: 0;
+      right: 0;
+      height: 44dvh;
+      z-index: 22;
+      padding: 4px 10px 6px;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      background: radial-gradient(circle at 38% 54%, rgba(14, 165, 233, 0.22), rgba(4, 8, 20, 0) 74%);
+    }
+    body.mode-welcome .world-stage-wrap { display: flex; }
+
+    .world-stage-header {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+    .world-badge-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2.5px 10px;
+      border-radius: 999px;
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: 0.55px;
+      color: #fef08a;
+      background: linear-gradient(90deg, rgba(245, 158, 11, 0.28), rgba(14, 165, 233, 0.22));
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      text-transform: uppercase;
+    }
+    .world-hero-headline {
+      font-family: var(--font-head);
+      font-size: clamp(12px, 3.3vw, 15px);
+      font-weight: 900;
+      line-height: 1.12;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #ffffff 0%, #fde047 55%, #7dd3fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.95));
+      max-width: 98%;
+    }
+    .world-svg-holder {
+      flex: 1;
+      min-height: 0;
+      width: 100%;
+      padding-right: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #world-globe-svg {
+      width: 100%;
+      height: 100%;
+      max-height: calc(44dvh - 76px);
+      max-width: min(74vw, 330px);
+      cursor: grab;
+      filter: drop-shadow(0 0 22px rgba(56, 189, 248, 0.36));
+    }
+    .globe-country-land { stroke: rgba(100, 116, 139, 0.45); stroke-width: 0.45; }
+    .globe-country-active { stroke: #fef08a; stroke-width: 1.1; cursor: pointer; }
+    .globe-flight-arc {
+      fill: none;
+      stroke: #facc15;
+      stroke-width: 1.35;
+      stroke-opacity: 0.74;
+      stroke-dasharray: 5 5;
+      animation: globeArcDash 2.2s linear infinite;
+      pointer-events: none;
+    }
+    @keyframes globeArcDash { to { stroke-dashoffset: -40; } }
+    .globe-pulse-ring {
+      fill: none;
+      stroke: #fde047;
+      stroke-width: 1.4;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: globePinPulse 2.2s ease-out infinite;
+      pointer-events: none;
+    }
+    @keyframes globePinPulse {
+      0%   { transform: scale(0.9); opacity: 0.95; }
+      75%  { transform: scale(2.5); opacity: 0; }
+      100% { transform: scale(2.5); opacity: 0; }
+    }
+    .agency-flag-pin.is-spotlight .flag-cloth {
+      stroke: #ffffff;
+      stroke-width: 1.8;
+      filter: drop-shadow(0 0 7px rgba(250, 204, 21, 0.95));
+    }
+    .world-stage-footer {
+      width: 100%;
+      padding-right: 102px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .world-live-spotlight {
+      flex: 1;
+      min-width: 0;
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      border-radius: 999px;
+      padding: 4.5px 9px;
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.88), rgba(30, 41, 59, 0.68));
+      color: #f8fafc;
+      font-size: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .world-live-spotlight .spot-flag { font-size: 12px; flex-shrink: 0; }
+    .world-live-spotlight .spot-text { overflow: hidden; text-overflow: ellipsis; }
+    .world-explore-btn, .subdoc-cta-pill {
+      border: none;
+      border-radius: 999px;
+      padding: 5px 10px;
+      font-family: var(--font-head);
+      font-size: 9.8px;
+      font-weight: 800;
+      color: #050814;
+      background: linear-gradient(135deg, var(--accent-warm), #f59e0b);
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* 🕴️ ANTONIO FIGURA INTERA (ACCANTO AL MONDO IN BENVENUTO -> CO-HOST IN BASSO A DESTRA) */
     #seller-antonio-stage {
       position: fixed;
       bottom: 58px;
@@ -494,41 +640,46 @@
     }
 
     body.mode-welcome #seller-antonio-stage {
-      top: 84px;
+      top: calc(74px + 13dvh);
       bottom: auto;
-      right: auto;
-      left: 50%;
-      transform: translateX(-50%);
-      height: clamp(154px, 20vh, 176px);
+      right: 2px;
+      left: auto;
+      transform: none;
+      height: clamp(190px, 31dvh, 260px);
       z-index: 48;
       filter: drop-shadow(0 14px 30px rgba(0, 0, 0, 0.85));
     }
     body.mode-welcome .v-main-shell {
-      top: calc(84px + clamp(154px, 20vh, 176px));
+      top: calc(74px + 44dvh);
+      bottom: 58px;
     }
     body.mode-welcome .seller-feature-panel {
-      padding: 8px 9px 10px;
-      gap: 6px;
+      padding: 7px 9px 9px;
+      gap: 5px;
+      scrollbar-width: none;
     }
+    body.mode-welcome .seller-feature-panel::-webkit-scrollbar { display: none; }
     body.mode-welcome .panel-headline {
-      font-size: clamp(15px, 4.1vw, 18px);
+      font-size: clamp(14px, 3.8vw, 17px);
     }
     body.mode-welcome .live-speech-banner {
       margin-right: 0;
-      max-height: 46px;
-      padding: 5px 9px;
-      font-size: 10.5px;
+      max-height: 40px;
+      padding: 4.5px 9px;
+      font-size: 10px;
+      scrollbar-width: none;
     }
+    body.mode-welcome .live-speech-banner::-webkit-scrollbar { display: none; }
 
     .welcome-stage {
       display: none;
       flex-direction: column;
-      gap: 6px;
+      gap: 5px;
     }
     .welcome-stage.visible { display: flex; }
     .welcome-intro-text {
-      font-size: 11px;
-      line-height: 1.35;
+      font-size: 10.6px;
+      line-height: 1.32;
       color: #e2e8f0;
     }
     .welcome-question-badge {
@@ -536,29 +687,29 @@
       align-items: center;
       gap: 5px;
       align-self: flex-start;
-      padding: 3.5px 9px;
+      padding: 3px 8px;
       border-radius: 999px;
-      font-size: 10px;
+      font-size: 9.5px;
       font-weight: 800;
       color: #fef08a;
       background: linear-gradient(90deg, rgba(250, 204, 21, 0.24), rgba(250, 204, 21, 0.06));
     }
     .welcome-choices-grid {
-      display: flex;
-      flex-direction: column;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
       gap: 6px;
     }
     .welcome-choice-card {
       border: none;
       text-align: left;
       cursor: pointer;
-      padding: 8px 11px;
-      border-radius: 13px;
+      padding: 7px 8px;
+      border-radius: 12px;
       color: #fff;
       display: flex;
       flex-direction: column;
       gap: 2px;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
     }
     .welcome-choice-card.servizi-path {
       background: linear-gradient(145deg, rgba(245, 158, 11, 0.34), rgba(15, 23, 42, 0.78));
@@ -567,26 +718,28 @@
       background: linear-gradient(145deg, rgba(14, 165, 233, 0.34), rgba(15, 23, 42, 0.78));
     }
     .wc-tag {
-      font-size: 9px;
+      font-size: 8.5px;
       font-weight: 900;
-      letter-spacing: 0.55px;
+      letter-spacing: 0.45px;
       text-transform: uppercase;
       color: var(--accent-warm);
     }
     .wc-title {
       font-family: var(--font-head);
-      font-size: 13.8px;
+      font-size: 12px;
       font-weight: 800;
-      line-height: 1.2;
+      line-height: 1.18;
       color: #ffffff;
     }
     .wc-desc {
-      font-size: 11px;
-      line-height: 1.35;
+      font-size: 9.8px;
+      line-height: 1.28;
       color: #e2e8f0;
     }
     .wc-cta {
-      font-size: 11px;
+      margin-top: auto;
+      padding-top: 2px;
+      font-size: 10px;
       font-weight: 900;
       color: #fde047;
     }
@@ -594,6 +747,98 @@
       width: 100%;
       height: 100%;
       display: block;
+    }
+
+    /* 🗂️ MODALE RETE 49 PORTALI MOBILE */
+    .world-portals-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 960;
+      background: rgba(3, 7, 18, 0.92);
+      backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 10px;
+    }
+    .world-portals-modal.visible { display: flex; }
+    .wp-modal-dialog {
+      width: 100%;
+      max-height: 90dvh;
+      background: linear-gradient(160deg, rgba(15, 23, 42, 0.98), rgba(8, 14, 30, 0.98));
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 18px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.9);
+    }
+    .wp-modal-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+    .wp-modal-head h2 { font-family: var(--font-head); font-size: 16px; color: #fff; }
+    .wp-modal-sub { font-size: 11px; color: #bae6fd; margin-top: 2px; }
+    .wp-close-btn {
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      padding: 6px 12px;
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 800;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .wp-toolbar { display: flex; flex-direction: column; gap: 6px; }
+    .wp-region-tabs { display: flex; gap: 5px; overflow-x: auto; scrollbar-width: none; }
+    .wp-filter-btn {
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      padding: 5px 10px;
+      font-size: 10.5px;
+      font-weight: 800;
+      color: #e2e8f0;
+      background: rgba(255, 255, 255, 0.08);
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .wp-filter-btn.active { background: var(--accent-warm); color: #050814; border-color: var(--accent-warm); }
+    .wp-map-link {
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 800;
+      color: #38bdf8;
+      text-decoration: none;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+    }
+    .wp-modal-grid { overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+    .wp-country-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 12px;
+      padding: 9px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .wp-country-card.highlighted { border-color: #facc15; background: rgba(250, 204, 21, 0.14); }
+    .wp-country-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-left: 7px; font-family: var(--font-head); font-size: 13px; font-weight: 800; color: #fff;
+    }
+    .wp-count-badge { font-size: 9.5px; padding: 2px 6px; border-radius: 999px; background: rgba(255,255,255,0.12); color: #fde047; }
+    .wp-portal-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding-top: 5px; border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .wp-portal-name { font-size: 11.2px; font-weight: 700; color: #f1f5f9; }
+    .wp-portal-meta { font-size: 9.5px; color: #94a3b8; }
+    .wp-status.ok { color: #34d399; font-weight: 700; }
+    .wp-status.rev { color: #fbbf24; font-weight: 700; }
+    .wp-portal-go {
+      font-size: 10px; font-weight: 800; color: #050814; background: #38bdf8;
+      padding: 4px 8px; border-radius: 999px; text-decoration: none; flex-shrink: 0;
     }
 
     /* Lightbox & Audio Unlock Pill */
@@ -691,26 +936,44 @@
     </div>
 
     <div class="v-mode-tabs">
-      <button type="button" class="mode-tab-btn active" id="tab-btn-benvenuto" onclick="switchSellerTab('benvenuto')">👋 Home</button>
+      <button type="button" class="mode-tab-btn active" id="tab-btn-benvenuto" onclick="switchSellerTab('benvenuto')">🌍 Mondo</button>
       <button type="button" class="mode-tab-btn" id="tab-btn-documenti" onclick="switchSellerTab('documenti')">📑 Documenti (7)</button>
       <button type="button" class="mode-tab-btn" id="tab-btn-servizi" onclick="switchSellerTab('servizi')">🏆 Servizi (7)</button>
       <button type="button" class="mode-tab-btn" id="tab-btn-checklist" onclick="switchSellerTab('checklist')">✅ Checklist</button>
     </div>
   </header>
 
+  <!-- 🌍 MAPPAMONDO 3D METÀ SCHERMO SUPERIORE CON BANDIERINE AGENZIA (9:16) -->
+  <section class="world-stage-wrap" id="world-stage-wrap" aria-label="Rete Portali Immobiliari nel Mondo">
+    <div class="world-stage-header">
+      <div class="world-badge-row">🌍 <strong id="world-stats-countries">38</strong> PAESI • <strong id="world-stats-portals">49</strong> PORTALI MONDIALI</div>
+      <h2 class="world-hero-headline" id="world-hero-headline">PRESENTIAMO IL TUO IMMOBILE NEI PORTALI IMMOBILIARI DI TUTTO IL MONDO</h2>
+    </div>
+    <div class="world-svg-holder">
+      <svg id="world-globe-svg" aria-label="Globo interattivo con bandierine Immobiliare Giancani"></svg>
+    </div>
+    <div class="world-stage-footer">
+      <button type="button" class="world-live-spotlight" id="world-live-spotlight" onclick="openPortalsModal('all')">
+        <span class="spot-flag">🇮🇹</span>
+        <span class="spot-text"><strong>Italia</strong> (5 portali): Immobiliare Giancani...</span>
+      </button>
+      <button type="button" class="world-explore-btn" id="btn-open-portals-explorer" onclick="openPortalsModal('all')">🗺️ 49 Portali</button>
+    </div>
+  </section>
+
   <!-- 🎯 PALCO VERTICALE PRINCIPALE -->
   <main class="v-main-shell">
     <div class="topic-strip" id="seller-topic-strip"></div>
 
     <section class="seller-feature-panel" id="seller-card-view">
-      <!-- 👋 SCHERMATA BENVENUTO MOBILE CON ANTONIO IN PRIMO PIANO AL CENTRO -->
+      <!-- 👋 SCHERMATA BENVENUTO MOBILE CON SALUTO ORARIO DINAMICO -->
       <div class="welcome-stage visible" id="seller-welcome-stage">
-        <div class="panel-kicker">👋 IMMOBILIARE GIANCANI • FAVARA (AG)</div>
-        <h1 class="panel-headline">Ciao! Sono Antonio Giancani. Vuoi vendere casa al meglio?</h1>
+        <div class="panel-kicker" id="welcome-greeting-kicker">☀️ BUONGIORNO DA IMMOBILIARE GIANCANI • FAVARA (AG)</div>
+        <h1 class="panel-headline" id="welcome-greeting-headline">Ciao! Sono Antonio Giancani. Portiamo la tua casa in tutto il mondo!</h1>
         <p class="welcome-intro-text">
-          Sede in Corso Vittorio Veneto 151 (Tel. 320 166 7156 • www.immobiliaregiancani.it). Pubblicità su portali italiani, europei e mondiali + partnership UniCredit SubitoCasa.
+          Sede in Corso Vittorio Veneto 151 (Tel. 320 166 7156): pubblicità su <strong>38 Paesi e 49 portali mondiali</strong> + social, Diretta TV 24H e UniCredit SubitoCasa.
         </p>
-        <div class="welcome-question-badge">🎙️ Cosa preferisci scoprire per primo?</div>
+        <div class="welcome-question-badge">🎙️ Scegli cosa scoprire per il tuo immobile:</div>
         <div class="welcome-choices-grid">
           <button type="button" class="welcome-choice-card servizi-path" id="btn-choice-servizi" onclick="chooseSellerPath('servizi')">
             <span class="wc-tag">SCELTA 1 • COSA FACCIAMO PER VOI</span>
@@ -791,6 +1054,24 @@
   <div class="doc-lightbox" id="doc-lightbox" onclick="chiudiZoomDocumento()">
     <button type="button" class="doc-lightbox-close" onclick="chiudiZoomDocumento()">✕ Chiudi</button>
     <img id="doc-lightbox-img" src="" alt="Anteprima ingrandita documento senza dati sensibili" onclick="event.stopPropagation()">
+  </div>
+
+  <!-- 🌍 MODALE RETE 49 PORTALI IN 38 PAESI NEL MONDO -->
+  <div class="world-portals-modal" id="world-portals-modal" onclick="closePortalsModal()">
+    <div class="wp-modal-dialog" onclick="event.stopPropagation()">
+      <div class="wp-modal-head">
+        <div>
+          <h2>🌍 Rete Portali nel Mondo — Immobiliare Giancani</h2>
+          <p class="wp-modal-sub" id="world-portals-modal-subtitle">38 Paesi collegati • 49 Portali immobiliari</p>
+        </div>
+        <button type="button" class="wp-close-btn" onclick="closePortalsModal()">✕ Chiudi</button>
+      </div>
+      <div class="wp-toolbar">
+        <div class="wp-region-tabs" id="world-portals-region-tabs"></div>
+        <a class="wp-map-link" href="https://www.immobiliaregiancani.it/mappa-mondiale-verticale.html" target="_blank" rel="noopener noreferrer">🧭 Apri Mappa 3D Verticale →</a>
+      </div>
+      <div class="wp-modal-grid" id="world-portals-modal-grid"></div>
+    </div>
   </div>
 
   <script>

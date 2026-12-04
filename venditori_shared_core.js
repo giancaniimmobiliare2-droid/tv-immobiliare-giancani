@@ -3,8 +3,8 @@
 
   // ═══════════════════════════════════════════════════════════════════════════
   // 🔁 NUCLEO CONDIVISO UNICO — DIRETTA VENDITORI (16:9 ORIZZONTALE & 9:16 VERTICALE)
-  // Ogni modifica a documenti, servizi, testi, voce o interazione si riflette
-  // istantaneamente sia su venditori.html sia su venditoriVistaVerticale.html.
+  // Ogni modifica a mappamondo portali, saluto orario, documenti, servizi, voce o
+  // interazione si riflette istantaneamente su venditori.html e venditoriVistaVerticale.html.
   // ═══════════════════════════════════════════════════════════════════════════
   const VIEW_CFG = Object.assign({
     variant: 'landscape',
@@ -12,6 +12,20 @@
     armSwingScale: 0.75,
     elbowBendScale: 1.05
   }, window.VENDITORI_VIEW_CONFIG || {});
+
+  // ═══════════════════════════════════════════════════════════════════════════
+  // 🌍 RETE MONDIALE PORTALI IMMOBILIARI (DA RETE_PORTALI_MONDIALI_GIANCANI.md)
+  // ═══════════════════════════════════════════════════════════════════════════
+  const WORLD_PORTALS_FALLBACK = [{"iso_numeric":"380","iso_a3":"ITA","name_it":"Italia","flag":"🇮🇹","region":"italia","coords":[12.5674,41.8719],"color":"#10b981","portals":[{"name":"Immobiliare Giancani (Sito Ufficiale)","url":"https://www.immobiliaregiancani.it","type":"Sito Ufficiale & Feed XML","status":"Attivo"},{"name":"OffroCasa.com","url":"https://www.offrocasa.com","type":"Portale Nazionale (Feed XML)","status":"Attivo"},{"name":"BancaDelleCase.it","url":"https://www.bancadellecase.it","type":"Portale Nazionale (Feed XML)","status":"Attivo"},{"name":"Caasa.it","url":"https://www.caasa.it","type":"Motore Immobiliare (Sitemap XML)","status":"Attivo"},{"name":"Globimmo Italia","url":"https://www.globimmo.net/it/agency/1171176/","type":"Portale Europeo (Profilo Approvato)","status":"Attivo"}]},{"iso_numeric":"724","iso_a3":"ESP","name_it":"Spagna","flag":"🇪🇸","region":"europa","coords":[-3.7492,40.4637],"color":"#f59e0b","portals":[{"name":"PropertyList.es — Vetrina Ufficiale Immobiliare Giancani","url":"https://immobiliare-giancani.estate-agency.co","type":"Network MLS Spagna (Feed Kyero XML)","status":"Attivo"},{"name":"FreeMLS.es","url":"https://www.freemls.es/members/","type":"Rete Agenzie Spagna","status":"Attivo"},{"name":"ArKadia España","url":"https://www.arkadia.com/es-es/","type":"Portale Internazionale Spagna","status":"Attivo"}]},{"iso_numeric":"528","iso_a3":"NLD","name_it":"Paesi Bassi (Europa)","flag":"🇳🇱","region":"europa","coords":[5.2913,52.1326],"color":"#06b6d4","portals":[{"name":"Onora Capital — I Miei Immobili","url":"https://onoracapital.com/seller/listings","type":"Marketplace Internazionale (KYB Approvato)","status":"Attivo"}]},{"iso_numeric":"840","iso_a3":"USA","name_it":"Stati Uniti & Globale","flag":"🇺🇸","region":"mondo","coords":[-98.5795,39.8283],"color":"#8b5cf6","portals":[{"name":"Listanza Global","url":"https://www.listanza.com","type":"Portale Internazionale (Account Attivo)","status":"Attivo"}]},{"iso_numeric":"620","iso_a3":"PRT","name_it":"Portogallo","flag":"🇵🇹","region":"europa","coords":[-8.2245,39.3999],"color":"#ef4444","portals":[{"name":"Agentiz Portugal","url":"https://agentiz.pt/pt/u/wd5m","type":"Portale Immobiliare Portogallo (Feed XML)","status":"Attivo"},{"name":"CasaCerta.pt (Partner CRM)","url":"https://casacerta.pt/adsmanager/api-parceiros","type":"Portale Portogallo (API Partner)","status":"In Valutazione"},{"name":"Waa2 Portugal","url":"https://www.waa2.pt/","type":"Aggregatore Portogallo (Richiesta XML Inviata)","status":"Attivo"}]},{"iso_numeric":"250","iso_a3":"FRA","name_it":"Francia","flag":"🇫🇷","region":"europa","coords":[2.2137,46.2276],"color":"#3b82f6","portals":[{"name":"Agentiz France","url":"https://agentiz.fr/fr/u/wd5m","type":"Portale Immobiliare Francia (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"276","iso_a3":"DEU","name_it":"Germania","flag":"🇩🇪","region":"europa","coords":[10.4515,51.1657],"color":"#eab308","portals":[{"name":"Agentiz Deutschland","url":"https://agentiz.de/de/u/wd5m","type":"Portale Immobiliare Germania (Feed XML in Revisione)","status":"In Revisione"},{"name":"blueHOMES (Auslandsimmobilien)","url":"https://www.bluehomes.com/","type":"Portale Germania Immobili all'Estero (Partnerbox Attiva)","status":"Attivo"}]},{"iso_numeric":"826","iso_a3":"GBR","name_it":"Regno Unito","flag":"🇬🇧","region":"europa","coords":[-3.436,55.3781],"color":"#ec4899","portals":[{"name":"Agentiz UK","url":"https://agentiz.co.uk/en/u/wd5m","type":"Portale Immobiliare Regno Unito (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"756","iso_a3":"CHE","name_it":"Svizzera","flag":"🇨🇭","region":"europa","coords":[8.2275,46.8182],"color":"#14b8a6","portals":[{"name":"Agentiz Svizzera","url":"https://agentiz.ch/de/u/wd5m","type":"Portale Immobiliare Svizzera (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"156","iso_a3":"CHN","name_it":"Cina","flag":"🇨🇳","region":"mondo","coords":[104.1954,35.8617],"color":"#dc2626","portals":[{"name":"Agentiz China (中文)","url":"https://cn.agentiz.com/zh/u/wd5m","type":"Rete Internazionale Agentiz Cina (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"040","iso_a3":"AUT","name_it":"Austria","flag":"🇦🇹","region":"europa","coords":[14.5501,47.5162],"color":"#e11d48","portals":[{"name":"Agentiz Österreich","url":"https://at.agentiz.com/de/u/wd5m","type":"Rete Internazionale Agentiz Austria (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"056","iso_a3":"BEL","name_it":"Belgio","flag":"🇧🇪","region":"europa","coords":[4.4699,50.5039],"color":"#d97706","portals":[{"name":"Agentiz Belgique / België","url":"https://be.agentiz.com/fr/u/wd5m","type":"Rete Internazionale Agentiz Belgio (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"616","iso_a3":"POL","name_it":"Polonia","flag":"🇵🇱","region":"europa","coords":[19.1451,51.9194],"color":"#f43f5e","portals":[{"name":"Agentiz Polska","url":"https://pl.agentiz.com/pl/u/wd5m","type":"Rete Internazionale Agentiz Polonia (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"300","iso_a3":"GRC","name_it":"Grecia","flag":"🇬🇷","region":"europa","coords":[21.8243,39.0742],"color":"#0284c7","portals":[{"name":"Agentiz Greece","url":"https://gr.agentiz.com/en/u/wd5m","type":"Rete Internazionale Agentiz Grecia (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"372","iso_a3":"IRL","name_it":"Irlanda","flag":"🇮🇪","region":"europa","coords":[-8.2439,53.4129],"color":"#16a34a","portals":[{"name":"Agentiz Ireland","url":"https://ie.agentiz.com/en/u/wd5m","type":"Rete Internazionale Agentiz Irlanda (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"752","iso_a3":"SWE","name_it":"Svezia","flag":"🇸🇪","region":"europa","coords":[18.6435,60.1282],"color":"#2563eb","portals":[{"name":"Agentiz Sverige","url":"https://se.agentiz.com/en/u/wd5m","type":"Rete Internazionale Agentiz Svezia (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"208","iso_a3":"DNK","name_it":"Danimarca","flag":"🇩🇰","region":"europa","coords":[9.5018,56.2639],"color":"#be123c","portals":[{"name":"Agentiz Danmark","url":"https://dk.agentiz.com/da/u/wd5m","type":"Rete Internazionale Agentiz Danimarca (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"124","iso_a3":"CAN","name_it":"Canada","flag":"🇨🇦","region":"mondo","coords":[-106.3468,56.1304],"color":"#b91c1c","portals":[{"name":"Agentiz Canada","url":"https://ca.agentiz.com/en/u/wd5m","type":"Rete Internazionale Agentiz Canada (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"036","iso_a3":"AUS","name_it":"Australia","flag":"🇦🇺","region":"mondo","coords":[133.7751,-25.2744],"color":"#0d9488","portals":[{"name":"Agentiz Australia","url":"https://au.agentiz.com/en/u/wd5m","type":"Rete Internazionale Agentiz Australia (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"784","iso_a3":"ARE","name_it":"Emirati Arabi Uniti","flag":"🇦🇪","region":"mondo","coords":[53.8478,23.4241],"color":"#ca8a04","portals":[{"name":"Agentiz UAE","url":"https://ae.agentiz.com/ar/u/wd5m","type":"Rete Internazionale Agentiz Dubai/UAE (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"076","iso_a3":"BRA","name_it":"Brasile","flag":"🇧🇷","region":"mondo","coords":[-51.9253,-14.235],"color":"#15803d","portals":[{"name":"Agentiz Brasil","url":"https://br.agentiz.com/pt/u/wd5m","type":"Rete Internazionale Agentiz Brasile (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"643","iso_a3":"RUS","name_it":"Russia","flag":"🇷🇺","region":"mondo","coords":[105.3188,61.524],"color":"#ef4444","portals":[{"name":"Agentiz (Lingua Russa)","url":"https://www.agentiz.com/ru/overview","type":"Rete Internazionale Agentiz (Lingua Russa)","status":"In Revisione"},{"name":"Globimmo (Lingua Russa)","url":"https://www.globimmo.net/ru/","type":"Portale Europeo (Lingua Russa)","status":"Attivo"},{"name":"ArKadia (Lingua Russa)","url":"https://www.arkadia.com/ru-ru/","type":"Portale Internazionale (Lingua Russa)","status":"Attivo"}]},{"iso_numeric":"578","iso_a3":"NOR","name_it":"Norvegia","flag":"🇳🇴","region":"europa","coords":[8.4689,60.472],"color":"#1d4ed8","portals":[{"name":"Agentiz Norge","url":"https://no.agentiz.com/en/u/wd5m","type":"Rete Europea Agentiz Norvegia (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"246","iso_a3":"FIN","name_it":"Finlandia","flag":"🇫🇮","region":"europa","coords":[25.7482,61.9241],"color":"#0284c7","portals":[{"name":"Agentiz Finland","url":"https://fi.agentiz.com/en/u/wd5m","type":"Rete Europea Agentiz Finlandia (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"203","iso_a3":"CZE","name_it":"Repubblica Ceca","flag":"🇨🇿","region":"europa","coords":[15.473,49.8175],"color":"#0ea5e9","portals":[{"name":"Agentiz Česko","url":"https://cz.agentiz.com/cs/u/wd5m","type":"Rete Europea Agentiz Repubblica Ceca (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"348","iso_a3":"HUN","name_it":"Ungheria","flag":"🇭🇺","region":"europa","coords":[19.5033,47.1625],"color":"#16a34a","portals":[{"name":"Agentiz Magyarország","url":"https://hu.agentiz.com/hu/u/wd5m","type":"Rete Europea Agentiz Ungheria (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"642","iso_a3":"ROU","name_it":"Romania","flag":"🇷🇴","region":"europa","coords":[24.9668,45.9432],"color":"#eab308","portals":[{"name":"Agentiz România","url":"https://ro.agentiz.com/en/u/wd5m","type":"Rete Europea Agentiz Romania (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"100","iso_a3":"BGR","name_it":"Bulgaria","flag":"🇧🇬","region":"europa","coords":[25.4858,42.7339],"color":"#059669","portals":[{"name":"Agentiz Bulgaria","url":"https://bg.agentiz.com/bg/u/wd5m","type":"Rete Europea Agentiz Bulgaria (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"191","iso_a3":"HRV","name_it":"Croazia","flag":"🇭🇷","region":"europa","coords":[15.2,45.1],"color":"#dc2626","portals":[{"name":"Agentiz Hrvatska","url":"https://hr.agentiz.com/hr/u/wd5m","type":"Rete Europea Agentiz Croazia (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"703","iso_a3":"SVK","name_it":"Slovacchia","flag":"🇸🇰","region":"europa","coords":[19.699,48.669],"color":"#2563eb","portals":[{"name":"Agentiz Slovensko","url":"https://sk.agentiz.com/sk/u/wd5m","type":"Rete Europea Agentiz Slovacchia (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"470","iso_a3":"MLT","name_it":"Malta","flag":"🇲🇹","region":"europa","coords":[14.3754,35.9375],"color":"#e11d48","portals":[{"name":"Agentiz Malta","url":"https://mt.agentiz.com/mt/u/wd5m","type":"Rete Europea Agentiz Malta (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"196","iso_a3":"CYP","name_it":"Cipro","flag":"🇨🇾","region":"europa","coords":[33.4299,35.1264],"color":"#f97316","portals":[{"name":"Agentiz Cyprus","url":"https://cy.agentiz.com/en/u/wd5m","type":"Rete Europea Agentiz Cipro (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"442","iso_a3":"LUX","name_it":"Lussemburgo","flag":"🇱🇺","region":"europa","coords":[6.1296,49.8153],"color":"#06b6d4","portals":[{"name":"Agentiz Luxembourg","url":"https://lu.agentiz.com/fr/u/wd5m","type":"Rete Europea Agentiz Lussemburgo (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"705","iso_a3":"SVN","name_it":"Slovenia","flag":"🇸🇮","region":"europa","coords":[14.9955,46.1512],"color":"#10b981","portals":[{"name":"Agentiz Slovenija","url":"https://si.agentiz.com/en/u/wd5m","type":"Rete Europea Agentiz Slovenia (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"233","iso_a3":"EST","name_it":"Estonia","flag":"🇪🇪","region":"europa","coords":[25.0136,58.5953],"color":"#3b82f6","portals":[{"name":"Agentiz Estonia","url":"https://ee.agentiz.com/en/u/wd5m","type":"Rete Europea Agentiz Estonia (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"428","iso_a3":"LVA","name_it":"Lettonia","flag":"🇱🇻","region":"europa","coords":[24.6032,56.8796],"color":"#9333ea","portals":[{"name":"Agentiz Latvia","url":"https://lv.agentiz.com/en/u/wd5m","type":"Rete Europea Agentiz Lettonia (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"440","iso_a3":"LTU","name_it":"Lituania","flag":"🇱🇹","region":"europa","coords":[23.8813,55.1694],"color":"#f59e0b","portals":[{"name":"Agentiz Lithuania","url":"https://lt.agentiz.com/en/u/wd5m","type":"Rete Europea Agentiz Lituania (Feed XML in Revisione)","status":"In Revisione"}]},{"iso_numeric":"792","iso_a3":"TUR","name_it":"Turchia","flag":"🇹🇷","region":"mondo","coords":[35.2433,38.9637],"color":"#e11d48","portals":[{"name":"Agentiz Türkiye","url":"https://tr.agentiz.com/tr/u/wd5m","type":"Rete Internazionale Agentiz Turchia (Feed XML in Revisione)","status":"In Revisione"}]}];
+  let worldCountries = WORLD_PORTALS_FALLBACK.slice();
+
+  function getWorldNetworkStats() {
+    let portalsCount = 0;
+    worldCountries.forEach(c => { portalsCount += (c.portals ? c.portals.length : 0); });
+    return { countriesCount: worldCountries.length, portalsCount };
+  }
+
+  const NET_STATS_INIT = getWorldNetworkStats();
 
   // ═══════════════════════════════════════════════════════════════════════════
   // 📚 CATALOGO COMPLETO DOCUMENTI VENDITA + SOTTO-DOCUMENTI PER REALIZZARLI
@@ -118,26 +132,39 @@
   ];
 
   // ═══════════════════════════════════════════════════════════════════════════
-  // 👋 SALUTO, PRESENTAZIONE AGENZIA & DOPPIA SCELTA VENDITORE IN PRIMO PIANO
+  // 👋 SALUTO DINAMICO IN BASE ALL'ORARIO (BUONGIORNO / BUON POMERIGGIO / BUONASERA)
   // ═══════════════════════════════════════════════════════════════════════════
-  const WELCOME_DATA = {
-    kicker: '👋 BENVENUTO DA IMMOBILIARE GIANCANI • FAVARA (AG)',
-    title: 'Ciao! Sono Antonio Giancani. Vuoi vendere casa al meglio e in totale sicurezza?',
-    introText: 'Siamo l’Agenzia Immobiliare Giancani di Corso Vittorio Veneto 151 a Favara: ti affianchiamo con trasparenza, tecnologia interattiva, pubblicità locale e internazionale (in collaborazione anche con UniCredit SubitoCasa) fino al Rogito Notarile. Cosa ti interessa scoprire adesso?',
-    speech: 'Ciao e benvenuto! Sono Antonio Giancani, titolare dell’Agenzia Immobiliare Giancani di Corso Vittorio Veneto 151 a Favara. La nostra missione è farti vendere casa in totale tranquillità, valorizzando ogni singolo metro quadro fino al rogito notarile. Dimmi pure cosa preferisci scoprire per primo: cosa fa Immobiliare Giancani per te e il tuo immobile, oppure tutti i documenti necessari da portare per mettere casa in vendita — Immobiliare Giancani',
-    bg: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1600&auto=format&fit=crop'
-  };
+  function getDynamicGreetingInfo(dateObj) {
+    const d = dateObj || new Date();
+    const h = d.getHours();
+    const st = getWorldNetworkStats();
+    let saluto = 'Buonasera';
+    let icon = '🌙';
+    if (h >= 5 && h < 13) {
+      saluto = 'Buongiorno';
+      icon = '☀️';
+    } else if (h >= 13 && h < 18) {
+      saluto = 'Buon pomeriggio';
+      icon = '🌤️';
+    }
+    return {
+      saluto: saluto,
+      icon: icon,
+      kicker: icon + ' ' + saluto.toUpperCase() + ' DA IMMOBILIARE GIANCANI • FAVARA (AG)',
+      headline: icon + ' ' + saluto + '! Sono Antonio Giancani. Portiamo la tua casa in tutto il mondo!',
+      speech: saluto + '! Sono Antonio Giancani, titolare dell’Agenzia Immobiliare Giancani di Corso Vittorio Veneto 151 a Favara! Come vedi sul nostro mappamondo in diretta, presentiamo il tuo immobile nei portali immobiliari di tutto il mondo: ' + st.countriesCount + ' Paesi e ' + st.portalsCount + ' portali attivi tra Italia, Europa, Stati Uniti, Emirati Arabi, Cina e Australia, oltre ai nostri social, alla Diretta TV e a UniCredit SubitoCasa, valorizzando ogni singolo metro quadro! Cosa vuoi scoprire adesso: i nostri servizi o i documenti necessari per vendere? — Immobiliare Giancani',
+      bg: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1600&auto=format&fit=crop'
+    };
+  }
 
-  // Elenco strutturato predisposto per accogliere la lista completa di portali italiani, europei e mondiali
   const PORTALI_IMMOBILIARI_LISTA = {
-    italiani: ['Sito www.immobiliaregiancani.it', 'Rete Portali Immobiliari Nazionali', 'Portali UniCredit SubitoCasa (www.unicreditosubitocasa.it)'],
-    europei: ['Portali Immobiliari Europei Selezionati (elenco completo in aggiornamento)'],
-    mondiali: ['Circuito Portali Immobiliari Internazionali (elenco completo in aggiornamento)']
+    italiani: ['Immobiliare Giancani (www.immobiliaregiancani.it)', 'OffroCasa.com', 'BancaDelleCase.it', 'Caasa.it', 'Globimmo Italia', 'UniCredit SubitoCasa (www.unicreditosubitocasa.it)'],
+    europei: ['PropertyList.es', 'FreeMLS.es', 'ArKadia España', 'Onora Capital (Paesi Bassi)', 'blueHOMES (Germania)', 'Agentiz (Francia, Germania, UK, Portogallo, Svizzera, Austria, Belgio, Polonia, Grecia, Irlanda, Svezia, Danimarca, Norvegia, Finlandia, Cechia, Ungheria, Romania, Bulgaria, Croazia, Slovacchia, Malta, Cipro, Lussemburgo, Slovenia, Estonia, Lettonia, Lituania)'],
+    mondiali: ['Listanza Global (USA & Mondo)', 'Waa2 & CasaCerta (Portogallo)', 'Agentiz UAE (Dubai)', 'Agentiz USA/Canada/Brasile/Australia/Cina/Turchia/Russia', 'Globimmo & ArKadia (Internazionale)']
   };
 
   // ═══════════════════════════════════════════════════════════════════════════
   // 🏆 CATALOGO COMPLETO SERVIZI IMMOBILIARE GIANCANI + UNICREDIT SUBITOCASA
-  // (Dal documento ufficiale "Richiesta Documenti Immobiliare Giancani")
   // ═══════════════════════════════════════════════════════════════════════════
   const SERVIZI_GIANCANI = [
     {
@@ -181,16 +208,17 @@
     },
     {
       chip: '4. Portali Italia, Europa & Mondo',
-      kicker: '🏆 SERVIZIO 4 DI 7 • VISIBILITÀ NAZIONALE E INTERNAZIONALE',
-      title: 'Pubblicità sui Portali Immobiliari Italiani, Europei e Mondiali',
-      col1Title: '💎 Cosa facciamo per voi oltre ogni confine',
-      col1Text: 'Diffondiamo il vostro immobile non solo sui principali portali immobiliari italiani, ma anche su un circuito selezionato di portali immobiliari europei e mondiali per intercettare investitori e famiglie dall’Italia e dall’estero.',
-      col2Title: '🚀 Copertura multilingua & elenco dedicato',
-      col2Text: 'Promozione costante in Italia, Europa e resto del mondo (circuito portali predisposto per visualizzare a breve l’elenco completo dei singoli portali internazionali attivi).',
-      tags: ['Portali Immobiliari Italiani', 'Portali Immobiliari Europei', 'Portali Immobiliari Mondiali', 'Acquirenti Italia & Estero'],
+      kicker: '🌍 SERVIZIO 4 DI 7 • ' + NET_STATS_INIT.countriesCount + ' PAESI • ' + NET_STATS_INIT.portalsCount + ' PORTALI ATTIVI',
+      title: 'Presentiamo il tuo Immobile su ' + NET_STATS_INIT.portalsCount + ' Portali in ' + NET_STATS_INIT.countriesCount + ' Paesi nel Mondo',
+      col1Title: '💎 Cosa facciamo per voi oltre ogni confine (Italia, Europa, Mondo)',
+      col1Text: 'Grazie ai nostri Feed XML automatici (Kyero v3, Trovit, Listanza, Caasa Sitemap), il tuo immobile viene pubblicato in ' + NET_STATS_INIT.countriesCount + ' Paesi e ' + NET_STATS_INIT.portalsCount + ' portali: OffroCasa, BancaDelleCase, Caasa.it, Globimmo in Italia; PropertyList.es, FreeMLS e ArKadia in Spagna; Onora Capital in Europa; blueHOMES in Germania; Listanza Global negli USA e rete Agentiz in Europa, Dubai, Cina, Canada, Brasile e Australia.',
+      col2Title: '🚀 Esplora subito l’intera Rete Mondiale Interattiva',
+      col2Text: 'Ogni scheda mostra i metri quadri completi, foto HD e link diretto verso www.immobiliaregiancani.it. Tocca il pulsante qui sotto per sfogliare dal vivo tutti i ' + NET_STATS_INIT.portalsCount + ' portali Paese per Paese o aprire la Mappa 3D!',
+      tags: ['38 Paesi Attivi nel Mondo', '49 Portali Italia • Europa • Mondo', 'Feed XML Kyero • Trovit • Caasa', 'OffroCasa • PropertyList • Onora • blueHOMES'],
+      openPortalsModalCta: true,
       img: 'https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=1600&auto=format&fit=crop',
       pose: 'explain_points',
-      speech: 'Quarto servizio esclusivo per chi vende con noi: la pubblicità dell’immobile non resta chiusa in un cassetto, ma va sui vari portali immobiliari italiani, europei e mondiali per raggiungere acquirenti qualificati ovunque si trovino — Immobiliare Giancani'
+      speech: 'Quarto servizio esclusivo: presentiamo il tuo immobile nei portali immobiliari di tutto il mondo! Siamo attivi in ben trentotto Paesi su quarantanove portali tra Italia, Spagna, Francia, Germania, Regno Unito, Svizzera, Paesi Bassi, Stati Uniti, Emirati Arabi, Cina, Brasile e Australia tramite feed XML ufficiali — Immobiliare Giancani'
     },
     {
       chip: '5. UniCredit SubitoCasa',
@@ -241,7 +269,8 @@
   let autoAdvanceTimer = null;
   const isStaticHost = !!(window.location && (
     window.location.protocol === 'file:' ||
-    window.location.hostname.indexOf('github.io') !== -1
+    window.location.hostname.indexOf('github.io') !== -1 ||
+    window.location.hostname.indexOf('pages.dev') !== -1
   ));
   let cloudTtsFailed = isStaticHost;
   let sellerAudioUnlocked = false;
@@ -250,6 +279,25 @@
   masterAudio.setAttribute('playsinline', '');
   const SILENT_WAV = 'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA';
   const checkedDocs = {};
+
+  // Stato Mappamondo 3D & Bandierine
+  let globeState = {
+    initialized: false,
+    spotlightIdx: 0,
+    spotlightTimer: null,
+    selectedRegion: 'all',
+    focusIso: null,
+    redrawFn: null
+  };
+
+  function applyDynamicGreetingToDom() {
+    const g = getDynamicGreetingInfo();
+    const kickerEl = document.getElementById('welcome-greeting-kicker');
+    const headEl = document.getElementById('welcome-greeting-headline');
+    if (kickerEl) kickerEl.textContent = g.kicker;
+    if (headEl) headEl.textContent = g.headline;
+    return g;
+  }
 
   function showSellerUnlockPill(show) {
     const pill = document.getElementById('seller-audio-unlock-pill');
@@ -476,6 +524,412 @@
   }
 
   // ═══════════════════════════════════════════════════════════════════════════
+  // 🌍 MAPPAMONDO 3D ROTANTE CON BANDIERINE AGENZIA (MEZZO SCHERMO BENVENUTO)
+  // ═══════════════════════════════════════════════════════════════════════════
+  function updateSpotlightBanner(countryObj) {
+    const spotEl = document.getElementById('world-live-spotlight');
+    if (!spotEl || !countryObj) return;
+    const portalNames = (countryObj.portals || []).map(p => p.name.split('—')[0].trim()).slice(0, 3).join(' • ');
+    const moreTxt = (countryObj.portals || []).length > 3 ? (' (+' + (countryObj.portals.length - 3) + ')') : '';
+    spotEl.innerHTML =
+      '<span class="spot-flag">' + countryObj.flag + '</span>' +
+      '<span class="spot-text"><strong>' + countryObj.name_it + '</strong> (' + countryObj.portals.length + ' ' + (countryObj.portals.length === 1 ? 'portale' : 'portali') + '): ' + portalNames + moreTxt + '</span>';
+  }
+
+  function refreshWorldStats() {
+    const st = getWorldNetworkStats();
+    const cEl = document.getElementById('world-stats-countries');
+    const pEl = document.getElementById('world-stats-portals');
+    if (cEl) cEl.textContent = String(st.countriesCount);
+    if (pEl) pEl.textContent = String(st.portalsCount);
+  }
+
+  function initWorldGlobe(retryCount) {
+    const svgNode = document.getElementById('world-globe-svg');
+    if (!svgNode || globeState.initialized) return;
+    if (typeof window.d3 === 'undefined') {
+      if ((retryCount || 0) < 40) setTimeout(function() { initWorldGlobe((retryCount || 0) + 1); }, 120);
+      return;
+    }
+    globeState.initialized = true;
+    refreshWorldStats();
+
+    const d3 = window.d3;
+    const svg = d3.select(svgNode);
+    svg.selectAll('*').remove();
+
+    const width = 560;
+    const height = 500;
+    svg.attr('viewBox', '0 0 ' + width + ' ' + height);
+
+    let rotation = [-12, -32, 0];
+    const baseScale = 224;
+    let currentScale = baseScale;
+    let isDragging = false;
+    let manualPauseUntil = 0;
+
+    const ortho = d3.geoOrthographic()
+      .scale(currentScale)
+      .translate([width / 2, height / 2])
+      .rotate(rotation)
+      .clipAngle(90);
+
+    const defs = svg.append('defs');
+
+    // Gradiente oceano luminoso tridimensionale
+    const oceanGrad = defs.append('radialGradient')
+      .attr('id', 'giancaniOceanGrad')
+      .attr('cx', '38%')
+      .attr('cy', '34%');
+    oceanGrad.append('stop').attr('offset', '0%').attr('stop-color', '#7dd3fc');
+    oceanGrad.append('stop').attr('offset', '48%').attr('stop-color', '#0ea5e9');
+    oceanGrad.append('stop').attr('offset', '85%').attr('stop-color', '#0369a1');
+    oceanGrad.append('stop').attr('offset', '100%').attr('stop-color', '#082f49');
+
+    // Halo dorato attorno al globo
+    const haloGrad = defs.append('radialGradient')
+      .attr('id', 'giancaniGlobeHalo')
+      .attr('cx', '50%')
+      .attr('cy', '50%');
+    haloGrad.append('stop').attr('offset', '72%').attr('stop-color', 'rgba(56, 189, 248, 0.28)');
+    haloGrad.append('stop').attr('offset', '100%').attr('stop-color', 'rgba(56, 189, 248, 0)');
+
+    const flagClip = defs.append('clipPath').attr('id', 'giancaniFlagLogoClip');
+    flagClip.append('rect')
+      .attr('x', 2)
+      .attr('y', -18)
+      .attr('width', 18)
+      .attr('height', 11)
+      .attr('rx', 2);
+
+    // Unica immagine logo condivisa per tutte le 38 bandierine (60 FPS leggeri!)
+    defs.append('image')
+      .attr('id', 'giancani-shared-flag-logo')
+      .attr('href', 'logo_giancani.png')
+      .attr('x', 2)
+      .attr('y', -18)
+      .attr('width', 18)
+      .attr('height', 11)
+      .attr('preserveAspectRatio', 'xMidYMid meet');
+
+    const rootG = svg.append('g');
+    rootG.append('circle')
+      .attr('cx', width / 2)
+      .attr('cy', height / 2)
+      .attr('r', baseScale + 22)
+      .attr('fill', 'url(#giancaniGlobeHalo)');
+
+    const spherePath = rootG.append('path')
+      .datum({ type: 'Sphere' })
+      .attr('fill', 'url(#giancaniOceanGrad)')
+      .attr('stroke', 'rgba(253, 224, 71, 0.72)')
+      .attr('stroke-width', 1.8);
+
+    const gratPath = rootG.append('path')
+      .datum(d3.geoGraticule10())
+      .attr('fill', 'none')
+      .attr('stroke', 'rgba(255, 255, 255, 0.16)')
+      .attr('stroke-width', 0.65);
+
+    const countriesLayer = rootG.append('g').attr('class', 'globe-countries-layer');
+    const arcsLayer = rootG.append('g').attr('class', 'globe-arcs-layer');
+    const flagsLayer = rootG.append('g').attr('class', 'globe-flags-layer');
+
+    const byIsoNum = {};
+    worldCountries.forEach(c => {
+      byIsoNum[String(c.iso_numeric)] = c;
+      byIsoNum[String(Number(c.iso_numeric))] = c;
+    });
+
+    const italyOrigin = [13.6589, 37.3175];
+    const arcsData = worldCountries
+      .filter(c => c.iso_a3 !== 'ITA')
+      .map(c => ({ type: 'LineString', coordinates: [italyOrigin, c.coords], country: c }));
+
+    const arcPaths = arcsLayer.selectAll('path.globe-flight-arc')
+      .data(arcsData)
+      .enter()
+      .append('path')
+      .attr('class', 'globe-flight-arc');
+
+    // Bandierine dell'Agenzia Immobiliare Giancani su ogni Paese attivo
+    const flagPins = flagsLayer.selectAll('g.agency-flag-pin')
+      .data(worldCountries)
+      .enter()
+      .append('g')
+      .attr('class', 'agency-flag-pin')
+      .style('cursor', 'pointer')
+      .on('click', function(event, d) {
+        event.stopPropagation();
+        manualPauseUntil = Date.now() + 8000;
+        focusGlobeOnCountry(d);
+        window.openPortalsModal(d.region, d.iso_a3);
+      });
+
+    flagPins.append('circle')
+      .attr('class', 'globe-pulse-ring')
+      .attr('r', 5.5)
+      .attr('cx', 0)
+      .attr('cy', 0);
+
+    flagPins.append('circle')
+      .attr('r', 2.4)
+      .attr('cx', 0)
+      .attr('cy', 0)
+      .attr('fill', '#facc15')
+      .attr('stroke', '#0f172a')
+      .attr('stroke-width', 0.7);
+
+    // Asta bandiera dorata
+    flagPins.append('line')
+      .attr('x1', 0)
+      .attr('y1', 0)
+      .attr('x2', 0)
+      .attr('y2', -19.5)
+      .attr('stroke', '#fef08a')
+      .attr('stroke-width', 1.55)
+      .attr('stroke-linecap', 'round');
+
+    // Drappo sventolante bianco & oro con logo Immobiliare Giancani
+    flagPins.append('path')
+      .attr('class', 'flag-cloth')
+      .attr('d', 'M 0,-19.5 L 21,-19.5 Q 22.5,-13.5 20.5,-6.5 L 0,-6.5 Z')
+      .attr('fill', '#ffffff')
+      .attr('stroke', '#f59e0b')
+      .attr('stroke-width', 1.25);
+
+    flagPins.append('use')
+      .attr('href', '#giancani-shared-flag-logo')
+      .attr('clip-path', 'url(#giancaniFlagLogoClip)');
+
+    let countryPolygons = null;
+
+    function applyTopojsonData(worldData) {
+      if (!worldData || typeof window.topojson === 'undefined') return;
+      const features = window.topojson.feature(worldData, worldData.objects.countries).features;
+      countryPolygons = countriesLayer.selectAll('path.globe-country')
+        .data(features)
+        .enter()
+        .append('path')
+        .attr('class', function(d) {
+          const idKey = String(d.id || '').padStart(3, '0');
+          return (byIsoNum[idKey] || byIsoNum[String(d.id)]) ? 'globe-country globe-country-active' : 'globe-country globe-country-land';
+        })
+        .attr('fill', function(d) {
+          const idKey = String(d.id || '').padStart(3, '0');
+          const cfgC = byIsoNum[idKey] || byIsoNum[String(d.id)];
+          return cfgC ? cfgC.color : 'rgba(241, 245, 249, 0.86)';
+        })
+        .on('click', function(event, d) {
+          const idKey = String(d.id || '').padStart(3, '0');
+          const cfgC = byIsoNum[idKey] || byIsoNum[String(d.id)];
+          if (cfgC) {
+            manualPauseUntil = Date.now() + 8000;
+            focusGlobeOnCountry(cfgC);
+            window.openPortalsModal(cfgC.region, cfgC.iso_a3);
+          }
+        });
+      redraw();
+    }
+
+    function redraw() {
+      const pathGen = d3.geoPath().projection(ortho);
+      spherePath.attr('d', pathGen);
+      gratPath.attr('d', pathGen);
+      if (countryPolygons) countryPolygons.attr('d', pathGen);
+      arcPaths.attr('d', pathGen);
+
+      const spotCountry = worldCountries[globeState.spotlightIdx % worldCountries.length];
+      flagPins.each(function(d) {
+        const pt = ortho(d.coords);
+        let visible = Boolean(pt);
+        if (visible) {
+          const dist = d3.geoDistance(d.coords, [-rotation[0], -rotation[1]]);
+          visible = dist < (Math.PI / 2 - 0.04);
+        }
+        const isSpot = spotCountry && d.iso_a3 === spotCountry.iso_a3;
+        const sc = isSpot ? 1.32 : (d.iso_a3 === 'ITA' ? 1.18 : 0.88);
+        const sel = d3.select(this);
+        sel.classed('is-spotlight', !!isSpot);
+        sel.style('display', visible ? null : 'none')
+          .attr('transform', visible ? ('translate(' + pt[0].toFixed(1) + ',' + pt[1].toFixed(1) + ') scale(' + sc + ')') : null);
+        if (isSpot && visible) sel.raise();
+      });
+    }
+
+    function focusGlobeOnCountry(countryObj) {
+      if (!countryObj) return;
+      const foundIdx = worldCountries.findIndex(c => c.iso_a3 === countryObj.iso_a3);
+      if (foundIdx >= 0) globeState.spotlightIdx = foundIdx;
+      updateSpotlightBanner(countryObj);
+      const targetRot = [-countryObj.coords[0], Math.max(-55, Math.min(55, -countryObj.coords[1] + 6)), 0];
+      d3.transition().duration(780).tween('rotateGlobe', function() {
+        const interp = d3.interpolate(rotation, targetRot);
+        return function(t) {
+          rotation = interp(t);
+          ortho.rotate(rotation);
+          redraw();
+        };
+      });
+    }
+
+    globeState.redrawFn = redraw;
+    globeState.focusFn = focusGlobeOnCountry;
+
+    const dragBehavior = d3.drag()
+      .on('start', function() { isDragging = true; manualPauseUntil = Date.now() + 7000; })
+      .on('drag', function(event) {
+        rotation[0] += event.dx * 0.42;
+        rotation[1] = Math.max(-68, Math.min(68, rotation[1] - event.dy * 0.42));
+        ortho.rotate(rotation);
+        redraw();
+      })
+      .on('end', function() { isDragging = false; });
+
+    svg.call(dragBehavior);
+
+    if (window.WORLD_COUNTRIES_110M) {
+      applyTopojsonData(window.WORLD_COUNTRIES_110M);
+    } else if (window.location.protocol !== 'file:') {
+      fetch('./world_countries_110m.json')
+        .then(r => r.json())
+        .then(applyTopojsonData)
+        .catch(function() {});
+    }
+
+    // Caricamento opzionale aggiornamenti live da portali_mondiali_config.json (solo HTTP)
+    if (window.location.protocol !== 'file:') {
+      fetch('./portali_mondiali_config.json?t=' + Date.now())
+        .then(r => r.ok ? r.json() : null)
+        .then(remoteCfg => {
+          if (remoteCfg && Array.isArray(remoteCfg.countries) && remoteCfg.countries.length >= 10) {
+            // Aggiorna contatori senza perdere flag emoji e regione
+            worldCountries = remoteCfg.countries.map(rc => {
+              const existing = WORLD_PORTALS_FALLBACK.find(x => x.iso_a3 === rc.iso_a3) || {};
+              return Object.assign({}, existing, rc);
+            });
+            refreshWorldStats();
+          }
+        })
+        .catch(function() {});
+    }
+
+    updateSpotlightBanner(worldCountries[0]);
+    redraw();
+
+    // Rotazione continua leggera a ~28 FPS quando la schermata Benvenuto è visibile
+    let lastDraw = 0;
+    d3.timer(function(elapsed) {
+      if (!document.body.classList.contains('mode-welcome')) return;
+      if (isDragging || Date.now() < manualPauseUntil) return;
+      if (elapsed - lastDraw < 34) return;
+      lastDraw = elapsed;
+      rotation[0] = (rotation[0] + 0.36) % 360;
+      ortho.rotate(rotation);
+      redraw();
+    });
+
+    // Cicla automaticamente il Paese in evidenza ogni 2.8 secondi
+    if (globeState.spotlightTimer) clearInterval(globeState.spotlightTimer);
+    globeState.spotlightTimer = setInterval(function() {
+      if (!document.body.classList.contains('mode-welcome')) return;
+      if (Date.now() < manualPauseUntil) return;
+      globeState.spotlightIdx = (globeState.spotlightIdx + 1) % worldCountries.length;
+      updateSpotlightBanner(worldCountries[globeState.spotlightIdx]);
+      redraw();
+    }, 2800);
+  }
+
+  // ═══════════════════════════════════════════════════════════════════════════
+  // 🗂️ ESPLORA RETE MONDIALE (TUTTI I 38 PAESI E 49 PORTALI)
+  // ═══════════════════════════════════════════════════════════════════════════
+  function renderPortalsModalGrid(regionFilter, focusIso) {
+    globeState.selectedRegion = regionFilter || 'all';
+    globeState.focusIso = focusIso || null;
+
+    const tabsEl = document.getElementById('world-portals-region-tabs');
+    const gridEl = document.getElementById('world-portals-modal-grid');
+    const subEl  = document.getElementById('world-portals-modal-subtitle');
+    if (!gridEl) return;
+
+    const st = getWorldNetworkStats();
+    if (subEl) {
+      subEl.textContent = st.countriesCount + ' Paesi collegati • ' + st.portalsCount + ' Portali immobiliari tra Italia, Europa e Mondo — Immobiliare Giancani';
+    }
+
+    if (tabsEl) {
+      const regs = [
+        { id: 'all', label: '🌍 Tutti (' + st.countriesCount + ')' },
+        { id: 'italia', label: '🇮🇹 Italia' },
+        { id: 'europa', label: '🇪🇺 Europa' },
+        { id: 'mondo', label: '🌐 Mondo & USA/Dubai' }
+      ];
+      tabsEl.innerHTML = regs.map(r =>
+        `<button type="button" class="wp-filter-btn ${globeState.selectedRegion === r.id ? 'active' : ''}" onclick="filterWorldPortals('${r.id}')">${r.label}</button>`
+      ).join('');
+    }
+
+    const list = worldCountries.filter(c => globeState.selectedRegion === 'all' || c.region === globeState.selectedRegion);
+    gridEl.innerHTML = list.map(c => {
+      const isFocus = focusIso && c.iso_a3 === focusIso;
+      const portalsHtml = (c.portals || []).map(p =>
+        `<div class="wp-portal-row">
+          <div>
+            <div class="wp-portal-name">${p.name}</div>
+            <div class="wp-portal-meta">${p.type} • <span class="wp-status ${p.status === 'Attivo' ? 'ok' : 'rev'}">${p.status}</span></div>
+          </div>
+          <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="wp-portal-go">Apri →</a>
+        </div>`
+      ).join('');
+      return `<div class="wp-country-card ${isFocus ? 'highlighted' : ''}" id="wp-card-${c.iso_a3}">
+        <div class="wp-country-head" style="border-left:4px solid ${c.color};">
+          <span>${c.flag} ${c.name_it}</span>
+          <span class="wp-count-badge">${c.portals.length} ${c.portals.length === 1 ? 'portale' : 'portali'}</span>
+        </div>
+        ${portalsHtml}
+      </div>`;
+    }).join('');
+
+    if (focusIso) {
+      setTimeout(function() {
+        const target = document.getElementById('wp-card-' + focusIso);
+        if (target && typeof target.scrollIntoView === 'function') {
+          target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }, 80);
+    }
+  }
+
+  window.filterWorldPortals = function(region) {
+    renderPortalsModalGrid(region, null);
+  };
+
+  window.openPortalsModal = function(regionFilter, focusIso) {
+    const modal = document.getElementById('world-portals-modal');
+    if (!modal) return;
+    renderPortalsModalGrid(regionFilter || 'all', focusIso || null);
+    modal.classList.add('visible');
+
+    if (focusIso) {
+      const found = worldCountries.find(c => c.iso_a3 === focusIso);
+      if (found) {
+        const pList = found.portals.map(p => p.name.split('—')[0].trim()).slice(0, 3).join(', ');
+        speakSellerText(
+          'In ' + found.name_it + ' presentiamo il tuo immobile su ' + found.portals.length +
+          (found.portals.length === 1 ? ' portale' : ' portali') + ': ' + pList +
+          '. Ogni metro quadro della tua casa viaggia senza confini — Immobiliare Giancani',
+          'present_left'
+        );
+      }
+    }
+  };
+
+  window.closePortalsModal = function() {
+    const modal = document.getElementById('world-portals-modal');
+    if (modal) modal.classList.remove('visible');
+  };
+
+  // ═══════════════════════════════════════════════════════════════════════════
   // 🎬 RENDERING SCHEDE, CHECKLIST E INTERAZIONE LIVE
   // ═══════════════════════════════════════════════════════════════════════════
   function getActiveList() {
@@ -561,7 +1015,13 @@
     document.getElementById('col1-text').textContent = item.col1Text;
     document.getElementById('col2-label').textContent = item.col2Title;
     document.getElementById('col2-text').textContent = item.col2Text;
-    document.getElementById('subdoc-tags').innerHTML = (item.tags || []).map(t => `<span class="subdoc-tag">✓ ${t}</span>`).join('');
+
+    let tagsHtml = (item.tags || []).map(t => `<span class="subdoc-tag">✓ ${t}</span>`).join('');
+    if (item.openPortalsModalCta) {
+      const st = getWorldNetworkStats();
+      tagsHtml += `<button type="button" class="subdoc-cta-pill" onclick="openPortalsModal('all')">🌍 Apri Elenco ${st.portalsCount} Portali in ${st.countriesCount} Paesi →</button>`;
+    }
+    document.getElementById('subdoc-tags').innerHTML = tagsHtml;
 
     const detailGrid = document.getElementById('doc-detail-grid');
     const prevCard = document.getElementById('doc-preview-card');
@@ -621,18 +1081,20 @@
     const chkEl = document.getElementById('checklist-content');
 
     if (mode === 'benvenuto') {
+      const g = applyDynamicGreetingToDom();
       document.getElementById('seller-topic-strip').innerHTML = '';
       if (stdEl) stdEl.style.display = 'none';
       if (chkEl) chkEl.classList.remove('visible');
       if (welEl) welEl.classList.add('visible');
       const bg = document.getElementById('seller-bg-img');
-      if (bg && WELCOME_DATA.bg) {
+      if (bg && g.bg) {
         bg.classList.remove('pan-active');
-        bg.src = WELCOME_DATA.bg;
+        bg.src = g.bg;
         void bg.offsetWidth;
         bg.classList.add('pan-active');
       }
-      speakSellerText(WELCOME_DATA.speech, 'welcome_open');
+      initWorldGlobe();
+      speakSellerText(g.speech, 'welcome_open');
     } else if (mode === 'checklist') {
       document.getElementById('seller-topic-strip').innerHTML = '';
       if (welEl) welEl.classList.remove('visible');
@@ -649,6 +1111,11 @@
 
   window.chooseSellerPath = function(targetMode) {
     unlockSellerMasterAudio();
+    if (targetMode === 'portali') {
+      window.switchSellerTab('servizi', false);
+      window.selectSellerTopic(3, true);
+      return;
+    }
     window.switchSellerTab(targetMode === 'servizi' ? 'servizi' : (targetMode === 'checklist' ? 'checklist' : 'documenti'), false);
   };
 
@@ -690,7 +1157,7 @@
     if (btn) { btn.textContent = '🔊 VOCE ATTIVA'; btn.classList.remove('muted'); }
     unlockSellerMasterAudio();
     if (currentMode === 'benvenuto') {
-      speakSellerText(WELCOME_DATA.speech, 'welcome_open');
+      speakSellerText(getDynamicGreetingInfo().speech, 'welcome_open');
     } else if (currentMode === 'checklist') {
       speakSellerText('Voce attiva! Ecco la Checklist Interattiva: seleziona i documenti che hai già disponibili e al resto pensiamo noi — Immobiliare Giancani', 'explain_points');
     } else {
@@ -708,7 +1175,7 @@
     } else {
       unlockSellerMasterAudio();
       if (btn) { btn.textContent = '🔊 VOCE ATTIVA'; btn.classList.remove('muted'); }
-      if (currentMode === 'benvenuto') speakSellerText(WELCOME_DATA.speech, 'welcome_open');
+      if (currentMode === 'benvenuto') speakSellerText(getDynamicGreetingInfo().speech, 'welcome_open');
       else if (currentMode !== 'checklist') window.selectSellerTopic(currentIdx, false);
     }
   };
@@ -754,39 +1221,41 @@
     } else if (q.includes('unicredit') || q.includes('subito') || q.includes('cookie')) {
       currentMode = 'servizi';
       window.selectSellerTopic(4, true);
-    } else if (q.includes('portali') || q.includes('europ') || q.includes('mond') || q.includes('estero')) {
+    } else if (q.includes('portali') || q.includes('europ') || q.includes('mond') || q.includes('estero') || q.includes('spagna') || q.includes('germania') || q.includes('dubai') || q.includes('america') || q.includes('francia')) {
       currentMode = 'servizi';
       window.selectSellerTopic(3, true);
+      window.openPortalsModal('all');
     } else if (q.includes('tour') || q.includes('360') || q.includes('foto') || q.includes('cartell')) {
       currentMode = 'servizi';
       window.selectSellerTopic(1, true);
     } else if (q.includes('report') || q.includes('sede') || q.includes('telefon') || q.includes('orari')) {
       currentMode = 'servizi';
       window.selectSellerTopic(5, true);
-    } else if (q.includes('chi siete') || q.includes('ciao') || q.includes('benvenut')) {
+    } else if (q.includes('chi siete') || q.includes('ciao') || q.includes('benvenut') || q.includes('mappamondo')) {
       window.switchSellerTab('benvenuto');
     } else if (q.includes('serviz') || q.includes('agenzi') || q.includes('cosa fate') || q.includes('pubblic')) {
       window.switchSellerTab('servizi');
     } else {
-      speakSellerText('Grazie per la tua domanda! In Agenzia Immobiliare Giancani controlliamo preventivamente tutti i documenti della tua casa, curiamo foto, video, dirette live e seguiamo acquirenti qualificati fino al rogito. Chiamaci al 3201667156 o passa in Corso Vittorio Veneto 151 a Favara — Immobiliare Giancani', 'welcome_open');
+      speakSellerText('Grazie per la tua domanda! In Agenzia Immobiliare Giancani controlliamo preventivamente tutti i documenti della tua casa, presentiamo l’immobile su quarantanove portali in trentotto Paesi nel mondo e seguiamo acquirenti qualificati fino al rogito. Chiamaci al 3201667156 — Immobiliare Giancani', 'welcome_open');
     }
   };
 
-  // Espone snapshot read-only utile per verifica sincronizzazione tra 16:9 e 9:16
   window.VENDITORI_SHARED_CORE = {
-    version: '2026.11.27-welcome-v2',
+    version: '2026.12.04-world-globe-v3',
     variant: VIEW_CFG.variant,
     documentCount: DOCUMENTI_VENDITA.length,
     serviceCount: SERVIZI_GIANCANI.length,
+    worldCountriesCount: worldCountries.length,
+    worldPortalsCount: NET_STATS_INIT.portalsCount,
     portaliStruttura: PORTALI_IMMOBILIARI_LISTA
   };
 
   function unlockOnInteraction(ev) {
     const wasUnlocked = sellerAudioUnlocked;
     unlockSellerMasterAudio();
-    const isControlClick = !!(ev && ev.target && ev.target.closest && ev.target.closest('#seller-audio-btn, .topic-chip, .nav-round-btn, .mode-tab-btn, #seller-audio-unlock-pill, .welcome-choice-card'));
+    const isControlClick = !!(ev && ev.target && ev.target.closest && ev.target.closest('#seller-audio-btn, .topic-chip, .nav-round-btn, .mode-tab-btn, #seller-audio-unlock-pill, .welcome-choice-card, #btn-open-portals-explorer, #world-live-spotlight, .agency-flag-pin, .subdoc-cta-pill, .wp-filter-btn, .wp-close-btn'));
     if (!wasUnlocked && !isControlClick && !isSpeaking && !audioMuted) {
-      if (currentMode === 'benvenuto') speakSellerText(WELCOME_DATA.speech, 'welcome_open');
+      if (currentMode === 'benvenuto') speakSellerText(getDynamicGreetingInfo().speech, 'welcome_open');
       else if (currentMode !== 'checklist') window.selectSellerTopic(currentIdx, false);
     }
   }
