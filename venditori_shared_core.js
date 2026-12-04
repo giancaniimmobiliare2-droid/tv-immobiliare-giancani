@@ -152,19 +152,19 @@
       icon: icon,
       kicker: icon + ' ' + saluto.toUpperCase() + ' DA IMMOBILIARE GIANCANI • FAVARA (AG)',
       headline: icon + ' ' + saluto + '! Sono Antonio Giancani. Mappamondo, Droni & Innovazione per la tua casa!',
-      speech: saluto + '! Sono Antonio Giancani, titolare dell’Agenzia Immobiliare Giancani di Corso Vittorio Veneto 151 a Favara! Come vedi sul nostro schermo, presentiamo il tuo immobile nei portali immobiliari di tutto il mondo usando tutte le migliori innovazioni tecnologiche: riprese aeree con droni in alta definizione, Virtual Tour a trecentosessanta gradi, rete internet in ' + st.countriesCount + ' Paesi e ' + st.portalsCount + ' portali mondiali, cinque canali social, Diretta TV ventiquattro ore su ventiquattro e UniCredit SubitoCasa, valorizzando ogni singolo metro quadro! Cosa vuoi scoprire subito: tutti i servizi e innovazioni o i documenti per vendere? — Immobiliare Giancani',
+      speech: saluto + '! Sono Antonio Giancani, titolare dell’Agenzia Immobiliare Giancani di Corso Vittorio Veneto 151 a Favara! Come vedi sul nostro schermo, presentiamo il tuo immobile nei portali immobiliari di tutto il mondo usando tutte le migliori innovazioni tecnologiche: riprese aeree con droni in alta definizione, Virtual Tour a trecentosessanta gradi, rete internet in ' + st.countriesCount + ' Paesi e ' + st.portalsCount + ' portali mondiali, cinque canali social, Diretta TV ventiquattro ore su ventiquattro e UniCredit RE Services, valorizzando ogni singolo metro quadro! Cosa vuoi scoprire subito: tutti i servizi e innovazioni o i documenti per vendere? — Immobiliare Giancani',
       bg: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1600&auto=format&fit=crop'
     };
   }
 
   const PORTALI_IMMOBILIARI_LISTA = {
-    italiani: ['Immobiliare Giancani (www.immobiliaregiancani.it)', 'OffroCasa.com', 'BancaDelleCase.it', 'Caasa.it', 'Globimmo Italia', 'UniCredit SubitoCasa (www.unicreditosubitocasa.it)'],
+    italiani: ['Immobiliare Giancani (www.immobiliaregiancani.it)', 'OffroCasa.com', 'BancaDelleCase.it', 'Caasa.it', 'Globimmo Italia', 'UniCredit RE Services (www.unicreditres.it)'],
     europei: ['PropertyList.es', 'FreeMLS.es', 'ArKadia España', 'Onora Capital (Paesi Bassi)', 'blueHOMES (Germania)', 'Agentiz (Francia, Germania, UK, Portogallo, Svizzera, Austria, Belgio, Polonia, Grecia, Irlanda, Svezia, Danimarca, Norvegia, Finlandia, Cechia, Ungheria, Romania, Bulgaria, Croazia, Slovacchia, Malta, Cipro, Lussemburgo, Slovenia, Estonia, Lettonia, Lituania)'],
     mondiali: ['Listanza Global (USA & Mondo)', 'Waa2 & CasaCerta (Portogallo)', 'Agentiz UAE (Dubai)', 'Agentiz USA/Canada/Brasile/Australia/Cina/Turchia/Russia', 'Globimmo & ArKadia (Internazionale)']
   };
 
   // ═══════════════════════════════════════════════════════════════════════════
-  // 🏆 CATALOGO COMPLETO SERVIZI IMMOBILIARE GIANCANI + UNICREDIT SUBITOCASA
+  // 🏆 CATALOGO COMPLETO SERVIZI IMMOBILIARE GIANCANI + UNICREDIT RE SERVICES
   // ═══════════════════════════════════════════════════════════════════════════
   const SERVIZI_GIANCANI = [
     {
@@ -221,17 +221,17 @@
       speech: 'Quarto servizio esclusivo: presentiamo il tuo immobile nei portali immobiliari di tutto il mondo! Siamo attivi in ben trentotto Paesi su quarantanove portali tra Italia, Spagna, Francia, Germania, Regno Unito, Svizzera, Paesi Bassi, Stati Uniti, Emirati Arabi, Cina, Brasile e Australia tramite feed XML ufficiali — Immobiliare Giancani'
     },
     {
-      chip: '5. UniCredit SubitoCasa',
+      chip: '5. UniCredit RE Services',
       kicker: '🏆 SERVIZIO 5 DI 7 • PARTNERSHIP NAZIONALE UNICREDIT',
-      title: 'Servizi Aggiuntivi in Collaborazione con UniCredit SubitoCasa',
-      col1Title: '💎 Forza congiunta Immobiliare Giancani + UniCredit SubitoCasa',
-      col1Text: 'Grazie alla collaborazione con UniCredit SubitoCasa offriamo reperibilità fisica in tutta Italia tramite i consulenti e le filiali UniCredit SubitoCasa e UniCredit, pubblicazione su www.unicreditosubitocasa.it e sui relativi portali immobiliari.',
+      title: 'Servizi Aggiuntivi in Collaborazione con UniCredit RE Services',
+      col1Title: '💎 Forza congiunta Immobiliare Giancani + UniCredit RE Services',
+      col1Text: 'Grazie alla collaborazione con UniCredit RE Services offriamo reperibilità fisica in tutta Italia tramite i consulenti e le filiali UniCredit RE Services e UniCredit, pubblicazione su www.unicreditres.it e sui relativi portali immobiliari.',
       col2Title: '🚀 Marketing avanzato sui social con cookie commerciali',
       col2Text: 'Attiviamo inoltre la pubblicazione sui social tramite cookie commerciali mirati verso utenti che cercano attivamente immobili con caratteristiche affini ai tuoi metri quadri.',
-      tags: ['Filiali UniCredit & SubitoCasa Italia', 'www.unicreditosubitocasa.it', 'Portali Partner UniCredit', 'Social tramite Cookie Commerciali'],
+      tags: ['Filiali UniCredit & RE Services Italia', 'www.unicreditres.it', 'Portali Partner UniCredit', 'Social tramite Cookie Commerciali'],
       img: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1600&auto=format&fit=crop',
       pose: 'confident_close',
-      speech: 'Quinto pilastro esclusivo: i servizi aggiuntivi in collaborazione con UniCredit SubitoCasa! Avrete reperibilità fisica in tutta Italia tramite i consulenti e le filiali UniCredit SubitoCasa e UniCredit, pubblicazione sul sito dedicatissimo unicreditosubitocasa.it, sui relativi portali immobiliari e sui social tramite cookie commerciali — Immobiliare Giancani'
+      speech: 'Quinto pilastro esclusivo: i servizi aggiuntivi in collaborazione con UniCredit RE Services! Avrete reperibilità fisica in tutta Italia tramite i consulenti e le filiali UniCredit RE Services e UniCredit, pubblicazione sul sito ufficialissimo unicreditres.it, sui relativi portali immobiliari e sui social tramite cookie commerciali — Immobiliare Giancani'
     },
     {
       chip: '6. Visite, Sede & Report',
@@ -555,7 +555,7 @@
     { id: 'tour360', icon: '📸', label: 'Virtual Tour 360°',  action: 'service', idx: 1, msg: 'Grazie al Virtual Tour a trecentosessanta gradi gli acquirenti visitano ogni ambiente stanza per stanza da tutto il mondo ventiquattro ore su ventiquattro — Immobiliare Giancani' },
     { id: 'tv24',    icon: '📡', label: 'Diretta TV Live 24H', action: 'service', idx: 2, msg: 'La tua casa entra nella nostra Diretta Televisiva Interattiva 24 ore su 24 su YouTube, Facebook e smartphone con avatar parlante e schede live — Immobiliare Giancani' },
     { id: 'social',  icon: '📱', label: '5 Social & Reels',   action: 'service', idx: 2, msg: 'Diffondiamo video verticali e storie dedicate su Facebook, Instagram, TikTok, YouTube Shorts e Telegram per massimizzare contatti rapidi e mirati — Immobiliare Giancani' },
-    { id: 'unicred', icon: '🏦', label: 'UniCredit SubitoCasa', action: 'service', idx: 4, msg: 'In collaborazione con UniCredit SubitoCasa attiviamo filiali fisiche in tutta Italia e campagne social con cookie commerciali su acquirenti in target — Immobiliare Giancani' }
+    { id: 'unicred', icon: '🏦', label: 'UniCredit RE Services', action: 'service', idx: 4, msg: 'In collaborazione con UniCredit RE Services attiviamo filiali fisiche in tutta Italia e campagne social con cookie commerciali su acquirenti in target — Immobiliare Giancani' }
   ];
   let activeInnovIdx = 0;
 
@@ -1471,7 +1471,7 @@
       ['documenti', 'servizi', 'checklist'].forEach(m => document.getElementById('tab-btn-' + m)?.classList.toggle('active', m === 'servizi'));
       window.selectSellerTopic(0, true);
       speakSellerText('Effettuiamo un sopralluogo gratuito per stimare con precisione i metri quadri e il più alto valore reale di mercato del tuo immobile a Favara e provincia. Chiamaci al 3201667156 — Immobiliare Giancani', 'arms_raised');
-    } else if (q.includes('unicredit') || q.includes('subito') || q.includes('cookie')) {
+    } else if (q.includes('unicredit') || q.includes('re service') || q.includes('unicreditres') || q.includes('subito') || q.includes('cookie')) {
       currentMode = 'servizi';
       window.selectSellerTopic(4, true);
     } else if (q.includes('portali') || q.includes('europ') || q.includes('mond') || q.includes('estero') || q.includes('spagna') || q.includes('germania') || q.includes('dubai') || q.includes('america') || q.includes('francia')) {
