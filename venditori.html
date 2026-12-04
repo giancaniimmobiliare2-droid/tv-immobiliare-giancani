@@ -751,6 +751,36 @@
       box-shadow: 0 4px 14px rgba(245, 158, 11, 0.40);
       white-space: nowrap;
     }
+    .world-innovations-bar {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+    .innov-pill {
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 10.5px;
+      font-weight: 800;
+      color: #e2e8f0;
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.85), rgba(30, 41, 59, 0.55));
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: all 0.28s ease;
+    }
+    .innov-pill.active {
+      color: #050814;
+      border-color: #fde047;
+      background: linear-gradient(135deg, #fde047, #38bdf8);
+      transform: scale(1.05);
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.55);
+    }
 
     body.mode-welcome .seller-main-stage {
       top: 74px;
@@ -1137,13 +1167,14 @@
   <!-- 🌍 MAPPAMONDO 3D A MEZZO SCHERMO CON TUTTE LE BANDIERINE DELL'AGENZIA -->
   <section class="world-stage-wrap" id="world-stage-wrap" aria-label="Rete Portali Immobiliari nel Mondo">
     <div class="world-stage-header">
-      <div class="world-badge-row">🌍 RETE MONDIALE ATTIVA • <strong id="world-stats-countries">38</strong> PAESI • <strong id="world-stats-portals">49</strong> PORTALI</div>
+      <div class="world-badge-row">🌍 <strong id="world-stats-countries">38</strong> PAESI • <strong id="world-stats-portals">49</strong> PORTALI • 🚁 DRONI 4K • 📸 TOUR 360° • 📡 TV 24H • 🌐 RETE INTERNET</div>
       <h2 class="world-hero-headline" id="world-hero-headline">PRESENTIAMO IL TUO IMMOBILE NEI PORTALI IMMOBILIARI DI TUTTO IL MONDO</h2>
     </div>
     <div class="world-svg-holder">
       <canvas id="world-fx-canvas"></canvas>
       <svg id="world-globe-svg" aria-label="Globo interattivo con bandierine Immobiliare Giancani"></svg>
     </div>
+    <div class="world-innovations-bar" id="world-innovations-bar"></div>
     <div class="world-stage-footer">
       <button type="button" class="world-live-spotlight" id="world-live-spotlight" onclick="openPortalsModal('all')" title="Clicca per aprire tutti i portali mondiali">
         <span class="spot-flag">🇮🇹</span>

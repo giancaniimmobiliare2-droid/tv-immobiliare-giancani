@@ -644,6 +644,39 @@
       white-space: nowrap;
       flex-shrink: 0;
     }
+    .world-innovations-bar {
+      width: calc(100% - 114px);
+      align-self: flex-start;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      flex-shrink: 0;
+    }
+    .world-innovations-bar::-webkit-scrollbar { display: none; }
+    .innov-pill {
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      border-radius: 999px;
+      padding: 3px 8px;
+      font-size: 9.2px;
+      font-weight: 800;
+      color: #e2e8f0;
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.88), rgba(30, 41, 59, 0.58));
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.25s ease;
+    }
+    .innov-pill.active {
+      color: #050814;
+      border-color: #fde047;
+      background: linear-gradient(135deg, #fde047, #38bdf8);
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.50);
+    }
 
     /* 🕴️ ANTONIO FIGURA INTERA (ACCANTO AL MONDO IN BENVENUTO -> CO-HOST IN BASSO A DESTRA) */
     #seller-antonio-stage {
@@ -966,13 +999,14 @@
   <!-- 🌍 MAPPAMONDO 3D METÀ SCHERMO SUPERIORE CON BANDIERINE AGENZIA (9:16) -->
   <section class="world-stage-wrap" id="world-stage-wrap" aria-label="Rete Portali Immobiliari nel Mondo">
     <div class="world-stage-header">
-      <div class="world-badge-row">🌍 <strong id="world-stats-countries">38</strong> PAESI • <strong id="world-stats-portals">49</strong> PORTALI MONDIALI</div>
+      <div class="world-badge-row">🌍 <strong id="world-stats-countries">38</strong> PAESI • <strong id="world-stats-portals">49</strong> PORTALI • 🚁 DRONI • 📸 TOUR 360° • 📡 TV 24H</div>
       <h2 class="world-hero-headline" id="world-hero-headline">PRESENTIAMO IL TUO IMMOBILE NEI PORTALI IMMOBILIARI DI TUTTO IL MONDO</h2>
     </div>
     <div class="world-svg-holder">
       <canvas id="world-fx-canvas"></canvas>
       <svg id="world-globe-svg" aria-label="Globo interattivo con bandierine Immobiliare Giancani"></svg>
     </div>
+    <div class="world-innovations-bar" id="world-innovations-bar"></div>
     <div class="world-stage-footer">
       <button type="button" class="world-live-spotlight" id="world-live-spotlight" onclick="openPortalsModal('all')">
         <span class="spot-flag">🇮🇹</span>

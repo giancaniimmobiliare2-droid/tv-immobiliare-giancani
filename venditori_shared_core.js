@@ -151,8 +151,8 @@
       saluto: saluto,
       icon: icon,
       kicker: icon + ' ' + saluto.toUpperCase() + ' DA IMMOBILIARE GIANCANI • FAVARA (AG)',
-      headline: icon + ' ' + saluto + '! Sono Antonio Giancani. Portiamo la tua casa in tutto il mondo!',
-      speech: saluto + '! Sono Antonio Giancani, titolare dell’Agenzia Immobiliare Giancani di Corso Vittorio Veneto 151 a Favara! Come vedi sul nostro mappamondo in diretta, presentiamo il tuo immobile nei portali immobiliari di tutto il mondo: ' + st.countriesCount + ' Paesi e ' + st.portalsCount + ' portali attivi tra Italia, Europa, Stati Uniti, Emirati Arabi, Cina e Australia, oltre ai nostri social, alla Diretta TV e a UniCredit SubitoCasa, valorizzando ogni singolo metro quadro! Cosa vuoi scoprire adesso: i nostri servizi o i documenti necessari per vendere? — Immobiliare Giancani',
+      headline: icon + ' ' + saluto + '! Sono Antonio Giancani. Mappamondo, Droni & Innovazione per la tua casa!',
+      speech: saluto + '! Sono Antonio Giancani, titolare dell’Agenzia Immobiliare Giancani di Corso Vittorio Veneto 151 a Favara! Come vedi sul nostro schermo, presentiamo il tuo immobile nei portali immobiliari di tutto il mondo usando tutte le migliori innovazioni tecnologiche: riprese aeree con droni in alta definizione, Virtual Tour a trecentosessanta gradi, rete internet in ' + st.countriesCount + ' Paesi e ' + st.portalsCount + ' portali mondiali, cinque canali social, Diretta TV ventiquattro ore su ventiquattro e UniCredit SubitoCasa, valorizzando ogni singolo metro quadro! Cosa vuoi scoprire subito: tutti i servizi e innovazioni o i documenti per vendere? — Immobiliare Giancani',
       bg: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1600&auto=format&fit=crop'
     };
   }
@@ -181,17 +181,17 @@
       speech: 'Ecco cosa facciamo per voi fin dal primo incontro! Controlliamo tutta la documentazione riguardante il vostro immobile, effettuiamo la visita fisica a casa, formuliamo la valutazione e stima verbale precisa sui metri quadri reali e vi assistiamo nella stipula dell’incarico di vendita — Immobiliare Giancani'
     },
     {
-      chip: '2. Foto, Tour 360° & Cartello',
-      kicker: '🏆 SERVIZIO 2 DI 7 • IMMAGINE ESCLUSIVA & VALORIZZAZIONE',
-      title: 'Fotografie Esclusive, Virtual Tour 360° e Cartello Vendesi',
+      chip: '2. Foto, Droni & Tour 360°',
+      kicker: '🏆 SERVIZIO 2 DI 7 • DRONI 4K, FOTO & TOUR VIRTUALE 360°',
+      title: 'Riprese con Droni, Fotografie Esclusive, Virtual Tour 360° e Cartello',
       col1Title: '💎 Cosa facciamo per voi e il vostro immobile',
-      col1Text: 'Realizziamo fotografie dedicate ad uso esclusivo della vendita e il Virtual Tour interattivo a 360 gradi per rendere ancora più interessante l’immobile e i suoi metri quadri. Se consentito dal Venditore, provvediamo anche all’affissione del cartello vendesi.',
+      col1Text: 'Realizziamo riprese aeree con droni, fotografie dedicate ad uso esclusivo della vendita e il Virtual Tour interattivo a 360 gradi per valorizzare l’immobile e tutti i suoi metri quadri esterni ed interni. Se consentito dal Venditore, affiggiamo anche il cartello vendesi.',
       col2Title: '🚀 Il vantaggio concreto per te venditore',
-      col2Text: 'Gli acquirenti esplorano ogni ambiente virtualmente da casa propria 24 ore su 24, arrivando alla visita fisica già convinti.',
-      tags: ['Fotografie Uso Esclusivo Vendita', 'Virtual Tour a 360 Gradi', 'Affissione Cartello (se consentito)'],
+      col2Text: 'Gli acquirenti sorvolano la proprietà grazie alle riprese con drone ed esplorano ogni stanza in 360 gradi da casa propria 24 ore su 24, arrivando alla visita fisica già convinti.',
+      tags: ['Riprese Aeree Droni 4K', 'Fotografie Uso Esclusivo', 'Virtual Tour a 360 Gradi', 'Affissione Cartello (se consentito)'],
       img: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1600&auto=format&fit=crop',
       pose: 'present_left',
-      speech: 'Secondo servizio che realizziamo per voi: scatti fotografici professionali dedicati ad uso esclusivo della vendita e Virtual Tour interattivo a trecentosessanta gradi per far emergere ogni ambiente. E su vostra autorizzazione, affiggiamo anche il cartello vendesi — Immobiliare Giancani'
+      speech: 'Secondo servizio ad alta tecnologia: riprese aeree con droni in alta definizione, scatti fotografici professionali dedicati ad uso esclusivo della vendita e Virtual Tour interattivo a trecentosessanta gradi per valorizzare ogni metro quadro interno ed esterno — Immobiliare Giancani'
     },
     {
       chip: '3. Sito & Tutti i Social',
@@ -545,9 +545,104 @@
   }
 
   // ═══════════════════════════════════════════════════════════════════════════
-  // ✨ EFFETTI PARTICOLARI OLOGRAFICI & PARTICELLE 60 FPS ATTORNO AL GLOBO
+  // ✨ EFFETTI PARTICOLARI: GLOBO, DRONI IN VOLO, RETE INTERNET & INNOVAZIONI 60 FPS
   // ═══════════════════════════════════════════════════════════════════════════
   let worldFxBurst = 0;
+
+  const AGENCY_INNOVATIONS = [
+    { id: 'droni',   icon: '🚁', label: 'Droni 4K FPV',       action: 'service', idx: 1, msg: 'Con i nostri droni cinematografici mostriamo dall’alto il tuo immobile, terrazze, giardino e contesto panoramico per catturare subito l’attenzione degli acquirenti — Immobiliare Giancani' },
+    { id: 'portali', icon: '🌐', label: 'Rete Internet 49 Portali', action: 'portals', idx: 3, msg: 'La nostra rete internet pubblica in tempo reale il tuo immobile su quarantanove portali in trentotto Paesi tra Italia, Europa, America, Emirati e Asia — Immobiliare Giancani' },
+    { id: 'tour360', icon: '📸', label: 'Virtual Tour 360°',  action: 'service', idx: 1, msg: 'Grazie al Virtual Tour a trecentosessanta gradi gli acquirenti visitano ogni ambiente stanza per stanza da tutto il mondo ventiquattro ore su ventiquattro — Immobiliare Giancani' },
+    { id: 'tv24',    icon: '📡', label: 'Diretta TV Live 24H', action: 'service', idx: 2, msg: 'La tua casa entra nella nostra Diretta Televisiva Interattiva 24 ore su 24 su YouTube, Facebook e smartphone con avatar parlante e schede live — Immobiliare Giancani' },
+    { id: 'social',  icon: '📱', label: '5 Social & Reels',   action: 'service', idx: 2, msg: 'Diffondiamo video verticali e storie dedicate su Facebook, Instagram, TikTok, YouTube Shorts e Telegram per massimizzare contatti rapidi e mirati — Immobiliare Giancani' },
+    { id: 'unicred', icon: '🏦', label: 'UniCredit SubitoCasa', action: 'service', idx: 4, msg: 'In collaborazione con UniCredit SubitoCasa attiviamo filiali fisiche in tutta Italia e campagne social con cookie commerciali su acquirenti in target — Immobiliare Giancani' }
+  ];
+  let activeInnovIdx = 0;
+
+  function renderInnovationsBar() {
+    const bar = document.getElementById('world-innovations-bar');
+    if (!bar) return;
+    bar.innerHTML = AGENCY_INNOVATIONS.map((inn, i) =>
+      `<button type="button" class="innov-pill ${i === activeInnovIdx ? 'active' : ''}" onclick="triggerAgencyInnovation(${i})">` +
+      `<span>${inn.icon}</span><span>${inn.label}</span></button>`
+    ).join('');
+  }
+
+  window.triggerAgencyInnovation = function(idx) {
+    const inn = AGENCY_INNOVATIONS[idx % AGENCY_INNOVATIONS.length];
+    if (!inn) return;
+    activeInnovIdx = idx % AGENCY_INNOVATIONS.length;
+    worldFxBurst = 1;
+    renderInnovationsBar();
+    unlockSellerMasterAudio();
+    if (inn.action === 'portals') {
+      window.openPortalsModal('all');
+      speakSellerText(inn.msg, 'explain_points');
+    } else {
+      window.switchSellerTab('servizi', false);
+      window.selectSellerTopic(inn.idx, true);
+      speakSellerText(inn.msg, 'arms_raised');
+    }
+  };
+
+  function drawDroneSprite(ctx, x, y, scale, t, flipX, beamColor) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.scale(flipX ? -scale : scale, scale);
+
+    // Fascio laser / ripresa telecamera verso il globo
+    const beamGrad = ctx.createLinearGradient(0, 4, -22, 46);
+    beamGrad.addColorStop(0, beamColor || 'rgba(56, 189, 248, 0.36)');
+    beamGrad.addColorStop(1, 'rgba(56, 189, 248, 0)');
+    ctx.fillStyle = beamGrad;
+    ctx.beginPath();
+    ctx.moveTo(0, 4);
+    ctx.lineTo(-26, 46);
+    ctx.lineTo(14, 48);
+    ctx.closePath();
+    ctx.fill();
+
+    // Bracci del drone
+    ctx.strokeStyle = '#e2e8f0';
+    ctx.lineWidth = 2.4;
+    ctx.beginPath();
+    ctx.moveTo(-17, -4);
+    ctx.lineTo(17, -4);
+    ctx.stroke();
+
+    // Corpo centrale aerodinamico + camera gimbal
+    ctx.fillStyle = '#facc15';
+    ctx.beginPath();
+    ctx.roundRect(-8, -6, 16, 7, 3);
+    ctx.fill();
+    ctx.fillStyle = '#0f172a';
+    ctx.beginPath();
+    ctx.arc(2, 3, 3.2, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = '#38bdf8';
+    ctx.beginPath();
+    ctx.arc(2.8, 3, 1.4, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Eliche rotanti con scia luminosa
+    [-16, 16].forEach((rx, idx) => {
+      const spinW = 6 + Math.abs(Math.sin(t * 28 + idx)) * 9;
+      ctx.strokeStyle = 'rgba(186, 230, 253, 0.92)';
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      ctx.moveTo(rx - spinW, -8);
+      ctx.lineTo(rx + spinW, -8);
+      ctx.stroke();
+
+      // LED di volo lampeggiante
+      ctx.fillStyle = (Math.sin(t * 9 + idx * 3) > 0) ? '#34d399' : '#f43f5e';
+      ctx.beginPath();
+      ctx.arc(rx, -4.5, 1.8, 0, Math.PI * 2);
+      ctx.fill();
+    });
+
+    ctx.restore();
+  }
 
   function initWorldFxCanvas() {
     const canvas = document.getElementById('world-fx-canvas');
@@ -556,9 +651,9 @@
     canvas._fxRunning = true;
     const ctx = canvas.getContext('2d');
 
-    const stars = Array.from({ length: 54 }, (_, i) => ({
+    const stars = Array.from({ length: 58 }, (_, i) => ({
       angle: Math.random() * Math.PI * 2,
-      radiusScale: 0.72 + Math.random() * 0.65,
+      radiusScale: 0.72 + Math.random() * 0.68,
       speed: (0.0018 + Math.random() * 0.0032) * (i % 2 === 0 ? 1 : -1),
       size: 1.1 + Math.random() * 2.5,
       phase: Math.random() * Math.PI * 2,
@@ -585,7 +680,6 @@
       ctx.translate(cx, cy);
       ctx.rotate(tiltRad);
 
-      // Anello luminoso principale
       ctx.beginPath();
       ctx.ellipse(0, 0, rx, ry, 0, 0, Math.PI * 2);
       ctx.strokeStyle = glowRgba;
@@ -595,7 +689,6 @@
       ctx.stroke();
       ctx.setLineDash([]);
 
-      // Cometa di luce che orbita sull'anello
       const ang = t * 1.15 + phaseOffset;
       for (let tail = 8; tail >= 0; tail--) {
         const a = ang - tail * 0.085;
@@ -640,19 +733,19 @@
 
         // 1. Aurora circolare pulsante attorno alla Terra
         const pulse = 1 + Math.sin(t * 2.1) * 0.04;
-        const aura = ctx.createRadialGradient(cx, cy, baseR * 0.55, cx, cy, baseR * 1.38 * pulse);
+        const aura = ctx.createRadialGradient(cx, cy, baseR * 0.55, cx, cy, baseR * 1.42 * pulse);
         aura.addColorStop(0, 'rgba(56, 189, 248, 0.0)');
-        aura.addColorStop(0.68, 'rgba(14, 165, 233, 0.24)');
-        aura.addColorStop(0.84, 'rgba(250, 204, 21, 0.16)');
+        aura.addColorStop(0.68, 'rgba(14, 165, 233, 0.26)');
+        aura.addColorStop(0.84, 'rgba(250, 204, 21, 0.18)');
         aura.addColorStop(1, 'rgba(4, 8, 20, 0.0)');
         ctx.fillStyle = aura;
         ctx.beginPath();
-        ctx.arc(cx, cy, baseR * 1.42 * pulse, 0, Math.PI * 2);
+        ctx.arc(cx, cy, baseR * 1.45 * pulse, 0, Math.PI * 2);
         ctx.fill();
 
-        // 2. Due anelli orbitali inclinati con comete luminose
-        drawOrbitRing(cx, cy, baseR * 1.18, baseR * 0.36, -0.34, t, 0, '#facc15', 'rgba(250, 204, 21, 0.42)');
-        drawOrbitRing(cx, cy, baseR * 1.24, baseR * 0.34, 0.38, -t * 0.85, 2.2, '#38bdf8', 'rgba(56, 189, 248, 0.38)');
+        // 2. Due anelli orbitali inclinati (Rete Internet & Satelliti) con comete luminose
+        drawOrbitRing(cx, cy, baseR * 1.18, baseR * 0.36, -0.34, t, 0, '#facc15', 'rgba(250, 204, 21, 0.46)');
+        drawOrbitRing(cx, cy, baseR * 1.24, baseR * 0.34, 0.38, -t * 0.85, 2.2, '#38bdf8', 'rgba(56, 189, 248, 0.42)');
 
         // 3. Particelle dorate e ciano scintillanti
         stars.forEach(st => {
@@ -667,7 +760,16 @@
           ctx.fill();
         });
 
-        // 4. Onda d'urto radar al cambio Paese in evidenza
+        // 4. Droni 4K in volo dinamico sopra e attorno al mappamondo
+        const d1x = cx + Math.sin(t * 0.85) * baseR * 0.92;
+        const d1y = cy - baseR * 0.84 + Math.cos(t * 1.7) * 12;
+        drawDroneSprite(ctx, d1x, d1y, Math.max(1.05, baseR / 118), t, Math.cos(t * 0.85) < 0, 'rgba(56, 189, 248, 0.44)');
+
+        const d2x = cx - Math.sin(t * 0.65 + 1.3) * baseR * 0.96;
+        const d2y = cy + baseR * 0.68 + Math.sin(t * 1.5) * 10;
+        drawDroneSprite(ctx, d2x, d2y, Math.max(0.95, baseR / 128), t + 1.4, Math.cos(t * 0.65 + 1.3) > 0, 'rgba(250, 204, 21, 0.40)');
+
+        // 5. Onda d'urto radar al cambio Paese / Innovazione
         if (worldFxBurst > 0) {
           burstRadius = baseR * 0.25;
           burstAlpha = 0.85;
@@ -691,6 +793,7 @@
 
   function initWorldGlobe(retryCount) {
     initWorldFxCanvas();
+    renderInnovationsBar();
     const svgNode = document.getElementById('world-globe-svg');
     if (!svgNode || globeState.initialized) return;
     if (typeof window.d3 === 'undefined') {
@@ -982,6 +1085,8 @@
       if (!document.body.classList.contains('mode-welcome')) return;
       if (Date.now() < manualPauseUntil) return;
       globeState.spotlightIdx = (globeState.spotlightIdx + 1) % worldCountries.length;
+      activeInnovIdx = (activeInnovIdx + 1) % AGENCY_INNOVATIONS.length;
+      renderInnovationsBar();
       worldFxBurst = 1;
       updateSpotlightBanner(worldCountries[globeState.spotlightIdx]);
       redraw();
@@ -1389,7 +1494,7 @@
   };
 
   window.VENDITORI_SHARED_CORE = {
-    version: '2026.12.04-world-globe-fx-v4',
+    version: '2026.12.04-innovazioni-droni-v5',
     variant: VIEW_CFG.variant,
     documentCount: DOCUMENTI_VENDITA.length,
     serviceCount: SERVIZI_GIANCANI.length,
