@@ -544,7 +544,153 @@
     if (pEl) pEl.textContent = String(st.portalsCount);
   }
 
+  // ═══════════════════════════════════════════════════════════════════════════
+  // ✨ EFFETTI PARTICOLARI OLOGRAFICI & PARTICELLE 60 FPS ATTORNO AL GLOBO
+  // ═══════════════════════════════════════════════════════════════════════════
+  let worldFxBurst = 0;
+
+  function initWorldFxCanvas() {
+    const canvas = document.getElementById('world-fx-canvas');
+    const holder = canvas ? canvas.parentElement : null;
+    if (!canvas || !holder || canvas._fxRunning) return;
+    canvas._fxRunning = true;
+    const ctx = canvas.getContext('2d');
+
+    const stars = Array.from({ length: 54 }, (_, i) => ({
+      angle: Math.random() * Math.PI * 2,
+      radiusScale: 0.72 + Math.random() * 0.65,
+      speed: (0.0018 + Math.random() * 0.0032) * (i % 2 === 0 ? 1 : -1),
+      size: 1.1 + Math.random() * 2.5,
+      phase: Math.random() * Math.PI * 2,
+      gold: i % 3 !== 0
+    }));
+
+    let burstRadius = 0;
+    let burstAlpha = 0;
+    let lastTs = 0;
+
+    function resize() {
+      const w = Math.max(240, holder.clientWidth || 380);
+      const h = Math.max(200, holder.clientHeight || 360);
+      if (canvas.width !== w || canvas.height !== h) {
+        canvas.width = w;
+        canvas.height = h;
+      }
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    function drawOrbitRing(cx, cy, rx, ry, tiltRad, t, phaseOffset, colorHex, glowRgba) {
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(tiltRad);
+
+      // Anello luminoso principale
+      ctx.beginPath();
+      ctx.ellipse(0, 0, rx, ry, 0, 0, Math.PI * 2);
+      ctx.strokeStyle = glowRgba;
+      ctx.lineWidth = 1.5;
+      ctx.setLineDash([7, 9]);
+      ctx.lineDashOffset = -t * 28 * (phaseOffset > 0 ? 1 : -1);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // Cometa di luce che orbita sull'anello
+      const ang = t * 1.15 + phaseOffset;
+      for (let tail = 8; tail >= 0; tail--) {
+        const a = ang - tail * 0.085;
+        const px = Math.cos(a) * rx;
+        const py = Math.sin(a) * ry;
+        const alpha = (1 - tail / 9) * 0.92;
+        const rad = tail === 0 ? 4.2 : Math.max(1.0, 3.4 - tail * 0.32);
+        ctx.beginPath();
+        ctx.arc(px, py, rad, 0, Math.PI * 2);
+        ctx.fillStyle = tail === 0 ? '#ffffff' : colorHex;
+        ctx.globalAlpha = alpha;
+        ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+      ctx.restore();
+    }
+
+    function frame(ts) {
+      if (document.body.classList.contains('mode-welcome')) {
+        resize();
+        const dt = lastTs ? Math.min((ts - lastTs) / 1000, 0.05) : 0.016;
+        lastTs = ts;
+        const t = ts * 0.001;
+        const w = canvas.width;
+        const h = canvas.height;
+        let cx = w / 2;
+        let cy = h / 2;
+        let globePixelRadius = Math.min(w, h) * 0.42;
+        const svgEl = document.getElementById('world-globe-svg');
+        if (svgEl) {
+          const hRect = holder.getBoundingClientRect();
+          const sRect = svgEl.getBoundingClientRect();
+          if (sRect.width > 40 && sRect.height > 40) {
+            cx = (sRect.left - hRect.left) + sRect.width / 2;
+            cy = (sRect.top - hRect.top) + sRect.height / 2;
+            globePixelRadius = Math.min(sRect.width, sRect.height) * 0.445;
+          }
+        }
+        const baseR = globePixelRadius;
+
+        ctx.clearRect(0, 0, w, h);
+
+        // 1. Aurora circolare pulsante attorno alla Terra
+        const pulse = 1 + Math.sin(t * 2.1) * 0.04;
+        const aura = ctx.createRadialGradient(cx, cy, baseR * 0.55, cx, cy, baseR * 1.38 * pulse);
+        aura.addColorStop(0, 'rgba(56, 189, 248, 0.0)');
+        aura.addColorStop(0.68, 'rgba(14, 165, 233, 0.24)');
+        aura.addColorStop(0.84, 'rgba(250, 204, 21, 0.16)');
+        aura.addColorStop(1, 'rgba(4, 8, 20, 0.0)');
+        ctx.fillStyle = aura;
+        ctx.beginPath();
+        ctx.arc(cx, cy, baseR * 1.42 * pulse, 0, Math.PI * 2);
+        ctx.fill();
+
+        // 2. Due anelli orbitali inclinati con comete luminose
+        drawOrbitRing(cx, cy, baseR * 1.18, baseR * 0.36, -0.34, t, 0, '#facc15', 'rgba(250, 204, 21, 0.42)');
+        drawOrbitRing(cx, cy, baseR * 1.24, baseR * 0.34, 0.38, -t * 0.85, 2.2, '#38bdf8', 'rgba(56, 189, 248, 0.38)');
+
+        // 3. Particelle dorate e ciano scintillanti
+        stars.forEach(st => {
+          st.angle += st.speed;
+          const dist = baseR * st.radiusScale + Math.sin(t * 1.4 + st.phase) * 8;
+          const sx = cx + Math.cos(st.angle) * dist * 1.16;
+          const sy = cy + Math.sin(st.angle) * dist * 0.96;
+          const tw = 0.35 + 0.65 * Math.abs(Math.sin(t * 2.6 + st.phase));
+          ctx.beginPath();
+          ctx.arc(sx, sy, st.size, 0, Math.PI * 2);
+          ctx.fillStyle = st.gold ? `rgba(253, 224, 71, ${tw.toFixed(2)})` : `rgba(125, 211, 252, ${tw.toFixed(2)})`;
+          ctx.fill();
+        });
+
+        // 4. Onda d'urto radar al cambio Paese in evidenza
+        if (worldFxBurst > 0) {
+          burstRadius = baseR * 0.25;
+          burstAlpha = 0.85;
+          worldFxBurst = 0;
+        }
+        if (burstAlpha > 0.01) {
+          burstRadius += dt * baseR * 1.65;
+          burstAlpha *= Math.pow(0.18, dt);
+          ctx.beginPath();
+          ctx.arc(cx, cy, burstRadius, 0, Math.PI * 2);
+          ctx.strokeStyle = `rgba(250, 204, 21, ${burstAlpha.toFixed(2)})`;
+          ctx.lineWidth = 2.4;
+          ctx.stroke();
+        }
+      }
+      requestAnimationFrame(frame);
+    }
+
+    requestAnimationFrame(frame);
+  }
+
   function initWorldGlobe(retryCount) {
+    initWorldFxCanvas();
     const svgNode = document.getElementById('world-globe-svg');
     if (!svgNode || globeState.initialized) return;
     if (typeof window.d3 === 'undefined') {
@@ -659,6 +805,7 @@
       .append('g')
       .attr('class', 'agency-flag-pin')
       .style('cursor', 'pointer')
+      .style('--flag-delay', function(_, i) { return ((i % 7) * 0.28).toFixed(2) + 's'; })
       .on('click', function(event, d) {
         event.stopPropagation();
         manualPauseUntil = Date.now() + 8000;
@@ -835,6 +982,7 @@
       if (!document.body.classList.contains('mode-welcome')) return;
       if (Date.now() < manualPauseUntil) return;
       globeState.spotlightIdx = (globeState.spotlightIdx + 1) % worldCountries.length;
+      worldFxBurst = 1;
       updateSpotlightBanner(worldCountries[globeState.spotlightIdx]);
       redraw();
     }, 2800);
@@ -1241,7 +1389,7 @@
   };
 
   window.VENDITORI_SHARED_CORE = {
-    version: '2026.12.04-world-globe-v3',
+    version: '2026.12.04-world-globe-fx-v4',
     variant: VIEW_CFG.variant,
     documentCount: DOCUMENTI_VENDITA.length,
     serviceCount: SERVIZI_GIANCANI.length,
