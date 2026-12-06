@@ -42,6 +42,7 @@
       tags: ['Estremi Notaio e Data Atto', 'Dichiarazione di Successione', 'Voltura Catastale', 'Codice Fiscale Proprietari'],
       img: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=1600&auto=format&fit=crop',
       docPreview: 'docs_venditori/doc_1_atto.png',
+      audioKey: 'doc_0',
       pose: 'welcome_open',
       speech: 'Benvenuti cari proprietari! Il primo documento fondamentale per mettere in vendita il vostro immobile è l’Atto di Provenienza, cioè il rogito notarile, la successione o la donazione. Serve a dimostrare con certezza la piena proprietà. Se lo avete smarrito, bastano documento d’identità ed estremi catastali per richiederne copia autentica in Archivio Notarile o in Conservatoria — Immobiliare Giancani'
     },
@@ -56,6 +57,7 @@
       tags: ['Delega Firmata Proprietario', 'Carta d’Identità e Codice Fiscale', 'Rilievo Metri Quadri Reali', 'Pratica DOCFA se variata'],
       img: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1600&auto=format&fit=crop',
       docPreview: 'docs_venditori/doc_2_catasto.png',
+      audioKey: 'doc_1',
       pose: 'explain_points',
       speech: 'Il secondo pilastro è composto da Visura Storica e Planimetria Catastale. Servono a verificare i dati fiscali, la superficie in metri quadri e l’esatta distribuzione interna delle stanze. Per ottenerle subito dal portale telematico bastano una semplice delega e il vostro documento d’identità — Immobiliare Giancani'
     },
@@ -70,6 +72,7 @@
       tags: ['Delega Accesso Atti Comune', 'Precedenti Licenze / Sanatorie', 'Certificato di Agibilità / SCA', 'Relazione Tecnica Integrata'],
       img: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=1600&auto=format&fit=crop',
       docPreview: 'docs_venditori/doc_3_urbanistica.png',
+      audioKey: 'doc_2',
       pose: 'present_left',
       speech: 'Terzo documento decisivo: la Conformità Urbanistica ed Edilizia insieme al Certificato di Agibilità. Serve a garantire all’acquirente e alla banca erogatrice del mutuo l’assenza di abusi edilizi. Per realizzarla richiediamo l’accesso agli atti in Comune con delega del proprietario e rilievo tecnico accurato — Immobiliare Giancani'
     },
@@ -84,6 +87,7 @@
       tags: ['Libretto Caldaia / Climatizzatori', 'Controllo Fumi Aggiornato', 'Planimetria e Visura Catastale', 'Sopralluogo Certificatore'],
       img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop',
       docPreview: 'docs_venditori/doc_4_ape.png',
+      audioKey: 'doc_3',
       pose: 'gesturing',
       speech: 'Quarto documento: l’Attestato di Prestazione Energetica, detto APE. È obbligatorio sia per promuovere correttamente l’annuncio sia per firmare dal notaio. Per farlo realizzare rapidamente dal nostro tecnico convenzionato servono visura, planimetria catastale e il libretto dell’impianto termico o caldaia — Immobiliare Giancani'
     },
@@ -98,6 +102,7 @@
       tags: ['Carta d’Identità Valida', 'Tessera Sanitaria / C.F.', 'Estratto Atto di Matrimonio', 'Eventuale Sentenza Separazione'],
       img: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=1600&auto=format&fit=crop',
       docPreview: 'docs_venditori/doc_5_identita.png',
+      audioKey: 'doc_4',
       pose: 'confident_close',
       speech: 'Quinto punto: i documenti anagrafici e di stato civile di tutti i proprietari. Servono a verificare se l’immobile rientra in comunione o separazione dei beni. Basta richiedere in Comune o tramite SPID l’estratto per riassunto dell’atto di matrimonio o il certificato di stato libero — Immobiliare Giancani'
     },
@@ -112,6 +117,7 @@
       tags: ['Ispezione Ipotecaria Conservatoria', 'Conteggio Estintivo Banca', 'Liberatoria Amministratore', 'Regolamento Condominiale'],
       img: 'https://images.unsplash.com/photo-1554224154-26032ffc0d07?q=80&w=1600&auto=format&fit=crop',
       docPreview: 'docs_venditori/doc_6_mutuo_condominio.png',
+      audioKey: 'doc_5',
       pose: 'explain_points',
       speech: 'Sesto passaggio: verifica ipotecaria e condominiale. Anche se sulla casa c’è ancora un mutuo in corso si può vendere tranquillamente estinguendolo contestualmente al rogito: basta richiedere alla vostra banca il conteggio estintivo e all’amministratore la liberatoria delle spese condominiali — Immobiliare Giancani'
     },
@@ -126,6 +132,7 @@
       tags: ['Valutazione Reale in Metri Quadri', 'Modulo Antiriciclaggio', 'Piano Marketing Multicanale', 'Consegna Chiavi Opzionale'],
       img: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1600&auto=format&fit=crop',
       docPreview: 'docs_venditori/doc_7_incarico.png',
+      audioKey: 'doc_6',
       pose: 'arms_raised',
       speech: 'Settimo e ultimo passo: il Fascicolo Casa Sicura con l’Incarico di Vendita trasparente. Con tutti i documenti controllati in anticipo, il vostro immobile diventa immediatamente mutabile, sicuro e veloce da vendere al miglior prezzo di mercato — Immobiliare Giancani'
     }
@@ -140,19 +147,23 @@
     const st = getWorldNetworkStats();
     let saluto = 'Buonasera';
     let icon = '🌙';
+    let audioKey = 'greeting_evening';
     if (h >= 5 && h < 13) {
       saluto = 'Buongiorno';
       icon = '☀️';
+      audioKey = 'greeting_morning';
     } else if (h >= 13 && h < 18) {
       saluto = 'Buon pomeriggio';
       icon = '🌤️';
+      audioKey = 'greeting_afternoon';
     }
     return {
       saluto: saluto,
       icon: icon,
+      audioKey: audioKey,
       kicker: icon + ' ' + saluto.toUpperCase() + ' DA IMMOBILIARE GIANCANI • FAVARA (AG)',
       headline: icon + ' ' + saluto + '! Sono Antonio Giancani. Mappamondo, Droni & Innovazione per la tua casa!',
-      speech: saluto + '! Sono Antonio Giancani, titolare dell’Agenzia Immobiliare Giancani di Corso Vittorio Veneto 151 a Favara! Come vedi sul nostro schermo, presentiamo il tuo immobile nei portali immobiliari di tutto il mondo usando tutte le migliori innovazioni tecnologiche: riprese aeree con droni in alta definizione, Virtual Tour a trecentosessanta gradi, rete internet in ' + st.countriesCount + ' Paesi e ' + st.portalsCount + ' portali mondiali, cinque canali social, Diretta TV ventiquattro ore su ventiquattro e UniCredit RE Services, valorizzando ogni singolo metro quadro! Cosa vuoi scoprire subito: tutti i servizi e innovazioni o i documenti per vendere? — Immobiliare Giancani',
+      speech: saluto + '! Sono Antonio Giancani, titolare dell’Agenzia Immobiliare Giancani di Corso Vittorio Veneto 151 a Favara! Come vedi sul nostro schermo, presentiamo il tuo immobile nei portali immobiliari di tutto il mondo usando tutte le migliori innovazioni tecnologiche: riprese aeree con droni in alta definizione, Virtual Tour a trecentosessanta gradi, rete internet e progetto XML in ' + st.countriesCount + ' Paesi e ' + st.portalsCount + ' portali mondiali, cinque canali social, Diretta TV ventiquattro ore su ventiquattro e UniCredit RE Services, valorizzando ogni singolo metro quadro! Cosa vuoi scoprire subito: tutti i servizi e innovazioni o i documenti per vendere? — Immobiliare Giancani',
       bg: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1600&auto=format&fit=crop'
     };
   }
@@ -177,6 +188,7 @@
       col2Text: 'Parti sul mercato con prezzo giusto, documentazione già verificata e un incarico chiaro senza alcuna sorpresa fino al rogito.',
       tags: ['Controllo Documentazione Immobile', 'Visita Fisica in Casa', 'Valutazione & Stima Verbale', 'Assistenza Stipula Incarico'],
       img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop',
+      audioKey: 'srv_0',
       pose: 'welcome_open',
       speech: 'Ecco cosa facciamo per voi fin dal primo incontro! Controlliamo tutta la documentazione riguardante il vostro immobile, effettuiamo la visita fisica a casa, formuliamo la valutazione e stima verbale precisa sui metri quadri reali e vi assistiamo nella stipula dell’incarico di vendita — Immobiliare Giancani'
     },
@@ -190,6 +202,7 @@
       col2Text: 'Gli acquirenti sorvolano la proprietà grazie alle riprese con drone ed esplorano ogni stanza in 360 gradi da casa propria 24 ore su 24, arrivando alla visita fisica già convinti.',
       tags: ['Riprese Aeree Droni 4K', 'Fotografie Uso Esclusivo', 'Virtual Tour a 360 Gradi', 'Affissione Cartello (se consentito)'],
       img: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1600&auto=format&fit=crop',
+      audioKey: 'srv_1',
       pose: 'present_left',
       speech: 'Secondo servizio ad alta tecnologia: riprese aeree con droni in alta definizione, scatti fotografici professionali dedicati ad uso esclusivo della vendita e Virtual Tour interattivo a trecentosessanta gradi per valorizzare ogni metro quadro interno ed esterno — Immobiliare Giancani'
     },
@@ -203,6 +216,7 @@
       col2Text: 'Raggiungiamo migliaia di potenziali acquirenti locali e fuori sede ogni giorno tramite Storie, Reels, dirette live e canali dedicati.',
       tags: ['www.immobiliaregiancani.it', 'Facebook & Instagram', 'TikTok & YouTube', 'Canale Telegram & Diretta TV'],
       img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1600&auto=format&fit=crop',
+      audioKey: 'srv_2',
       pose: 'arms_raised',
       speech: 'Terzo punto fondamentale: cosa facciamo per promuovere al massimo la vostra casa! Pubblichiamo sul sito ufficiale immobiliaregiancani.it e su tutti i nostri social: Facebook, Telegram, TikTok, YouTube e Instagram, oltre alla nostra Diretta TV H24 — Immobiliare Giancani'
     },
@@ -217,6 +231,7 @@
       tags: ['38 Paesi Attivi nel Mondo', '49 Portali Italia • Europa • Mondo', 'Feed XML Kyero • Trovit • Caasa', 'OffroCasa • PropertyList • Onora • blueHOMES'],
       openPortalsModalCta: true,
       img: 'https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=1600&auto=format&fit=crop',
+      audioKey: 'srv_3',
       pose: 'explain_points',
       speech: 'Quarto servizio esclusivo: presentiamo il tuo immobile nei portali immobiliari di tutto il mondo! Siamo attivi in ben trentotto Paesi su quarantanove portali tra Italia, Spagna, Francia, Germania, Regno Unito, Svizzera, Paesi Bassi, Stati Uniti, Emirati Arabi, Cina, Brasile e Australia tramite feed XML ufficiali — Immobiliare Giancani'
     },
@@ -230,6 +245,7 @@
       col2Text: 'Attiviamo inoltre la pubblicazione sui social tramite cookie commerciali mirati verso utenti che cercano attivamente immobili con caratteristiche affini ai tuoi metri quadri.',
       tags: ['Filiali UniCredit & RE Services Italia', 'www.unicreditres.it', 'Portali Partner UniCredit', 'Social tramite Cookie Commerciali'],
       img: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1600&auto=format&fit=crop',
+      audioKey: 'srv_4',
       pose: 'confident_close',
       speech: 'Quinto pilastro esclusivo: i servizi aggiuntivi in collaborazione con UniCredit RE Services! Avrete reperibilità fisica in tutta Italia tramite i consulenti e le filiali UniCredit RE Services e UniCredit, pubblicazione sul sito ufficialissimo unicreditres.it, sui relativi portali immobiliari e sui social tramite cookie commerciali — Immobiliare Giancani'
     },
@@ -243,6 +259,7 @@
       col2Text: 'Siamo sempre reperibili in orari d’ufficio nella sede di Corso Vittorio Veneto 151 a Favara e al numero Tel. 320 166 7156.',
       tags: ['Report Visualizzazioni & Visite', 'Accompagnamento Acquirenti', 'Sede Corso Vittorio Veneto 151 Favara', 'Tel. 320 166 7156'],
       img: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=1600&auto=format&fit=crop',
+      audioKey: 'srv_5',
       pose: 'gesturing',
       speech: 'Sesto impegno verso ogni venditore: accompagniamo personalmente e forniamo tutte le informazioni utili ai possibili acquirenti in sede ed oltre, vi consegniamo un report immobiliare personalizzato con visualizzazioni e visite fisiche, e siamo sempre reperibili in Corso Vittorio Veneto 151 a Favara o al numero 3201667156 — Immobiliare Giancani'
     },
@@ -256,6 +273,7 @@
       col2Text: 'Coordiniamo perizie, note bancarie, geometra e notaio affinché incassiate il saldo in totale sicurezza giuridica.',
       tags: ['Aggiornamento Costante Trattative', 'Sottoscrizione Proposte d’Acquisto', 'Assistenza Fino al Rogito Notarile'],
       img: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=1600&auto=format&fit=crop',
+      audioKey: 'srv_6',
       pose: 'confident_close',
       speech: 'Settimo e decisivo servizio: aggiornamento costante in presenza di acquirenti e durante tutte le trattative in corso, sottoscrizione delle proposte d’acquisto e assistenza completa dalla stipula dell’incarico fino alla firma del Rogito Notarile — Immobiliare Giancani'
     }
@@ -299,6 +317,9 @@
     return g;
   }
 
+  let pendingBlockedClip = null;
+  let audioWatchdog = null;
+
   function showSellerUnlockPill(show) {
     const pill = document.getElementById('seller-audio-unlock-pill');
     if (pill) pill.classList.toggle('visible', !!show && !audioMuted);
@@ -309,20 +330,17 @@
     sellerAudioUnlocked = true;
     showSellerUnlockPill(false);
     try {
-      masterAudio.src = SILENT_WAV;
-      const pr = masterAudio.play();
-      if (pr && typeof pr.catch === 'function') pr.catch(function(){});
-    } catch(e) {}
-    try {
       if (window.speechSynthesis) window.speechSynthesis.resume();
     } catch(e) {}
   }
 
   // ═══════════════════════════════════════════════════════════════════════════
-  // 🎙️ MOTORE VOCALE UNIFICATO (IDENTICO SU 16:9, 9:16 & VENDITORI)
+  // 🎙️ MOTORE VOCALE ISTANTANEO (< 50MS CON MP3 NEURALI PRE-CARICATI)
   // ═══════════════════════════════════════════════════════════════════════════
   function stopSellerVoice() {
     speakGen++;
+    pendingBlockedClip = null;
+    if (audioWatchdog) { clearTimeout(audioWatchdog); audioWatchdog = null; }
     try {
       masterAudio.onended = null;
       masterAudio.onerror = null;
@@ -333,19 +351,63 @@
     isSpeaking = false;
   }
 
+  function resumeBlockedVoiceSync() {
+    if (audioMuted) return false;
+    unlockSellerMasterAudio();
+    if (pendingBlockedClip && masterAudio.src && pendingBlockedClip.audioKey && masterAudio.src.indexOf(pendingBlockedClip.audioKey + '.mp3') !== -1) {
+      const clip = pendingBlockedClip;
+      pendingBlockedClip = null;
+      const myGen = speakGen;
+      if (window._sellerRenderer && clip.pose) {
+        window._sellerRenderer.setPose(clip.pose, 0.52);
+      }
+      masterAudio.onplay = function() {
+        if (myGen !== speakGen) return;
+        isSpeaking = true;
+        sellerAudioUnlocked = true;
+        showSellerUnlockPill(false);
+      };
+      masterAudio.onended = function() {
+        if (myGen !== speakGen) return;
+        isSpeaking = false;
+        if (typeof clip.onDone === 'function') clip.onDone();
+      };
+      masterAudio.onerror = function() {
+        if (myGen !== speakGen) return;
+        isSpeaking = false;
+        speakSellerText(clip.text, clip.pose, clip.onDone, null);
+      };
+      try {
+        masterAudio.currentTime = 0;
+      } catch(e) {}
+      isSpeaking = true;
+      const pr = masterAudio.play();
+      if (pr && typeof pr.catch === 'function') {
+        pr.catch(function() {
+          isSpeaking = false;
+          if (!playSellerWebSpeechFallback(clip.text, myGen, clip.onDone)) {
+            speakSellerText(clip.text, clip.pose, clip.onDone, null);
+          }
+        });
+      }
+      return true;
+    }
+    return false;
+  }
+
   function splitSellerSpeech(clean) {
     const rawSentences = (clean.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [clean]).map(s => s.trim()).filter(Boolean);
     const chunks = [];
     rawSentences.forEach(s => {
-      if (s.length <= 195) {
+      if (s.length <= 165) {
         chunks.push(s);
         return;
       }
       let rem = s;
-      while (rem.length > 195) {
-        let cut = rem.lastIndexOf(',', 190);
-        if (cut < 60) cut = rem.lastIndexOf(' ', 190);
-        if (cut < 40) cut = 190;
+      while (rem.length > 165) {
+        let cut = rem.lastIndexOf(',', 160);
+        if (cut < 50) cut = rem.lastIndexOf(' ', 160);
+        if (cut < 35) cut = 160;
         chunks.push(rem.slice(0, cut + 1).trim());
         rem = rem.slice(cut + 1).trim();
       }
@@ -374,7 +436,7 @@
       window.speechSynthesis.resume();
       const u = new SpeechSynthesisUtterance(text);
       u.lang = 'it-IT';
-      u.rate = 0.96;
+      u.rate = 0.98;
       u.pitch = 0.94;
       const v = pickBestItalianVoice();
       if (v) u.voice = v;
@@ -399,7 +461,7 @@
     }
   }
 
-  function speakSellerText(rawText, preferredPose, onDone) {
+  function speakSellerText(rawText, preferredPose, onDone, audioKey) {
     stopSellerVoice();
     const myGen = speakGen;
 
@@ -419,108 +481,112 @@
       return;
     }
 
-    const sentences = splitSellerSpeech(clean);
-    let sIdx = 0;
-
     function finishSpeech() {
       if (myGen !== speakGen) return;
+      if (audioWatchdog) { clearTimeout(audioWatchdog); audioWatchdog = null; }
       isSpeaking = false;
       if (typeof onDone === 'function') onDone();
     }
 
-    function fetchChunkSrc(seg, mode) {
-      if (mode === 0 && !isStaticHost && !cloudTtsFailed) {
-        return Promise.resolve('/tts?voice=it-IT-GiuseppeMultilingualNeural&rate=-1%25&text=' + encodeURIComponent(seg.substring(0, 210)));
-      }
-      if (mode === 1) {
-        return fetch('https://tiktok-tts.weilnet.workers.dev/api/generation', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ text: seg.substring(0, 200), voice: 'it_male_m18' })
-        }).then(r => {
-          if (!r.ok) throw new Error('HTTP ' + r.status);
-          return r.json();
-        }).then(j => {
-          if (!j || !j.data) throw new Error('Empty');
-          return 'data:audio/mp3;base64,' + j.data;
-        });
-      }
-      return Promise.resolve('https://translate.googleapis.com/translate_tts?ie=UTF-8&client=gtx&tl=it&q=' + encodeURIComponent(seg.substring(0, 180)));
+    // 1. PRIORITÀ ASSOLUTA: File MP3 locale neurale Giuseppe (< 20ms, zero attese esterne!)
+    if (audioKey) {
+      const localUrl = 'venditori_audio/' + audioKey + '.mp3';
+      let handled = false;
+      const failLocal = function(errObj) {
+        if (handled || myGen !== speakGen) return;
+        handled = true;
+        if (audioWatchdog) { clearTimeout(audioWatchdog); audioWatchdog = null; }
+        masterAudio.onended = null;
+        masterAudio.onerror = null;
+        masterAudio.onplay = null;
+        if (errObj && errObj.name === 'NotAllowedError') {
+          // Lascia localUrl pre-caricato pronto in RAM così al primo clic parte all'istante!
+          isSpeaking = false;
+          sellerAudioUnlocked = false;
+          pendingBlockedClip = { text: clean, pose: preferredPose, onDone: onDone, audioKey: audioKey };
+          showSellerUnlockPill(true);
+          return;
+        }
+        // Fallback immediato dinamico senza ritardi
+        speakSellerText(clean, preferredPose, onDone, null);
+      };
+
+      masterAudio.onplay = function() {
+        if (myGen !== speakGen) { try { masterAudio.pause(); } catch(e){} return; }
+        if (audioWatchdog) { clearTimeout(audioWatchdog); audioWatchdog = null; }
+        pendingBlockedClip = null;
+        isSpeaking = true;
+        sellerAudioUnlocked = true;
+        showSellerUnlockPill(false);
+      };
+      masterAudio.onended = function() {
+        if (!handled && myGen === speakGen) finishSpeech();
+      };
+      masterAudio.onerror = function() { failLocal(null); };
+      masterAudio.src = localUrl;
+      masterAudio.load();
+      audioWatchdog = setTimeout(function() {
+        if (!isSpeaking && !pendingBlockedClip && myGen === speakGen) failLocal(null);
+      }, 1800);
+      const pLocal = masterAudio.play();
+      if (pLocal && typeof pLocal.catch === 'function') pLocal.catch(failLocal);
+      return;
     }
 
-    function playNext(mode) {
+    // 2. Fallback dinamico veloce (< 1.1s max watchdog -> WebSpeech istantaneo!) per domande libere in chat
+    const sentences = splitSellerSpeech(clean);
+    let sIdx = 0;
+
+    function playDynamicNext() {
       if (myGen !== speakGen || audioMuted || sIdx >= sentences.length) {
         finishSpeech();
         return;
       }
       const curIdx = sIdx++;
       const seg = sentences[curIdx];
-      fetchChunkSrc(seg, mode).then(src => {
-        if (myGen !== speakGen) return;
-        let errHandled = false;
+      const gUrl = 'https://translate.googleapis.com/translate_tts?ie=UTF-8&client=gtx&tl=it&q=' + encodeURIComponent(seg.substring(0, 175));
+      let errHandled = false;
 
-        function onFail(errObj) {
-          if (errHandled || myGen !== speakGen) return;
-          errHandled = true;
-          masterAudio.onended = null;
-          masterAudio.onerror = null;
-          try { masterAudio.pause(); } catch(e) {}
-          if (errObj && errObj.name === 'NotAllowedError') {
-            isSpeaking = false;
-            sellerAudioUnlocked = false;
-            showSellerUnlockPill(true);
-            if (typeof onDone === 'function') setTimeout(onDone, 11000);
-            return;
-          }
-          if (mode === 0) {
-            cloudTtsFailed = true;
-            sIdx = curIdx;
-            playNext(1);
-          } else if (mode === 1) {
-            sIdx = curIdx;
-            playNext(2);
-          } else {
-            const remaining = sentences.slice(curIdx).join(' ');
-            if (!playSellerWebSpeechFallback(remaining, myGen, onDone)) {
-              finishSpeech();
-            }
-          }
+      function onDynFail(errObj) {
+        if (errHandled || myGen !== speakGen) return;
+        errHandled = true;
+        if (audioWatchdog) { clearTimeout(audioWatchdog); audioWatchdog = null; }
+        masterAudio.onended = null;
+        masterAudio.onerror = null;
+        try { masterAudio.pause(); } catch(e) {}
+        if (errObj && errObj.name === 'NotAllowedError') {
+          isSpeaking = false;
+          sellerAudioUnlocked = false;
+          pendingBlockedClip = { text: clean, pose: preferredPose, onDone: onDone, audioKey: null };
+          showSellerUnlockPill(true);
+          return;
         }
+        const remaining = sentences.slice(curIdx).join(' ');
+        if (!playSellerWebSpeechFallback(remaining, myGen, onDone)) {
+          finishSpeech();
+        }
+      }
 
-        masterAudio.onplay = () => {
-          if (myGen !== speakGen) { try { masterAudio.pause(); } catch(e){} return; }
-          isSpeaking = true;
-          sellerAudioUnlocked = true;
-          showSellerUnlockPill(false);
-        };
-        masterAudio.onended = () => {
-          if (errHandled || myGen !== speakGen) return;
-          playNext(mode);
-        };
-        masterAudio.onerror = () => onFail(null);
-        masterAudio.src = src;
-        const p = masterAudio.play();
-        if (p && typeof p.catch === 'function') p.catch(err => onFail(err));
-      }).catch(() => {
-        if (myGen !== speakGen) return;
-        if (mode === 0) {
-          cloudTtsFailed = true;
-          sIdx = curIdx;
-          playNext(1);
-        } else if (mode === 1) {
-          sIdx = curIdx;
-          playNext(2);
-        } else {
-          const remaining = sentences.slice(curIdx).join(' ');
-          if (!playSellerWebSpeechFallback(remaining, myGen, onDone)) {
-            finishSpeech();
-          }
-        }
-      });
+      masterAudio.onplay = function() {
+        if (myGen !== speakGen) { try { masterAudio.pause(); } catch(e){} return; }
+        if (audioWatchdog) { clearTimeout(audioWatchdog); audioWatchdog = null; }
+        isSpeaking = true;
+        sellerAudioUnlocked = true;
+        showSellerUnlockPill(false);
+      };
+      masterAudio.onended = function() {
+        if (!errHandled && myGen === speakGen) playDynamicNext();
+      };
+      masterAudio.onerror = function() { onDynFail(null); };
+      masterAudio.src = gUrl;
+      audioWatchdog = setTimeout(function() {
+        if (!isSpeaking && !pendingBlockedClip && myGen === speakGen) onDynFail(null);
+      }, 1100);
+      const p = masterAudio.play();
+      if (p && typeof p.catch === 'function') p.catch(onDynFail);
     }
 
-    const startMode = (!isStaticHost && !cloudTtsFailed) ? 0 : 1;
-    playNext(startMode);
+    playDynamicNext();
   }
 
   // ═══════════════════════════════════════════════════════════════════════════
@@ -550,12 +616,12 @@
   let worldFxBurst = 0;
 
   const AGENCY_INNOVATIONS = [
-    { id: 'droni',   icon: '🚁', label: 'Droni 4K FPV',       action: 'service', idx: 1, msg: 'Con i nostri droni cinematografici mostriamo dall’alto il tuo immobile, terrazze, giardino e contesto panoramico per catturare subito l’attenzione degli acquirenti — Immobiliare Giancani' },
-    { id: 'portali', icon: '🌐', label: 'Rete Internet 49 Portali', action: 'portals', idx: 3, msg: 'La nostra rete internet pubblica in tempo reale il tuo immobile su quarantanove portali in trentotto Paesi tra Italia, Europa, America, Emirati e Asia — Immobiliare Giancani' },
-    { id: 'tour360', icon: '📸', label: 'Virtual Tour 360°',  action: 'service', idx: 1, msg: 'Grazie al Virtual Tour a trecentosessanta gradi gli acquirenti visitano ogni ambiente stanza per stanza da tutto il mondo ventiquattro ore su ventiquattro — Immobiliare Giancani' },
-    { id: 'tv24',    icon: '📡', label: 'Diretta TV Live 24H', action: 'service', idx: 2, msg: 'La tua casa entra nella nostra Diretta Televisiva Interattiva 24 ore su 24 su YouTube, Facebook e smartphone con avatar parlante e schede live — Immobiliare Giancani' },
-    { id: 'social',  icon: '📱', label: '5 Social & Reels',   action: 'service', idx: 2, msg: 'Diffondiamo video verticali e storie dedicate su Facebook, Instagram, TikTok, YouTube Shorts e Telegram per massimizzare contatti rapidi e mirati — Immobiliare Giancani' },
-    { id: 'unicred', icon: '🏦', label: 'UniCredit RE Services', action: 'service', idx: 4, msg: 'In collaborazione con UniCredit RE Services attiviamo filiali fisiche in tutta Italia e campagne social con cookie commerciali su acquirenti in target — Immobiliare Giancani' }
+    { id: 'droni',   icon: '🚁', label: 'Droni 4K FPV',            audioKey: 'innov_0', action: 'service', idx: 1, msg: 'Con i nostri droni cinematografici mostriamo dall’alto il tuo immobile, terrazze, giardino e contesto panoramico per catturare subito l’attenzione degli acquirenti — Immobiliare Giancani' },
+    { id: 'portali', icon: '🌐', label: 'Progetto XML 49 Portali', audioKey: 'innov_1', action: 'portals', idx: 3, msg: 'La nostra rete internet con progetto XML pubblica in tempo reale il tuo immobile su quarantanove portali in trentotto Paesi tra Italia, Europa, America, Emirati e Asia — Immobiliare Giancani' },
+    { id: 'tour360', icon: '📸', label: 'Virtual Tour 360°',       audioKey: 'innov_2', action: 'service', idx: 1, msg: 'Grazie al Virtual Tour a trecentosessanta gradi gli acquirenti visitano ogni ambiente stanza per stanza da tutto il mondo ventiquattro ore su ventiquattro — Immobiliare Giancani' },
+    { id: 'tv24',    icon: '📡', label: 'Diretta TV Live 24H',     audioKey: 'innov_3', action: 'service', idx: 2, msg: 'La tua casa entra nella nostra Diretta Televisiva Interattiva 24 ore su 24 su YouTube, Facebook e smartphone con avatar parlante e schede live — Immobiliare Giancani' },
+    { id: 'social',  icon: '📱', label: '5 Social & Reels',        audioKey: 'innov_4', action: 'service', idx: 2, msg: 'Diffondiamo video verticali e storie dedicate su Facebook, Instagram, TikTok, YouTube Shorts e Telegram per massimizzare contatti rapidi e mirati — Immobiliare Giancani' },
+    { id: 'unicred', icon: '🏦', label: 'UniCredit RE Services',   audioKey: 'innov_5', action: 'service', idx: 4, msg: 'In collaborazione con UniCredit RE Services attiviamo filiali fisiche in tutta Italia e campagne social con cookie commerciali su acquirenti in target — Immobiliare Giancani' }
   ];
   let activeInnovIdx = 0;
 
@@ -577,11 +643,11 @@
     unlockSellerMasterAudio();
     if (inn.action === 'portals') {
       window.openPortalsModal('all');
-      speakSellerText(inn.msg, 'explain_points');
+      speakSellerText(inn.msg, 'explain_points', null, inn.audioKey);
     } else {
       window.switchSellerTab('servizi', false);
       window.selectSellerTopic(inn.idx, true);
-      speakSellerText(inn.msg, 'arms_raised');
+      speakSellerText(inn.msg, 'arms_raised', null, inn.audioKey);
     }
   };
 
@@ -1236,7 +1302,7 @@
     } else {
       msg = `Hai già ${readyCount} documenti pronti su sette! Per gli altri ${rem} documenti mancanti non preoccuparti: ci occupiamo noi in agenzia di recuperarli in Catasto, Comune o tramite tecnico convenzionato — Immobiliare Giancani`;
     }
-    speakSellerText(msg, rem === 0 ? 'arms_raised' : 'confident_close');
+    speakSellerText(msg, rem === 0 ? 'arms_raised' : 'confident_close', null, rem === 0 ? 'chk_all_done' : null);
   };
 
   window.selectSellerTopic = function(idx, manualClick) {
@@ -1317,7 +1383,7 @@
           }
         }, waitLeft);
       }
-    });
+    }, item.audioKey);
   };
 
   window.switchSellerTab = function(mode, fromAutoLoop) {
@@ -1347,14 +1413,14 @@
         bg.classList.add('pan-active');
       }
       initWorldGlobe();
-      speakSellerText(g.speech, 'welcome_open');
+      speakSellerText(g.speech, 'welcome_open', null, g.audioKey);
     } else if (mode === 'checklist') {
       document.getElementById('seller-topic-strip').innerHTML = '';
       if (welEl) welEl.classList.remove('visible');
       if (stdEl) stdEl.style.display = 'none';
       if (chkEl) chkEl.classList.add('visible');
       renderChecklist();
-      speakSellerText('Ecco la nostra Checklist Interattiva per i proprietari! Tocca i documenti che hai già a casa e scopri subito come ti aiutiamo a completare gratuitamente l’analisi del fascicolo — Immobiliare Giancani', 'explain_points');
+      speakSellerText('Ecco la nostra Checklist Interattiva per i proprietari! Tocca i documenti che hai già a casa e scopri subito come ti aiutiamo a completare gratuitamente l’analisi del fascicolo — Immobiliare Giancani', 'explain_points', null, 'chk_intro');
     } else {
       if (welEl) welEl.classList.remove('visible');
       currentIdx = 0;
@@ -1408,11 +1474,13 @@
     audioMuted = false;
     const btn = document.getElementById('seller-audio-btn');
     if (btn) { btn.textContent = '🔊 VOCE ATTIVA'; btn.classList.remove('muted'); }
+    if (resumeBlockedVoiceSync()) return;
     unlockSellerMasterAudio();
     if (currentMode === 'benvenuto') {
-      speakSellerText(getDynamicGreetingInfo().speech, 'welcome_open');
+      const g = getDynamicGreetingInfo();
+      speakSellerText(g.speech, 'welcome_open', null, g.audioKey);
     } else if (currentMode === 'checklist') {
-      speakSellerText('Voce attiva! Ecco la Checklist Interattiva: seleziona i documenti che hai già disponibili e al resto pensiamo noi — Immobiliare Giancani', 'explain_points');
+      speakSellerText('Ecco la nostra Checklist Interattiva per i proprietari! Tocca i documenti che hai già a casa e scopri subito come ti aiutiamo a completare gratuitamente l’analisi del fascicolo — Immobiliare Giancani', 'explain_points', null, 'chk_intro');
     } else {
       window.selectSellerTopic(currentIdx, true);
     }
@@ -1428,8 +1496,14 @@
     } else {
       unlockSellerMasterAudio();
       if (btn) { btn.textContent = '🔊 VOCE ATTIVA'; btn.classList.remove('muted'); }
-      if (currentMode === 'benvenuto') speakSellerText(getDynamicGreetingInfo().speech, 'welcome_open');
-      else if (currentMode !== 'checklist') window.selectSellerTopic(currentIdx, false);
+      if (currentMode === 'benvenuto') {
+        const g = getDynamicGreetingInfo();
+        speakSellerText(g.speech, 'welcome_open', null, g.audioKey);
+      } else if (currentMode === 'checklist') {
+        speakSellerText('Ecco la nostra Checklist Interattiva per i proprietari! Tocca i documenti che hai già a casa e scopri subito come ti aiutiamo a completare gratuitamente l’analisi del fascicolo — Immobiliare Giancani', 'explain_points', null, 'chk_intro');
+      } else {
+        window.selectSellerTopic(currentIdx, false);
+      }
     }
   };
 
@@ -1494,7 +1568,7 @@
   };
 
   window.VENDITORI_SHARED_CORE = {
-    version: '2026.12.04-innovazioni-droni-v5',
+    version: '2026.12.06-instant-voice-xml-v6',
     variant: VIEW_CFG.variant,
     documentCount: DOCUMENTI_VENDITA.length,
     serviceCount: SERVIZI_GIANCANI.length,
@@ -1505,11 +1579,16 @@
 
   function unlockOnInteraction(ev) {
     const wasUnlocked = sellerAudioUnlocked;
+    const isControlClick = !!(ev && ev.target && ev.target.closest && ev.target.closest('#seller-audio-btn, .topic-chip, .nav-round-btn, .mode-tab-btn, #seller-audio-unlock-pill, .welcome-choice-card, #btn-open-portals-explorer, #world-live-spotlight, .agency-flag-pin, .subdoc-cta-pill, .wp-filter-btn, .wp-close-btn, .innov-pill'));
+    if (!isControlClick && pendingBlockedClip && resumeBlockedVoiceSync()) return;
     unlockSellerMasterAudio();
-    const isControlClick = !!(ev && ev.target && ev.target.closest && ev.target.closest('#seller-audio-btn, .topic-chip, .nav-round-btn, .mode-tab-btn, #seller-audio-unlock-pill, .welcome-choice-card, #btn-open-portals-explorer, #world-live-spotlight, .agency-flag-pin, .subdoc-cta-pill, .wp-filter-btn, .wp-close-btn'));
     if (!wasUnlocked && !isControlClick && !isSpeaking && !audioMuted) {
-      if (currentMode === 'benvenuto') speakSellerText(getDynamicGreetingInfo().speech, 'welcome_open');
-      else if (currentMode !== 'checklist') window.selectSellerTopic(currentIdx, false);
+      if (currentMode === 'benvenuto') {
+        const g = getDynamicGreetingInfo();
+        speakSellerText(g.speech, 'welcome_open', null, g.audioKey);
+      } else if (currentMode !== 'checklist') {
+        window.selectSellerTopic(currentIdx, false);
+      }
     }
   }
   document.addEventListener('click', unlockOnInteraction, { capture: true, passive: true });
@@ -1588,9 +1667,15 @@
   }
 
   function bootSellerBroadcast() {
+    try { if (window.speechSynthesis) window.speechSynthesis.getVoices(); } catch(e) {}
     initSellerAvatar();
     renderChecklist();
     window.switchSellerTab('benvenuto', false);
+    setTimeout(function() {
+      ['doc_0.mp3', 'srv_0.mp3', 'innov_0.mp3'].forEach(function(fn) {
+        try { fetch('venditori_audio/' + fn, { cache: 'force-cache' }).catch(function(){}); } catch(e) {}
+      });
+    }, 1200);
   }
 
   if (document.readyState === 'loading') {

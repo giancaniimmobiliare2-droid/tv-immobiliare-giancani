@@ -370,35 +370,37 @@ function base64ToUint8Array(b64) {
 
 async function synthesizeFallbackNeuralMp3(text, female) {
   if (!female) {
-    // Voce maschile italiana Neurale calda e naturale (it_male_m18)
-    const segs = splitBytesSafe(text, 200);
-    const audioParts = [];
-    for (const seg of segs) {
-      const r = await fetch("https://tiktok-tts.weilnet.workers.dev/api/generation", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ text: seg, voice: "it_male_m18" }),
-      });
-      if (!r.ok) throw new Error(`Fallback male HTTP ${r.status}`);
-      const j = await r.json();
-      if (!j || !j.data) throw new Error("Fallback male empty data");
-      audioParts.push(base64ToUint8Array(j.data));
+    // Prova prima voce maschile it_male_m18 e in caso di blocco ripiega subito su Google TTS
+    try {
+      const segs = splitBytesSafe(text, 200);
+      const audioParts = [];
+      for (const seg of segs) {
+        const r = await fetch("https://tiktok-tts.weilnet.workers.dev/api/generation", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ text: seg, voice: "it_male_m18" }),
+        });
+        if (!r.ok) throw new Error(`Fallback male HTTP ${r.status}`);
+        const j = await r.json();
+        if (!j || !j.data) throw new Error("Fallback male empty data");
+        audioParts.push(base64ToUint8Array(j.data));
+      }
+      return mergeUint8Arrays(audioParts);
+    } catch (_) {
+      // Fallback rapido diretto senza 502
     }
-    return mergeUint8Arrays(audioParts);
-  } else {
-    // Voce femminile italiana pulita
-    const segs = splitBytesSafe(text, 180);
-    const audioParts = [];
-    for (const seg of segs) {
-      const gUrl = `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=gtx&tl=it&q=${encodeURIComponent(seg)}`;
-      const r = await fetch(gUrl, {
-        headers: { "User-Agent": "Mozilla/5.0" },
-      });
-      if (!r.ok) throw new Error(`Fallback female HTTP ${r.status}`);
-      audioParts.push(new Uint8Array(await r.arrayBuffer()));
-    }
-    return mergeUint8Arrays(audioParts);
   }
+  const segs = splitBytesSafe(text, 180);
+  const audioParts = [];
+  for (const seg of segs) {
+    const gUrl = `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=gtx&tl=it&q=${encodeURIComponent(seg)}`;
+    const r = await fetch(gUrl, {
+      headers: { "User-Agent": "Mozilla/5.0" },
+    });
+    if (!r.ok) throw new Error(`Fallback TTS HTTP ${r.status}`);
+    audioParts.push(new Uint8Array(await r.arrayBuffer()));
+  }
+  return mergeUint8Arrays(audioParts);
 }
 
 export default {
