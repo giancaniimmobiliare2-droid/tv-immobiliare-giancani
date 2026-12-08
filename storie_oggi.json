@@ -1,15 +1,178 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-08",
-  "aggiornato": "08/12/2026 19:33",
+  "aggiornato": "08/12/2026 20:18",
   "totale_previsti": 24,
+  "indice_corrente": 12,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
+    "facebook_antonio": "https://www.facebook.com/stories/108297671444008",
     "instagram": "https://www.instagram.com/giancani_immobiliare/",
     "youtube": "https://www.youtube.com/@immobiliaregiancani761/shorts",
-    "telegram": "https://t.me/immobiliaregiancani"
+    "telegram": "https://t.me/immobiliaregiancani",
+    "sito": "https://www.immobiliaregiancani.it/storie-immobiliari/"
   },
+  "coda_totale": [
+    {
+      "id": "Appartamento_4°_Piano_corso_Vittorio_Veneto_",
+      "titolo": "Appartamento 4° Piano corso Vittorio Veneto"
+    },
+    {
+      "id": "Appartamento_4_piano_con_ascensore_villaggio_Mosè",
+      "titolo": "Appartamento 4 piano con ascensore villaggio Mosè"
+    },
+    {
+      "id": "Casa_Singola_con_2_magazzini_fronte_strada_giardino",
+      "titolo": "Casa Singola con 2 magazzini fronte strada giardino"
+    },
+    {
+      "id": "Appartamento_4_piano_vista_panoramica_con_ascensore",
+      "titolo": "Appartamento 4 piano vista panoramica con ascensore"
+    },
+    {
+      "id": "Appartamento_4_piano_senza_Ascensore_Agrigento",
+      "titolo": "Appartamento 4 piano senza Ascensore Agrigento"
+    },
+    {
+      "id": "Casa_Singola_via_buggea",
+      "titolo": "Casa Singola via buggea"
+    },
+    {
+      "id": "Appartamento_4_piano_vi_Aldo_Moro",
+      "titolo": "Appartamento 4 piano vi Aldo Moro"
+    },
+    {
+      "id": "Appartamento_4_piano_con_ascensore_via_Aldo_moro",
+      "titolo": "Appartamento 4 piano con ascensore via Aldo moro"
+    },
+    {
+      "id": "Appartamento_2_piano_grezzo_favara",
+      "titolo": "Appartamento 2 piano grezzo favara"
+    },
+    {
+      "id": "Cannero_Riviera_lago_Maggiore_",
+      "titolo": "Cannero Riviera lago Maggiore"
+    },
+    {
+      "id": "Terreno_17.000_mq_a_35.000€",
+      "titolo": "Terreno 17.000 mq a 35.000€"
+    },
+    {
+      "id": "Villa_Zingarello",
+      "titolo": "Villa Zingarello"
+    },
+    {
+      "id": "Appartamento_2_piano_Via_Pavia_Con_vista_panoramica_",
+      "titolo": "Appartamento 2 piano Via Pavia Con vista panoramica"
+    },
+    {
+      "id": "Villa_Aragona",
+      "titolo": "Villa Aragona"
+    },
+    {
+      "id": "Villa_Favara",
+      "titolo": "Villa Favara"
+    },
+    {
+      "id": "Appartamento_primo_piano_rifinito_ad_Aragona_con_box_auto",
+      "titolo": "Appartamento primo piano rifinito ad Aragona con box auto"
+    },
+    {
+      "id": "Appartamento_corso_Vittorio_Veneto_1°_piano",
+      "titolo": "Appartamento corso Vittorio Veneto 1° piano"
+    },
+    {
+      "id": "Appartamento_rifinito_2°_Piano",
+      "titolo": "Appartamento rifinito 2° Piano"
+    },
+    {
+      "id": "Appartamento_Piano_Terra_Favara",
+      "titolo": "Appartamento Piano Terra Favara"
+    },
+    {
+      "id": "Terreno_edificabile_con_progetto_approvato_",
+      "titolo": "Terreno edificabile con progetto approvato"
+    },
+    {
+      "id": "Appartamento_via_Antares_villaggio_Mosè_",
+      "titolo": "Appartamento via Antares villaggio Mosè"
+    },
+    {
+      "id": "VILLA_FAVARA_RIFINITA",
+      "titolo": "VILLA FAVARA RIFINITA"
+    },
+    {
+      "id": "Appartamento_Via_olanda_3_piano_",
+      "titolo": "Appartamento Via olanda 3 piano"
+    },
+    {
+      "id": "__CHIUSURA_PORTALI_MONDO__",
+      "titolo": "Locandina Chiusura Giornaliera (Portali & Social)"
+    }
+  ],
+  "non_caricati": [
+    {
+      "id": "Appartamento_2_piano_Via_Pavia_Con_vista_panoramica_",
+      "titolo": "Appartamento 2 piano Via Pavia Con vista panoramica",
+      "motivo": "In attesa turno ogni 30 min"
+    },
+    {
+      "id": "Villa_Aragona",
+      "titolo": "Villa Aragona",
+      "motivo": "In attesa turno ogni 30 min"
+    },
+    {
+      "id": "Villa_Favara",
+      "titolo": "Villa Favara",
+      "motivo": "In attesa turno ogni 30 min"
+    },
+    {
+      "id": "Appartamento_primo_piano_rifinito_ad_Aragona_con_box_auto",
+      "titolo": "Appartamento primo piano rifinito ad Aragona con box auto",
+      "motivo": "In attesa turno ogni 30 min"
+    },
+    {
+      "id": "Appartamento_corso_Vittorio_Veneto_1°_piano",
+      "titolo": "Appartamento corso Vittorio Veneto 1° piano",
+      "motivo": "In attesa turno ogni 30 min"
+    },
+    {
+      "id": "Appartamento_rifinito_2°_Piano",
+      "titolo": "Appartamento rifinito 2° Piano",
+      "motivo": "In attesa turno ogni 30 min"
+    },
+    {
+      "id": "Appartamento_Piano_Terra_Favara",
+      "titolo": "Appartamento Piano Terra Favara",
+      "motivo": "In attesa turno ogni 30 min"
+    },
+    {
+      "id": "Terreno_edificabile_con_progetto_approvato_",
+      "titolo": "Terreno edificabile con progetto approvato",
+      "motivo": "In attesa turno ogni 30 min"
+    },
+    {
+      "id": "Appartamento_via_Antares_villaggio_Mosè_",
+      "titolo": "Appartamento via Antares villaggio Mosè",
+      "motivo": "In attesa turno ogni 30 min"
+    },
+    {
+      "id": "VILLA_FAVARA_RIFINITA",
+      "titolo": "VILLA FAVARA RIFINITA",
+      "motivo": "In attesa turno ogni 30 min"
+    },
+    {
+      "id": "Appartamento_Via_olanda_3_piano_",
+      "titolo": "Appartamento Via olanda 3 piano",
+      "motivo": "In attesa turno ogni 30 min"
+    },
+    {
+      "id": "__CHIUSURA_PORTALI_MONDO__",
+      "titolo": "Locandina Chiusura Giornaliera (Portali & Social)",
+      "motivo": "In attesa turno ogni 30 min"
+    }
+  ],
   "storie": [
     {
       "ora": "08:00",
@@ -20,9 +183,17 @@
       "stile": "vetrina_immobile",
       "descrizione": "Immaginate la luce dorata del tramonto favarese che bagna i 140 metri quadri di questo salotto, pronto a trasformarsi nel cuore pulsante della vostra nuova vita. Qui, il silenzio attuale nasconde un potenziale straordinario, dove ogni parete attende di accogliere le vostre storie e il calore dei pranzi in famiglia. Lasciatevi ispirare da questa vista panoramica e dalla comodità del terzo piano con ascensore — Immobiliare Giancani. — Immobiliare Giancani",
       "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
       "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
       "link_yt": "https://www.youtube.com/@immobiliaregiancani761/shorts",
-      "link_tg_canale": "https://t.me/immobiliaregiancani"
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
     },
     {
       "ora": "08:00",
@@ -33,9 +204,17 @@
       "stile": "vetrina_immobile",
       "descrizione": "Ammirate l'atmosfera calda e curata di Appartamento in questo Appartamento a Favara. Un ambiente rifinito e ristrutturato a nuovo e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 120 metri quadri complessivi, con trattativa riservata. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
       "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
       "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
       "link_yt": "https://www.youtube.com/@immobiliaregiancani761/shorts",
-      "link_tg_canale": "https://t.me/immobiliaregiancani"
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
     },
     {
       "ora": "08:00",
@@ -46,9 +225,17 @@
       "stile": "vetrina_immobile",
       "descrizione": "Casa Singola con 2 magazzini 1 appartamento rifinito al primo piano con 3 camere da letto cucina soggiorno 2 bagni 1 mini appartamento piano terra con cucina soggiorno e bagno 2 piano allo stato grezzo — Immobiliare Giancani",
       "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
       "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
       "link_yt": "https://www.youtube.com/@immobiliaregiancani761/shorts",
-      "link_tg_canale": "https://t.me/immobiliaregiancani"
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
     },
     {
       "ora": "08:00",
@@ -59,9 +246,17 @@
       "stile": "vetrina_immobile",
       "descrizione": "2 camere da letto 1 cucina e zona giorno 1 soggiorno studio 2 bagni — Immobiliare Giancani",
       "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
       "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
       "link_yt": "https://www.youtube.com/@immobiliaregiancani761/shorts",
-      "link_tg_canale": "https://t.me/immobiliaregiancani"
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
     },
     {
       "ora": "08:00",
@@ -72,9 +267,17 @@
       "stile": "vetrina_immobile",
       "descrizione": "Ammirate l'atmosfera calda e curata di Appartamento in questo Appartamento a Favara. Un ambiente rifinito e ristrutturato a nuovo e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 120 metri quadri complessivi, proposto a € 55.000. Cucina, 3 camere da letto un bagno un soggiorno Rifinito. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
       "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
       "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
       "link_yt": "https://www.youtube.com/@immobiliaregiancani761/shorts",
-      "link_tg_canale": "https://t.me/immobiliaregiancani"
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
     },
     {
       "ora": "08:00",
@@ -85,9 +288,17 @@
       "stile": "vetrina_immobile",
       "descrizione": "Ammirate l'atmosfera calda e curata di Appartamento in questo Appartamento a Favara. Un ambiente rifinito e ristrutturato a nuovo e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 120 metri quadri complessivi, con trattativa riservata. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
       "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
       "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
       "link_yt": "https://www.youtube.com/@immobiliaregiancani761/shorts",
-      "link_tg_canale": "https://t.me/immobiliaregiancani"
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
     },
     {
       "ora": "08:00",
@@ -98,9 +309,17 @@
       "stile": "vetrina_immobile",
       "descrizione": "Ammirate l'atmosfera calda e curata di Appartamento in questo Appartamento a Favara. Un ambiente rifinito e ristrutturato a nuovo e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 120 metri quadri complessivi, con trattativa riservata. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
       "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
       "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
       "link_yt": "https://www.youtube.com/@immobiliaregiancani761/shorts",
-      "link_tg_canale": "https://t.me/immobiliaregiancani"
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
     },
     {
       "ora": "08:00",
@@ -111,9 +330,17 @@
       "stile": "vetrina_immobile",
       "descrizione": "Appartamento 4 piano con ascensore 2 bagni soggiorno ingresso cucina 3 camere da letto esposto a sud ovest vista panoramica su Agrigento campagne Agrigentine e via Aldo moro favara — Immobiliare Giancani",
       "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
       "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
       "link_yt": "https://www.youtube.com/@immobiliaregiancani761/shorts",
-      "link_tg_canale": "https://t.me/immobiliaregiancani"
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
     },
     {
       "ora": "08:00",
@@ -124,9 +351,17 @@
       "stile": "vetrina_immobile",
       "descrizione": "Ammirate l'atmosfera calda e curata di Appartamento in questo splendido Appartamento a Favara. Un ambiente al grezzo da personalizzare con Tre lati liberi e non c'è condominio con un solo condominiale con box auto e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 160 metri quadri complessivi, con trattativa riservata. Appartamento da personalizzare con vista panoramica sulla chiesa madre di Favara, vicino al supermercato e farmacia, zona tranquilla ma servita da scuole e altri servizi. Un'opportunità immobiliare esclusiva presentata con passione e competenza da Immobiliare Giancani. — Immobiliare Giancani",
       "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
       "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
       "link_yt": "https://www.youtube.com/@immobiliaregiancani761/shorts",
-      "link_tg_canale": "https://t.me/immobiliaregiancani"
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
     },
     {
       "ora": "08:00",
@@ -137,9 +372,17 @@
       "stile": "vetrina_immobile",
       "descrizione": "Benvenuti a Cannero Riviera sul Lago Maggiore: un'incantevole dimora di novanta metri quadri proposta a 150.000 €, dove la quiete del lago e il fascino della natura si fondono in un'esperienza abitativa senza tempo. Spazi rifiniti con cura e un'atmosfera unica, ideali per chi cerca relax o un investimento prestigioso. — Immobiliare Giancani",
       "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
       "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
       "link_yt": "https://www.youtube.com/@immobiliaregiancani761/shorts",
-      "link_tg_canale": "https://t.me/immobiliaregiancani"
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
     },
     {
       "ora": "08:00",
@@ -150,9 +393,17 @@
       "stile": "vetrina_immobile",
       "descrizione": "Immaginate di alzare lo sguardo verso il cielo, dove l’aria di Favara si respira a pieni polmoni e il silenzio della natura vi avvolge in un abbraccio protetto. Qui, su questi ampi diciassette mila metri quadri, ogni albero da frutto racconta una storia di radici profonde e di futuro luminoso da costruire. È il vostro spazio per un sogno concreto, tra ulivi secolari e nuovi orizzonti — Immobiliare Giancani. — Immobiliare Giancani",
       "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
       "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
       "link_yt": "https://www.youtube.com/@immobiliaregiancani761/shorts",
-      "link_tg_canale": "https://t.me/immobiliaregiancani"
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
     },
     {
       "ora": "08:00",
@@ -163,22 +414,17 @@
       "stile": "vetrina_immobile",
       "descrizione": "Aprite le porte ed entrate in questo suggestivo terrazzo: una magnifica apertura verso l'orizzonte dove respirare libertà e godersi la brezza siciliana. Immaginate la magia di un aperitivo al tramonto sotto le stelle o la quiete di una colazione all'aperto, un plus irrinunciabile che valorizza i 120 metri quadri di questo Villa a Zingarello, proposto a € 95000. Lo sfogo all'aperto che trasforma ogni bella giornata in un momento di vacanza quotidiana. — Immobiliare Giancani",
       "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
       "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
       "link_yt": "https://www.youtube.com/@immobiliaregiancani761/shorts",
-      "link_tg_canale": "https://t.me/immobiliaregiancani"
-    },
-    {
-      "ora": "Chiusura",
-      "titolo": "I Nostri Immobili in Tutto il Mondo",
-      "prezzo": "",
-      "mq": "",
-      "fotoUrl": "https://giancaniimmobiliare2-droid.github.io/tv-immobiliare-giancani/chiusura/01_immobili_nel_mondo.jpg",
-      "stile": "chiusura_giornaliera",
-      "descrizione": "I nostri immobili in tutto il mondo! Grazie a tecnologia AI, riprese professionali con drone e marketing globale, garantiamo visibilità internazionale sui portali leader: www.immobiliaregiancani.it in Italia, Onora Capital in Europa, PropertyList.es in Spagna, ImmoKV.de in Germania e rete globale Agentiz, Globimmo e Listanza. Vuoi vendere il tuo immobile all'estero o valorizzarlo al massimo? Contattaci su WhatsApp al +39 320 1667156 o scrivi a giancaniimmobiliare@gmail.com. — Immobiliare Giancani",
-      "link_fb": "https://www.facebook.com/stories/234931856561526",
-      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
-      "link_yt": "https://www.youtube.com/@immobiliaregiancani761/shorts",
-      "link_tg_canale": "https://t.me/immobiliaregiancani"
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
     }
   ]
 }
