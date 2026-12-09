@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-09",
-  "aggiornato": "09/12/2026 15:56",
+  "aggiornato": "09/12/2026 16:29",
   "totale_previsti": 24,
-  "indice_corrente": 10,
+  "indice_corrente": 11,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,11 +113,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Terreno_17.000_mq_a_35.000€",
-      "titolo": "Terreno 17.000 mq a 35.000€",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Villa_Zingarello",
       "titolo": "Villa Zingarello",
       "motivo": "In attesa turno ogni 30 min"
@@ -184,6 +179,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "16:26",
+      "titolo": "Terreno 17.000 mq a 35.000€",
+      "prezzo": "€ 35000",
+      "mq": "17000 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1YBEqxrNx37-QK9XT101-IWwzZom2wetx",
+      "stile": "vogue_editorial",
+      "musica": "electronic_modern_9.mp3",
+      "descrizione": "Immagina di camminare su questi seimilasettecento metri quadri, respirando il profumo intenso degli ulivi e delle mandorle che già adornano questa terra a Favara, Contrata Casena. Qui non acquisti solo un capoluogo agricolo, ma il palco perfetto per costruire la tua dimora dei sogni o per abbracciare il futuro con un impianto fotovoltaico, sotto la luce calda del sole. Un investimento radicato nella natura e nel progresso — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "aOfOyFYP_9I",
+      "link_yt": "https://youtube.com/shorts/aOfOyFYP_9I",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "15:54",
       "titolo": "Cannero Riviera lago Maggiore",
