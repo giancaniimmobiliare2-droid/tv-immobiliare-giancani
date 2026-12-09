@@ -1,0 +1,115 @@
+name: ⏰ Timer Relay 30 Min — Storie Immobiliare Giancani
+
+on:
+  schedule:
+    # Fallback avvio mattutino 08:00 Europe/Rome e auto-ripristino ogni 30 min (zero consumi su repo privato)
+    - cron: '2,32 6-20 * * *'
+
+  workflow_dispatch:
+    inputs:
+      delay_seconds:
+        description: 'Secondi prima del prossimo scatto (default 1800 = 30 min)'
+        required: false
+        default: '1800'
+        type: string
+
+concurrency:
+  group: storie-timer-relay-${{ github.event_name }}
+  cancel-in-progress: true
+
+jobs:
+  relay-timer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: ⏱️ Attesa e Trigger Prossimo Immobile su Automazioni
+        env:
+          AUTOMAZIONI_GH_TOKEN: ${{ secrets.AUTOMAZIONI_GH_TOKEN }}
+          EVENT_NAME: ${{ github.event_name }}
+          DELAY_SECONDS: ${{ github.event.inputs.delay_seconds || '1800' }}
+        run: |
+          python3 - << 'PYEOF'
+          import base64, json, os, time, urllib.error, urllib.request
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+
+          tok = os.environ.get("AUTOMAZIONI_GH_TOKEN")
+          if not tok:
+              raise RuntimeError("AUTOMAZIONI_GH_TOKEN mancante!")
+
+          hdr = {
+              "Authorization": f"Bearer {tok}",
+              "Accept": "application/vnd.github+json",
+              "Content-Type": "application/json",
+          }
+
+          def get_stato():
+              url = "https://api.github.com/repos/giancaniimmobiliare2-droid/immobiliare-giancani-automazioni/contents/stato_storie_mattina.json"
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url, headers=hdr), timeout=15) as r:
+                      d = json.loads(r.read().decode())
+                      return json.loads(base64.b64decode(d["content"]).decode("utf-8"))
+              except urllib.error.HTTPError as e:
+                  if e.code == 404:
+                      return {}
+                  raise
+
+          def dispatch_bot():
+              url = "https://api.github.com/repos/giancaniimmobiliare2-droid/immobiliare-giancani-automazioni/actions/workflows/bot_orchestratore_15min.yml/dispatches"
+              req = urllib.request.Request(
+                  url,
+                  data=json.dumps({"ref": "main", "inputs": {"forza_reset": False, "invia_report_subito": False}}).encode(),
+                  headers=hdr,
+                  method="POST",
+              )
+              with urllib.request.urlopen(req, timeout=20) as r:
+                  print(f"🚀 Triggerato bot_orchestratore_15min.yml su automazioni (HTTP {r.status})")
+
+          now_it = datetime.now(ZoneInfo("Europe/Rome"))
+          oggi = now_it.strftime("%Y-%m-%d")
+          event_name = os.environ.get("EVENT_NAME", "workflow_dispatch")
+          stato = get_stato()
+
+          if event_name == "schedule":
+              if now_it.hour < 8:
+                  print(f"⏰ Ora Italia {now_it.strftime('%H:%M')} (< 08:00). Skip.")
+                  raise SystemExit(0)
+              if stato.get("data") != oggi:
+                  print(f"🌅 Avvio mattutino {oggi}: primo immobile!")
+                  dispatch_bot()
+                  raise SystemExit(0)
+              if stato.get("completato"):
+                  print(f"✅ Giornata {oggi} completata. Skip.")
+                  raise SystemExit(0)
+              elapsed = time.time() - float(stato.get("ultimo_invio_ts", 0) or 0)
+              if elapsed >= 2700:
+                  print(f"🩺 Catch-up: trascorsi {int(elapsed // 60)} min dall'ultimo invio, sblocco coda!")
+                  dispatch_bot()
+              else:
+                  print(f"ℹ️ Relay regolare già attivo (ultimo invio {int(elapsed // 60)} min fa).")
+              raise SystemExit(0)
+
+          # Modalità workflow_dispatch relay (30 min esatti dall'ultimo invio)
+          if stato.get("data") == oggi and stato.get("completato"):
+              print(f"✅ Giornata {oggi} già completata.")
+              raise SystemExit(0)
+
+          target = int(os.environ.get("DELAY_SECONDS") or "1800")
+          last_ts = float(stato.get("ultimo_invio_ts", 0) or 0)
+          elapsed = max(0.0, time.time() - last_ts) if last_ts > 0 and stato.get("data") == oggi else 0.0
+          wait_sec = max(0, int(target - elapsed))
+          print(f"⏳ Attesa {wait_sec}s per il prossimo immobile ({oggi}, idx={stato.get('indice_corrente')})...")
+          if wait_sec > 0:
+              time.sleep(wait_sec)
+
+          stato2 = get_stato()
+          if stato2.get("data") == oggi and stato2.get("completato"):
+              print(f"✅ Completato durante l'attesa.")
+              raise SystemExit(0)
+          last_ts2 = float(stato2.get("ultimo_invio_ts", 0) or 0)
+          if stato2.get("data") == oggi and last_ts2 > 0 and (time.time() - last_ts2) < 1500:
+              print(f"⏭️ Un altro invio è già avvenuto {int(time.time() - last_ts2)}s fa. Skip duplicato.")
+              raise SystemExit(0)
+
+          dispatch_bot()
+          PYEOF
