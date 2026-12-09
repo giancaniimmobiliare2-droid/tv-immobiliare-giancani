@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-09",
-  "aggiornato": "09/12/2026 16:29",
+  "aggiornato": "09/12/2026 17:02",
   "totale_previsti": 24,
-  "indice_corrente": 11,
+  "indice_corrente": 12,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,11 +113,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Villa_Zingarello",
-      "titolo": "Villa Zingarello",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_2_piano_Via_Pavia_Con_vista_panoramica_",
       "titolo": "Appartamento 2 piano Via Pavia Con vista panoramica",
       "motivo": "In attesa turno ogni 30 min"
@@ -179,6 +174,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "17:00",
+      "titolo": "Villa Zingarello",
+      "prezzo": "€ 95000",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1ZeFvgW36oabdrE0lGUzuTg2kcx8vJgBT",
+      "stile": "diamond_prestige",
+      "musica": "jazz_lounge_business_7.mp3",
+      "descrizione": "Aprite le porte ed entrate in questo suggestivo terrazzo: una magnifica apertura verso l'orizzonte dove respirare libertà e godersi la brezza siciliana. Immaginate la magia di un aperitivo al tramonto sotto le stelle o la quiete di una colazione all'aperto, un plus irrinunciabile che valorizza i 120 metri quadri di questo Villa a Zingarello, proposto a € 95000. Lo sfogo all'aperto che trasforma ogni bella giornata in un momento di vacanza quotidiana. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "_l6QHR0CTpI",
+      "link_yt": "https://youtube.com/shorts/_l6QHR0CTpI",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "16:26",
       "titolo": "Terreno 17.000 mq a 35.000€",
