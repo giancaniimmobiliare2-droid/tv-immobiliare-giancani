@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-09",
-  "aggiornato": "09/12/2026 21:31",
+  "aggiornato": "09/12/2026 22:04",
   "totale_previsti": 24,
-  "indice_corrente": 20,
+  "indice_corrente": 21,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,11 +113,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_via_Antares_villaggio_Mosè_",
-      "titolo": "Appartamento via Antares villaggio Mosè",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "VILLA_FAVARA_RIFINITA",
       "titolo": "VILLA FAVARA RIFINITA",
       "motivo": "In attesa turno ogni 30 min"
@@ -134,6 +129,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "22:02",
+      "titolo": "Appartamento via Antares villaggio Mosè",
+      "prezzo": "Trattativa Riservata",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1zyYKxGWSo4FL6_98dj76qBTRrP55Z47F",
+      "stile": "metroquadro_gradient",
+      "musica": "jazz_lounge_business_8.mp3",
+      "descrizione": "Ammirate Ambiente di Appartamento via Antares villaggio Mosè : uno spazio rifinito, arioso e luminoso pronto ad accogliervi. Un'eccellenza immobiliare garantita da Antonio Giancani — Immobiliare Giancani.",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "mTt-Gp8CmaQ",
+      "link_yt": "https://youtube.com/shorts/mTt-Gp8CmaQ",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "21:28",
       "titolo": "Terreno edificabile con progetto approvato",
