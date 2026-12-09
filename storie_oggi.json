@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-09",
-  "aggiornato": "09/12/2026 22:38",
+  "aggiornato": "09/12/2026 23:11",
   "totale_previsti": 24,
-  "indice_corrente": 22,
+  "indice_corrente": 23,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,17 +113,35 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_Via_olanda_3_piano_",
-      "titolo": "Appartamento Via olanda 3 piano",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "__CHIUSURA_PORTALI_MONDO__",
       "titolo": "Locandina Chiusura Giornaliera (Portali & Social)",
       "motivo": "In attesa turno ogni 30 min"
     }
   ],
   "storie": [
+    {
+      "ora": "23:09",
+      "titolo": "Appartamento Via olanda 3 piano",
+      "prezzo": "Trattativa Riservata",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1t0s8y3z21AlIcWBBFDxW1rwC6r1X27M3",
+      "stile": "luxury_glass",
+      "musica": "cinematic_emozione_6.mp3",
+      "descrizione": "Proseguiamo il nostro tour virtuale scoprendo le potenzialità di questo magnifico Ambiente. La sensazione di ampiezza è immediata, e l'atmosfera tranquilla rende l'immobile Appartamento Via olanda 3 piano la cornice perfetta per la vita quotidiana. Proposta gestita da Immobiliare Giancani.",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "9wGIpOP4440",
+      "link_yt": "https://youtube.com/shorts/9wGIpOP4440",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "22:35",
       "titolo": "VILLA FAVARA RIFINITA",
