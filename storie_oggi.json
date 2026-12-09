@@ -1,10 +1,10 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-09",
-  "aggiornato": "09/12/2026 23:11",
+  "aggiornato": "09/12/2026 23:45",
   "totale_previsti": 24,
-  "indice_corrente": 23,
-  "completato": false,
+  "indice_corrente": 24,
+  "completato": true,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
     "facebook_antonio": "https://www.facebook.com/stories/108297671444008",
@@ -111,14 +111,31 @@
       "titolo": "Locandina Chiusura Giornaliera (Portali & Social)"
     }
   ],
-  "non_caricati": [
-    {
-      "id": "__CHIUSURA_PORTALI_MONDO__",
-      "titolo": "Locandina Chiusura Giornaliera (Portali & Social)",
-      "motivo": "In attesa turno ogni 30 min"
-    }
-  ],
+  "non_caricati": [],
   "storie": [
+    {
+      "ora": "23:42",
+      "titolo": "I Nostri Immobili in Tutto il Mondo",
+      "prezzo": "",
+      "mq": "",
+      "fotoUrl": "https://giancaniimmobiliare2-droid.github.io/tv-immobiliare-giancani/chiusura/01_immobili_nel_mondo.jpg",
+      "stile": "chiusura_01_immobili_nel_mondo.jpg",
+      "musica": "ambient_profondo_3.mp3",
+      "descrizione": "I nostri immobili in tutto il mondo! Grazie a tecnologia AI, riprese professionali con drone e marketing globale, garantiamo visibilità internazionale sui portali leader: www.immobiliaregiancani.it in Italia, Onora Capital in Europa, PropertyList.es in Spagna, ImmoKV.de in Germania e rete globale Agentiz, Globimmo e Listanza. Vuoi vendere il tuo immobile all'estero o valorizzarlo al massimo? Contattaci su WhatsApp al +39 320 1667156 o scrivi a giancaniimmobiliare@gmail.com. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "U8DBArpX61o",
+      "link_yt": "https://youtube.com/shorts/U8DBArpX61o",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani/748",
+      "status_tg_canale": "OK (Carosello unico)",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "23:09",
       "titolo": "Appartamento Via olanda 3 piano",
