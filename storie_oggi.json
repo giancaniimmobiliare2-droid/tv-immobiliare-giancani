@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-09",
-  "aggiornato": "09/12/2026 22:04",
+  "aggiornato": "09/12/2026 22:38",
   "totale_previsti": 24,
-  "indice_corrente": 21,
+  "indice_corrente": 22,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,11 +113,6 @@
   ],
   "non_caricati": [
     {
-      "id": "VILLA_FAVARA_RIFINITA",
-      "titolo": "VILLA FAVARA RIFINITA",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_Via_olanda_3_piano_",
       "titolo": "Appartamento Via olanda 3 piano",
       "motivo": "In attesa turno ogni 30 min"
@@ -129,6 +124,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "22:35",
+      "titolo": "VILLA FAVARA RIFINITA",
+      "prezzo": "Trattativa Riservata",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1wJX20RLOVRoPqB0ZbLqAOw6S_Ca-dZ8-",
+      "stile": "professionecasa_sidebar",
+      "musica": "ambient_calma_2.mp3",
+      "descrizione": "Questo ambiente, dedicato a fungere da perfetto camera doppia foto 2, rappresenta il cuore pulsante dell'abitazione. Spazi arieggiati e una vista piacevole contribuiscono ad un'esperienza abitativa di prima classe. — Proposta gestita da Immobiliare Giancani.",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "pzaWs8RWn5k",
+      "link_yt": "https://youtube.com/shorts/pzaWs8RWn5k",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "22:02",
       "titolo": "Appartamento via Antares villaggio Mosè",
