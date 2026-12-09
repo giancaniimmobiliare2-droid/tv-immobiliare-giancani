@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-09",
-  "aggiornato": "09/12/2026 17:35",
+  "aggiornato": "09/12/2026 18:11",
   "totale_previsti": 24,
-  "indice_corrente": 13,
+  "indice_corrente": 14,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,11 +113,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Villa_Aragona",
-      "titolo": "Villa Aragona",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Villa_Favara",
       "titolo": "Villa Favara",
       "motivo": "In attesa turno ogni 30 min"
@@ -169,6 +164,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "18:08",
+      "titolo": "Villa Aragona",
+      "prezzo": "Trattativa Riservata",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1nJ9VBBB1UcGlMtFsk1xVBUWzBqNU481D",
+      "stile": "cinematic_hero",
+      "musica": "electronic_modern_9.mp3",
+      "descrizione": "Questa visuale vi permette di apprezzare pienamente le qualità di questo Ambiente. L'organizzazione intelligente degli spazi garantisce estrema versatilità. Che vogliate usarlo per la famiglia o per accogliere amici, la vivibilità è semplicemente eccezionale. Proposta gestita da Immobiliare Giancani.",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "2uVfyW31-a8",
+      "link_yt": "https://youtube.com/shorts/2uVfyW31-a8",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "17:33",
       "titolo": "Appartamento 2 piano Via Pavia Con vista panoramica",
