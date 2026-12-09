@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-09",
-  "aggiornato": "09/12/2026 13:43",
+  "aggiornato": "09/12/2026 14:16",
   "totale_previsti": 24,
-  "indice_corrente": 6,
+  "indice_corrente": 7,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,11 +113,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_4_piano_vi_Aldo_Moro",
-      "titolo": "Appartamento 4 piano vi Aldo Moro",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_4_piano_con_ascensore_via_Aldo_moro",
       "titolo": "Appartamento 4 piano con ascensore via Aldo moro",
       "motivo": "In attesa turno ogni 30 min"
@@ -204,6 +199,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "14:14",
+      "titolo": "Appartamento 4 piano vi Aldo Moro",
+      "prezzo": "€ 85000",
+      "mq": "160 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1GJ1oVvSMkJxrESGDHqYgPz_QaYu5ESZq",
+      "stile": "daily_domenica",
+      "musica": "jazz_eleganza_8.mp3",
+      "descrizione": "Ammirate l'atmosfera calda e curata di Appartamento in questo Appartamento a Favara. Un ambiente rifinito e ristrutturato a nuovo e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 120 metri quadri complessivi, con trattativa riservata. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "rvdyfkClvOc",
+      "link_yt": "https://youtube.com/shorts/rvdyfkClvOc",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "13:40",
       "titolo": "Casa Singola via buggea",
