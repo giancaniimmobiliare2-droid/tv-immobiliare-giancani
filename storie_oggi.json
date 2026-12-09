@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-09",
-  "aggiornato": "09/12/2026 19:50",
+  "aggiornato": "09/12/2026 20:24",
   "totale_previsti": 24,
-  "indice_corrente": 17,
+  "indice_corrente": 18,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,11 +113,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_rifinito_2°_Piano",
-      "titolo": "Appartamento rifinito 2° Piano",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_Piano_Terra_Favara",
       "titolo": "Appartamento Piano Terra Favara",
       "motivo": "In attesa turno ogni 30 min"
@@ -149,6 +144,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "20:21",
+      "titolo": "Appartamento rifinito 2° Piano",
+      "prezzo": "Trattativa Riservata",
+      "mq": "130 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1dnb_NKfwfMwZsuGQfQdqihqVh1481zlq",
+      "stile": "una_casa_tante_esigenze",
+      "musica": "cinematic_emozione_6.mp3",
+      "descrizione": "Entriamo nella luminosa cucina di questo Appartamento a Favara: un ambiente accogliente, pratico e rifinito e ristrutturato a nuovo con Rifinito appartamento secondo piano con due camere da letto soggiorno ingresso con balcone cucina con zona pranzo un bagno rifinito e un ripostiglio, cuore conviviale dei suoi 130 metri quadri complessivi, con trattativa riservata. L'appartamento è in ottimo stato nuovo perfettamente funzionante. Il prezzo è stato ribassato ed è un occasione da non perdere contattaci subito. Lo spazio perfetto per vivere la quotidianità e condividere pranzi e cene in famiglia. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "9EghzeHYv04",
+      "link_yt": "https://youtube.com/shorts/9EghzeHYv04",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "19:48",
       "titolo": "Appartamento corso Vittorio Veneto 1° piano",
