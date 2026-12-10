@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-10",
-  "aggiornato": "10/12/2026 09:51",
+  "aggiornato": "10/12/2026 10:24",
   "totale_previsti": 24,
-  "indice_corrente": 3,
+  "indice_corrente": 4,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,11 +113,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_4_piano_vista_panoramica_con_ascensore",
-      "titolo": "Appartamento 4 piano vista panoramica con ascensore",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_4_piano_senza_Ascensore_Agrigento",
       "titolo": "Appartamento 4 piano senza Ascensore Agrigento",
       "motivo": "In attesa turno ogni 30 min"
@@ -219,6 +214,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "10:22",
+      "titolo": "Appartamento 4 piano vista panoramica con ascensore",
+      "prezzo": "€ 85000",
+      "mq": "140 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1mQWl4vOFRfU7C-Vu_g9xNeTP-u-7GPf8",
+      "stile": "twilight_penthouse",
+      "musica": "jazz_lounge_business_8.mp3",
+      "descrizione": "2 camere da letto 1 cucina e zona giorno 1 soggiorno studio 2 bagni — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "4dHNj3-B3-Y",
+      "link_yt": "https://youtube.com/shorts/4dHNj3-B3-Y",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "09:49",
       "titolo": "Casa Singola con 2 magazzini fronte strada giardino",
