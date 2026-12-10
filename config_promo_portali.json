@@ -1,0 +1,10 @@
+{
+  "attivo": true,
+  "pubblica_threads": true,
+  "orario_mattina": "10:00",
+  "orario_sera": "19:00",
+  "lingue": ["it", "en", "fr", "de", "es"],
+  "canali": ["FB Stories", "IG Stories", "YT Shorts", "Telegram", "Threads @giancani_immobiliare"],
+  "promemoria_utente": "Pubblica 2 volte al giorno (10:00 e 19:00) nelle Storie su FB/IG/YT/TG e su Meta Threads (@giancani_immobiliare) un immobile reale random dallo Sheet (Colonna F) con rotazione portali internazionali, colori diversi e traduzioni IT/EN/FR/DE/ES.",
+  "nota_modifica": ""
+}
