@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-10",
-  "aggiornato": "10/12/2026 12:37",
+  "aggiornato": "10/12/2026 13:10",
   "totale_previsti": 24,
-  "indice_corrente": 8,
+  "indice_corrente": 9,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,11 +113,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_2_piano_grezzo_favara",
-      "titolo": "Appartamento 2 piano grezzo favara",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Cannero_Riviera_lago_Maggiore_",
       "titolo": "Cannero Riviera lago Maggiore",
       "motivo": "In attesa turno ogni 30 min"
@@ -194,6 +189,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "13:07",
+      "titolo": "Appartamento 2 piano grezzo favara",
+      "prezzo": "Trattativa Riservata",
+      "mq": "160 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1lDMpivZ1zlRGHDC9YCWdW_rfAxj20151",
+      "stile": "country_chic_sage",
+      "musica": "cinematic_film_5.mp3",
+      "descrizione": "Ammirate l'atmosfera calda e curata di Appartamento in questo splendido Appartamento a Favara. Un ambiente al grezzo da personalizzare con Tre lati liberi e non c'è condominio con un solo condominiale con box auto e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 160 metri quadri complessivi, con trattativa riservata. Appartamento da personalizzare con vista panoramica sulla chiesa madre di Favara, vicino al supermercato e farmacia, zona tranquilla ma servita da scuole e altri servizi. Un'opportunità immobiliare esclusiva presentata con passione e competenza da Immobiliare Giancani. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "5Ih6ITt9Zcc",
+      "link_yt": "https://youtube.com/shorts/5Ih6ITt9Zcc",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "12:34",
       "titolo": "Appartamento 4 piano con ascensore via Aldo moro",
