@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-11",
-  "aggiornato": "11/12/2026 22:21",
+  "aggiornato": "11/12/2026 22:54",
   "totale_previsti": 24,
-  "indice_corrente": 2,
+  "indice_corrente": 3,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,11 +113,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Casa_Singola_con_2_magazzini_fronte_strada_giardino",
-      "titolo": "Casa Singola con 2 magazzini fronte strada giardino",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_4_piano_vista_panoramica_con_ascensore",
       "titolo": "Appartamento 4 piano vista panoramica con ascensore",
       "motivo": "In attesa turno ogni 30 min"
@@ -224,6 +219,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "22:52",
+      "titolo": "Casa Singola con 2 magazzini fronte strada giardino",
+      "prezzo": "€ 230000",
+      "mq": "180 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1Ao9-XbTKY0_qgP9FaWXiY7KreVgrBf74",
+      "stile": "tempocasa_multiphoto",
+      "musica": "cinematic_film_5.mp3",
+      "descrizione": "Casa Singola con 2 magazzini 1 appartamento rifinito al primo piano con 3 camere da letto cucina soggiorno 2 bagni 1 mini appartamento piano terra con cucina soggiorno e bagno 2 piano allo stato grezzo — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "EtRzwNT9zJc",
+      "link_yt": "https://youtube.com/shorts/EtRzwNT9zJc",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "22:18",
       "titolo": "Appartamento 4 piano con ascensore villaggio Mosè",
