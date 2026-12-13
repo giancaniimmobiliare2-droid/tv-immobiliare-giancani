@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-13",
-  "aggiornato": "13/12/2026 11:59",
+  "aggiornato": "13/12/2026 12:31",
   "totale_previsti": 24,
-  "indice_corrente": 22,
+  "indice_corrente": 23,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,17 +113,35 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_Via_olanda_3_piano_",
-      "titolo": "Appartamento Via olanda 3 piano",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "__CHIUSURA_PORTALI_MONDO__",
       "titolo": "Locandina Chiusura Giornaliera (Portali & Social)",
       "motivo": "In attesa turno ogni 30 min"
     }
   ],
   "storie": [
+    {
+      "ora": "12:29",
+      "titolo": "Appartamento Via olanda 3 piano",
+      "prezzo": "Trattativa Riservata",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/17fBO-jTXl66Fh6IaZ4wSQWc7Px2OvTig",
+      "stile": "scheda_diagonale",
+      "musica": "cinematic_emozione_6.mp3",
+      "descrizione": "Ammirate l'incredibile luminosità e le generose proporzioni di questo Ambiente. Lo stile neutro e sofisticato permette di immaginare facilmente l'arredamento dei vostri sogni. Un'opportunità da non lasciarsi sfuggire. Proposta gestita da Immobiliare Giancani.",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "Rx6N3hfQzFk",
+      "link_yt": "https://youtube.com/shorts/Rx6N3hfQzFk",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "11:56",
       "titolo": "VILLA FAVARA RIFINITA",
