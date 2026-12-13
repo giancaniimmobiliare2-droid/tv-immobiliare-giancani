@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-13",
-  "aggiornato": "13/12/2026 08:38",
+  "aggiornato": "13/12/2026 09:10",
   "totale_previsti": 24,
-  "indice_corrente": 16,
+  "indice_corrente": 17,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,11 +113,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_corso_Vittorio_Veneto_1°_piano",
-      "titolo": "Appartamento corso Vittorio Veneto 1° piano",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_rifinito_2°_Piano",
       "titolo": "Appartamento rifinito 2° Piano",
       "motivo": "In attesa turno ogni 30 min"
@@ -154,6 +149,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "09:08",
+      "titolo": "Appartamento corso Vittorio Veneto 1° piano",
+      "prezzo": "Trattativa Riservata",
+      "mq": "220 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1tZ3Xn-eFtTcQqrdRhrPjB3ezbVOnf6x0",
+      "stile": "cam_hero_badge",
+      "musica": "pianoforte_classico_3.mp3",
+      "descrizione": "Ecco un ambiente arioso, protetto e pieno di energia positiva, perfetto per accompagnare la crescita, i giochi e le passioni dei vostri figli o per ospitare il vostro studio personale. Uno spazio versatile, allegro e rifinito con cura, meravigliosamente integrato nei 220 metri quadri dell'abitazione, con trattativa riservata. Il nido stimolante e sicuro dove coltivare sogni e progetti per il futuro. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "UkiLGi6DVOg",
+      "link_yt": "https://youtube.com/shorts/UkiLGi6DVOg",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "08:36",
       "titolo": "Appartamento primo piano rifinito ad Aragona con box auto",
