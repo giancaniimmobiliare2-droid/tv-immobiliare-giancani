@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-13",
-  "aggiornato": "13/12/2026 10:53",
+  "aggiornato": "13/12/2026 11:26",
   "totale_previsti": 24,
-  "indice_corrente": 20,
+  "indice_corrente": 21,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,11 +113,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_via_Antares_villaggio_Mosè_",
-      "titolo": "Appartamento via Antares villaggio Mosè",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "VILLA_FAVARA_RIFINITA",
       "titolo": "VILLA FAVARA RIFINITA",
       "motivo": "In attesa turno ogni 30 min"
@@ -134,6 +129,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "11:23",
+      "titolo": "Appartamento via Antares villaggio Mosè",
+      "prezzo": "Trattativa Riservata",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1BvBN7iNQWgNymA7zrYKlur_KYAJbIzKj",
+      "stile": "investimento_navy_gold",
+      "musica": "ambient_profondo_3.mp3",
+      "descrizione": "Mi scuso per la confusione: non ho ricevuto il nome specifico della stanza da descrivere, poiché risulta come \"undefined\". Per poterti offrire un testo impeccabile e su misura, potresti gentilmente specificare quale ambiente es. camera da letto, salone, cucina desideri presentare? — Immobiliare Giancani.",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "ADZJsw__hE8",
+      "link_yt": "https://youtube.com/shorts/ADZJsw__hE8",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "10:50",
       "titolo": "Terreno edificabile con progetto approvato",
