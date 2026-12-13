@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-13",
-  "aggiornato": "13/12/2026 04:48",
+  "aggiornato": "13/12/2026 05:21",
   "totale_previsti": 24,
-  "indice_corrente": 9,
+  "indice_corrente": 10,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,11 +113,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Cannero_Riviera_lago_Maggiore_",
-      "titolo": "Cannero Riviera lago Maggiore",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Terreno_17.000_mq_a_35.000€",
       "titolo": "Terreno 17.000 mq a 35.000€",
       "motivo": "In attesa turno ogni 30 min"
@@ -189,6 +184,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "05:19",
+      "titolo": "Cannero Riviera lago Maggiore",
+      "prezzo": "€ 150000",
+      "mq": "90 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1ObLMqUP2l2z7_j6C17ZItlkqWbUYGMmH",
+      "stile": "diamond_prestige",
+      "musica": "cinematic_film_5.mp3",
+      "descrizione": "Benvenuti a Cannero Riviera sul Lago Maggiore: un'incantevole dimora di novanta metri quadri proposta a 150.000 €, dove la quiete del lago e il fascino della natura si fondono in un'esperienza abitativa senza tempo. Spazi rifiniti con cura e un'atmosfera unica, ideali per chi cerca relax o un investimento prestigioso. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "rKLIhgV9ogA",
+      "link_yt": "https://youtube.com/shorts/rKLIhgV9ogA",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "04:46",
       "titolo": "Appartamento 2 piano grezzo favara",
