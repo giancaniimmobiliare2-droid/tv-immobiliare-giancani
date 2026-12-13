@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-13",
-  "aggiornato": "13/12/2026 09:47",
+  "aggiornato": "13/12/2026 10:20",
   "totale_previsti": 24,
-  "indice_corrente": 18,
+  "indice_corrente": 19,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,11 +113,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_Piano_Terra_Favara",
-      "titolo": "Appartamento Piano Terra Favara",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Terreno_edificabile_con_progetto_approvato_",
       "titolo": "Terreno edificabile con progetto approvato",
       "motivo": "In attesa turno ogni 30 min"
@@ -144,6 +139,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "10:17",
+      "titolo": "Appartamento Piano Terra Favara",
+      "prezzo": "€ 48000",
+      "mq": "110 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/10ZhNsWnIFqH6XJbvBk5_0naYiYi6ZStb",
+      "stile": "al_tuo_fianco_passo_dopo_passo",
+      "musica": "jazz_lounge_business_8.mp3",
+      "descrizione": "Questo pratico ripostiglio, perfettamente integrato nell'appartamento di 110 metri quadri a Favara, offre una soluzione intelligente per ottimizzare gli spazi di stoccaggio. Grazie alla ristrutturazione a nuovo, lo spazio è pronto per essere sfruttato al meglio, garantendo ordine e funzionalità all'interno della casa. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "FssuGXKZYuQ",
+      "link_yt": "https://youtube.com/shorts/FssuGXKZYuQ",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "09:44",
       "titolo": "Appartamento rifinito 2° Piano",
