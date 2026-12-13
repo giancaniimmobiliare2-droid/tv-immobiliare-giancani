@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-13",
-  "aggiornato": "13/12/2026 10:20",
+  "aggiornato": "13/12/2026 10:53",
   "totale_previsti": 24,
-  "indice_corrente": 19,
+  "indice_corrente": 20,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,11 +113,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Terreno_edificabile_con_progetto_approvato_",
-      "titolo": "Terreno edificabile con progetto approvato",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_via_Antares_villaggio_Mosè_",
       "titolo": "Appartamento via Antares villaggio Mosè",
       "motivo": "In attesa turno ogni 30 min"
@@ -139,6 +134,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "10:50",
+      "titolo": "Terreno edificabile con progetto approvato",
+      "prezzo": "€ 55000",
+      "mq": "5000 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1MJZW7_NLWCIwCSTxMtSM1RbqmGDW3LBt",
+      "stile": "servizi_360",
+      "musica": "pianoforte_armonia_4.mp3",
+      "descrizione": "Usciamo all'esterno su questo suggestivo terreno vista di pertinenza di questo Terreno Edificabile a Favara. Uno sfogo all'aperto ventilato e panoramico che valorizza i 5000 metri quadri della proprietà, proposto a € 55000. Trattasi di un lotto di terreno edificabile con progetto rilasciato con 90 metri quadri di abitazione e verande Vista mare panoramica sul panorama del Priolo a Favara. Ideale per godersi le belle giornate e momenti di relax all'aria aperta. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "vJFHnqwijUg",
+      "link_yt": "https://youtube.com/shorts/vJFHnqwijUg",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "10:17",
       "titolo": "Appartamento Piano Terra Favara",
