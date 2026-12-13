@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-13",
-  "aggiornato": "13/12/2026 05:21",
+  "aggiornato": "13/12/2026 05:54",
   "totale_previsti": 24,
-  "indice_corrente": 10,
+  "indice_corrente": 11,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -113,11 +113,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Terreno_17.000_mq_a_35.000€",
-      "titolo": "Terreno 17.000 mq a 35.000€",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Villa_Zingarello",
       "titolo": "Villa Zingarello",
       "motivo": "In attesa turno ogni 30 min"
@@ -184,6 +179,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "05:51",
+      "titolo": "Terreno 17.000 mq a 35.000€",
+      "prezzo": "€ 35000",
+      "mq": "17000 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1BXSTCufsR7vujJGyCbvLoFwL5tF_Eca9",
+      "stile": "country_chic_sage",
+      "musica": "ambient_profondo_3.mp3",
+      "descrizione": "Chiudete gli occhi e immaginate il sole che bacia gli ulivi secolari, mentre la brezza porta con sé il profumo dolce delle mandorle e del frutteto rigoglioso. Qui, su questi diciassettemila metri quadri di Favara, non acquistate solo un terreno al grezzo, ma il palcoscenico per costruire la casa dei vostri sogni o un parco fotovoltaico che trasforma la natura in energia. È il momento di dare forma al vostro futuro tra le vigne e il cielo — Immobiliare Giancani. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "Y9agXRrsTeA",
+      "link_yt": "https://youtube.com/shorts/Y9agXRrsTeA",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "05:19",
       "titolo": "Cannero Riviera lago Maggiore",
