@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
-  "data": "2026-12-14",
-  "aggiornato": "14/12/2026 23:28",
+  "data": "2026-12-15",
+  "aggiornato": "15/12/2026 00:01",
   "totale_previsti": 35,
-  "indice_corrente": 4,
+  "indice_corrente": 1,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -156,6 +156,21 @@
     }
   ],
   "non_caricati": [
+    {
+      "id": "Appartamento_2_piano",
+      "titolo": "Appartamento 2 piano",
+      "motivo": "In attesa turno ogni 30 min"
+    },
+    {
+      "id": "Immobile_ottobre_2026",
+      "titolo": "Immobile ottobre 2026",
+      "motivo": "In attesa turno ogni 30 min"
+    },
+    {
+      "id": "Villa_contrada_mandrascava",
+      "titolo": "Villa contrada mandrascava",
+      "motivo": "In attesa turno ogni 30 min"
+    },
     {
       "id": "Appartamento_con_magazzino_favara",
       "titolo": "Appartamento con magazzino favara",
@@ -312,98 +327,5 @@
       "motivo": "In attesa turno ogni 30 min"
     }
   ],
-  "storie": [
-    {
-      "ora": "23:25",
-      "titolo": "Villa contrada mandrascava",
-      "prezzo": "€ 65000",
-      "mq": "90 metri quadri",
-      "fotoUrl": "https://lh3.googleusercontent.com/d/1G-GEc85ak1n9IrWDRdWADiu0Kgaj1h3n",
-      "stile": "cb_curved_wave",
-      "musica": "ambient_profondo_3.mp3",
-      "descrizione": "Ammirate l'atmosfera calda e curata di Villa in questo Villa a Agrigento. Un ambiente ottimo stato abitabile subito e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 90 metri quadri complessivi, proposto a € 65.000. Campagna zingarello vicino al mare 3000 metri quadri di terreno agricolo vista mare. Incluso Box Auto Garage. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
-      "link_fb": "https://www.facebook.com/stories/234931856561526",
-      "status_fb": "OK",
-      "link_antonio": "https://www.facebook.com/stories/108297671444008",
-      "status_antonio": "OK",
-      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
-      "status_ig": "OK",
-      "yt_id": "QjPA59UsWK8",
-      "link_yt": "https://youtube.com/shorts/QjPA59UsWK8",
-      "status_yt": "OK",
-      "link_tg_canale": "https://t.me/immobiliaregiancani",
-      "status_tg_canale": "In attesa carosello finale",
-      "caricato_ok": true,
-      "ha_errori": false
-    },
-    {
-      "ora": "22:51",
-      "titolo": "Immobile ottobre 2026",
-      "prezzo": "€ 38000",
-      "mq": "310 metri quadri",
-      "fotoUrl": "https://lh3.googleusercontent.com/d/1qtBs8gEotX0gWRUliEuo67sDPh7_0ZHt",
-      "stile": "cornice_immobile",
-      "musica": "jazz_lounge_business_8.mp3",
-      "descrizione": "Ammirate l'atmosfera calda e curata di Casa Indipendente in questo Casa Indipendente a Agrigento. Un ambiente ottimo stato abitabile subito e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 310 metri quadri complessivi, proposto a € 38.000. 32. metri quadri. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
-      "link_fb": "https://www.facebook.com/stories/234931856561526",
-      "status_fb": "OK",
-      "link_antonio": "https://www.facebook.com/stories/108297671444008",
-      "status_antonio": "OK",
-      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
-      "status_ig": "OK",
-      "yt_id": "jCEXb9vPvJU",
-      "link_yt": "https://youtube.com/shorts/jCEXb9vPvJU",
-      "status_yt": "OK",
-      "link_tg_canale": "https://t.me/immobiliaregiancani",
-      "status_tg_canale": "In attesa carosello finale",
-      "caricato_ok": true,
-      "ha_errori": false
-    },
-    {
-      "ora": "22:18",
-      "titolo": "Appartamento 2 piano",
-      "prezzo": "€ 70000",
-      "mq": "310 metri quadri",
-      "fotoUrl": "https://lh3.googleusercontent.com/d/1EOs10gdnI55qtqI-QPSG9AsQb9cv78zi",
-      "stile": "una_casa_tante_esigenze",
-      "musica": "ambient_calma_2.mp3",
-      "descrizione": "Ammirate l'atmosfera calda e curata di Appartamento in questo Appartamento a Agrigento. Un ambiente ottimo stato abitabile subito e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 310 metri quadri complessivi, proposto a € 70.000. 212. metri quadri. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
-      "link_fb": "https://www.facebook.com/stories/234931856561526",
-      "status_fb": "OK",
-      "link_antonio": "https://www.facebook.com/stories/108297671444008",
-      "status_antonio": "OK",
-      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
-      "status_ig": "OK",
-      "yt_id": "9N8N9KxyTPA",
-      "link_yt": "https://youtube.com/shorts/9N8N9KxyTPA",
-      "status_yt": "OK",
-      "link_tg_canale": "https://t.me/immobiliaregiancani",
-      "status_tg_canale": "In attesa carosello finale",
-      "caricato_ok": true,
-      "ha_errori": false
-    },
-    {
-      "ora": "21:45",
-      "titolo": "Appartamento 4° Piano corso Vittorio Veneto",
-      "prezzo": "Trattativa Riservata",
-      "mq": "140 metri quadri",
-      "fotoUrl": "https://lh3.googleusercontent.com/d/1T3yTiG_olXTW2URk9v7y1Ka9vTm3kkJk",
-      "stile": "scheda_diagonale",
-      "musica": "cinematic_emozione_6.mp3",
-      "descrizione": "Entra in questo salotto di 120 metri quadri, dove la luce naturale danza su pavimenti rifiniti a nuovo, invitandoti a immaginare i momenti più preziosi con le persone che ami. La porta aperta verso il disimpegno non è solo un passaggio, ma un gesto di accoglienza che collega gli spazi in un flusso armonioso e sereno. Lasciati avvolgere da questa nuova vita — Immobiliare Giancani. — Immobiliare Giancani",
-      "link_fb": "https://www.facebook.com/stories/234931856561526",
-      "status_fb": "OK",
-      "link_antonio": "https://www.facebook.com/stories/108297671444008",
-      "status_antonio": "OK",
-      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
-      "status_ig": "OK",
-      "yt_id": "3CGuEDKOBi4",
-      "link_yt": "https://youtube.com/shorts/3CGuEDKOBi4",
-      "status_yt": "OK",
-      "link_tg_canale": "https://t.me/immobiliaregiancani",
-      "status_tg_canale": "In attesa carosello finale",
-      "caricato_ok": true,
-      "ha_errori": false
-    }
-  ]
+  "storie": []
 }
