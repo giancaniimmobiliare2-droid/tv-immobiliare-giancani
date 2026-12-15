@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-15",
-  "aggiornato": "15/12/2026 05:02",
+  "aggiornato": "15/12/2026 05:35",
   "totale_previsti": 35,
-  "indice_corrente": 10,
+  "indice_corrente": 11,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_4_piano",
-      "titolo": "Appartamento 4 piano",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Immobile_dicembre_2026",
       "titolo": "Immobile dicembre 2026",
       "motivo": "In attesa turno ogni 30 min"
@@ -283,6 +278,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "05:32",
+      "titolo": "Appartamento 4 piano",
+      "prezzo": "€ 85000",
+      "mq": "160 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1vvATipsa9DSJ9d7fpSInHDkIrtLq3L3s",
+      "stile": "diamond_prestige",
+      "musica": "pianoforte_classico_3.mp3",
+      "descrizione": "Ammirate l'atmosfera calda e curata di Appartamento in questo Appartamento a Favara. Un ambiente buono stato parzialmente ristrutturato e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 160 metri quadri complessivi, proposto a € 85.000. Centrale in via Aldo moro vicino scuole e negozi metri quadri. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "13gDTvg7NZ4",
+      "link_yt": "https://youtube.com/shorts/13gDTvg7NZ4",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "04:59",
       "titolo": "Appartamento villaggio Mosè con vista panoramica",
