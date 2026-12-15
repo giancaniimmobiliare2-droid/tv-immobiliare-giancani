@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-15",
-  "aggiornato": "15/12/2026 15:38",
+  "aggiornato": "15/12/2026 16:12",
   "totale_previsti": 35,
-  "indice_corrente": 29,
+  "indice_corrente": 30,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_Piano_Terra_Favara",
-      "titolo": "Appartamento Piano Terra Favara",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Terreno_edificabile_con_progetto_approvato_",
       "titolo": "Terreno edificabile con progetto approvato",
       "motivo": "In attesa turno ogni 30 min"
@@ -188,6 +183,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "16:09",
+      "titolo": "Appartamento Piano Terra Favara",
+      "prezzo": "€ 48000",
+      "mq": "110 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1rTGrn7qWiCk9AvB1VJVn2Apiznkb02OK",
+      "stile": "professionecasa_sidebar",
+      "musica": "ambient_ispirazione_1.mp3",
+      "descrizione": "Benvenuti nell'ingresso soggiorno di questo splendido appartamento di 110 metri quadri a Favara, dove la luce naturale accoglie chi entra in uno spazio rifinito e ristrutturato a nuovo. L'ambiente, curato nei minimi dettagli, si apre su una vivibilità moderna che valorizza ogni angolo di questa soluzione al piano rialzato. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "lP6ToMgewfQ",
+      "link_yt": "https://youtube.com/shorts/lP6ToMgewfQ",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "15:35",
       "titolo": "Appartamento rifinito 2° Piano",
