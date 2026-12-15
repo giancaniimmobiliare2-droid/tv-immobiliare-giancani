@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-15",
-  "aggiornato": "15/12/2026 11:43",
+  "aggiornato": "15/12/2026 12:16",
   "totale_previsti": 35,
-  "indice_corrente": 22,
+  "indice_corrente": 23,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Villa_Zingarello",
-      "titolo": "Villa Zingarello",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_2_piano_Via_Pavia_Con_vista_panoramica_",
       "titolo": "Appartamento 2 piano Via Pavia Con vista panoramica",
       "motivo": "In attesa turno ogni 30 min"
@@ -223,6 +218,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "12:14",
+      "titolo": "Villa Zingarello",
+      "prezzo": "€ 95000",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1zVqIQHfQltL7-UWczLGSX4GBV9-DMFET",
+      "stile": "investimento_navy_gold",
+      "musica": "jazz_lounge_business_8.mp3",
+      "descrizione": "Ammirate l'atmosfera calda e curata di Villa in questo splendido Villa a Zingarello. Un ambiente rifinito e ristrutturato a nuovo con Ceramica, porte in legno e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 120 metri quadri complessivi, proposto a € 95000. Un'opportunità immobiliare esclusiva presentata con passione e competenza da Immobiliare Giancani. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "g2hmKygxO0o",
+      "link_yt": "https://youtube.com/shorts/g2hmKygxO0o",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "11:40",
       "titolo": "Terreno 17.000 mq a 35.000€",
