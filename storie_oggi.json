@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-16",
-  "aggiornato": "16/12/2026 19:11",
+  "aggiornato": "16/12/2026 19:44",
   "totale_previsti": 35,
-  "indice_corrente": 6,
+  "indice_corrente": 7,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Immobile_novembre_2026",
-      "titolo": "Immobile novembre 2026",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_via_Aldo_moro",
       "titolo": "Appartamento via Aldo moro",
       "motivo": "In attesa turno ogni 30 min"
@@ -303,6 +298,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "19:42",
+      "titolo": "Immobile novembre 2026",
+      "prezzo": "€ 125000",
+      "mq": "170 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1rzzTgNUHaRQLK68AZDOkPZONEF1jKcVr",
+      "stile": "cinematic_hero",
+      "musica": "ambient_ispirazione_1.mp3",
+      "descrizione": "Ammirate l'atmosfera calda e curata di Appartamento in questo Appartamento a Favara. Un ambiente ottimo stato abitabile subito e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 170 metri quadri complessivi, proposto a € 125.000. Centrale in via corso Vittorio Veneto vicino scuole e negozi panoramica Mansarda , magazzino 90 metri quadri appartamento 180 metri quadri. Incluso Box Auto Garage. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "ERR: Upload IG HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":",
+      "yt_id": "jWaQmGS2WNI",
+      "link_yt": "https://youtube.com/shorts/jWaQmGS2WNI",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": true
+    },
     {
       "ora": "19:08",
       "titolo": "Villa sanleone",
