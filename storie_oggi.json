@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-17",
-  "aggiornato": "17/12/2026 07:08",
+  "aggiornato": "17/12/2026 07:41",
   "totale_previsti": 35,
-  "indice_corrente": 14,
+  "indice_corrente": 15,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_4_piano_vista_panoramica_con_ascensore",
-      "titolo": "Appartamento 4 piano vista panoramica con ascensore",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_4_piano_senza_Ascensore_Agrigento",
       "titolo": "Appartamento 4 piano senza Ascensore Agrigento",
       "motivo": "In attesa turno ogni 30 min"
@@ -263,6 +258,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "07:39",
+      "titolo": "Appartamento 4 piano vista panoramica con ascensore",
+      "prezzo": "€ 85000",
+      "mq": "140 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1vXzZCBErhzcFhgRRf1xuAqaHP1quUklA",
+      "stile": "twilight_penthouse",
+      "musica": "jazz_lounge_business_8.mp3",
+      "descrizione": "2 camere da letto 1 cucina e zona giorno 1 soggiorno studio 2 bagni — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "ERR: Init HTTP 400: {\"error\":{\"message\":\"Error validating access ",
+      "yt_id": "Kaq2p6qeXNA",
+      "link_yt": "https://youtube.com/shorts/Kaq2p6qeXNA",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": true
+    },
     {
       "ora": "07:07",
       "titolo": "Casa Singola con 2 magazzini fronte strada giardino",
