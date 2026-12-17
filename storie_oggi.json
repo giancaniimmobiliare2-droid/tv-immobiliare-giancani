@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-17",
-  "aggiornato": "17/12/2026 15:11",
+  "aggiornato": "17/12/2026 15:43",
   "totale_previsti": 35,
-  "indice_corrente": 29,
+  "indice_corrente": 30,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_Piano_Terra_Favara",
-      "titolo": "Appartamento Piano Terra Favara",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Terreno_edificabile_con_progetto_approvato_",
       "titolo": "Terreno edificabile con progetto approvato",
       "motivo": "In attesa turno ogni 30 min"
@@ -188,6 +183,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "15:41",
+      "titolo": "Appartamento Piano Terra Favara",
+      "prezzo": "€ 48000",
+      "mq": "110 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1ByK3GpDOXZ4OXag-8tQ7E7YeYpVPMliA",
+      "stile": "collage_5foto_editorial",
+      "musica": "ambient_calma_2.mp3",
+      "descrizione": "Osservate questa porta in noce con maniglia in argento, un dettaglio di pregio che incornicia con eleganza gli ambienti di questo appartamento di 110 metri quadri a Favara. La sua finitura curata riflette lo stato di ristrutturazione a nuovo, conferendo un tocco di classe al piano rialzato dove la luce naturale si espande dalle verandine. Un investimento sicuro a soli € 48000, pronto ad accogliere la vostra famiglia in uno spazio rifinito e funzionale. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "ERR: Init HTTP 400: {\"error\":{\"message\":\"Error validating access ",
+      "yt_id": "EscOxWLlniA",
+      "link_yt": "https://youtube.com/shorts/EscOxWLlniA",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": true
+    },
     {
       "ora": "15:08",
       "titolo": "Appartamento rifinito 2° Piano",
