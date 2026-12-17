@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-17",
-  "aggiornato": "17/12/2026 14:38",
+  "aggiornato": "17/12/2026 15:11",
   "totale_previsti": 35,
-  "indice_corrente": 28,
+  "indice_corrente": 29,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_rifinito_2°_Piano",
-      "titolo": "Appartamento rifinito 2° Piano",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_Piano_Terra_Favara",
       "titolo": "Appartamento Piano Terra Favara",
       "motivo": "In attesa turno ogni 30 min"
@@ -193,6 +188,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "15:08",
+      "titolo": "Appartamento rifinito 2° Piano",
+      "prezzo": "Trattativa Riservata",
+      "mq": "130 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1bJ_gQVOMw3rZO3d-sTcDWjr_W9CJf9fx",
+      "stile": "servizi_360",
+      "musica": "ambient_ispirazione_1.mp3",
+      "descrizione": "Entriamo nella luminosa cucina di questo Appartamento a Favara: un ambiente accogliente, pratico e rifinito e ristrutturato a nuovo con Rifinito appartamento secondo piano con due camere da letto soggiorno ingresso con balcone cucina con zona pranzo un bagno rifinito e un ripostiglio, cuore conviviale dei suoi 130 metri quadri complessivi, con trattativa riservata. L'appartamento è in ottimo stato nuovo perfettamente funzionante. Il prezzo è stato ribassato ed è un occasione da non perdere contattaci subito. Lo spazio perfetto per vivere la quotidianità e condividere pranzi e cene in famiglia. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "ERR: Init HTTP 400: {\"error\":{\"message\":\"Error validating access ",
+      "yt_id": "LQP3dTh2i3M",
+      "link_yt": "https://youtube.com/shorts/LQP3dTh2i3M",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": true
+    },
     {
       "ora": "14:36",
       "titolo": "Appartamento corso Vittorio Veneto 1° piano",
