@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-17",
-  "aggiornato": "17/12/2026 10:55",
+  "aggiornato": "17/12/2026 11:27",
   "totale_previsti": 35,
-  "indice_corrente": 21,
+  "indice_corrente": 22,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Terreno_17.000_mq_a_35.000€",
-      "titolo": "Terreno 17.000 mq a 35.000€",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Villa_Zingarello",
       "titolo": "Villa Zingarello",
       "motivo": "In attesa turno ogni 30 min"
@@ -228,6 +223,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "11:26",
+      "titolo": "Terreno 17.000 mq a 35.000€",
+      "prezzo": "€ 35000",
+      "mq": "17000 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/11CyeeBXB7nOIvr-9GezFQbBZ1_ogA4fw",
+      "stile": "split_screen",
+      "musica": "jazz_eleganza_8.mp3",
+      "descrizione": "Dal drone, il cuore verde di Favara si svela in tutta la sua maestosa estensione, dove l'aria profuma di ulivo e mandorlo. Qui, su diciassettemila metri quadri, non acquistate solo un terreno, ma il possibile: il luogo dove costruirete la vostra casa o dove i raggi del sole si trasformeranno in energia pulita. Un futuro che ha già radici profonde — Immobiliare Giancani. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "ERR: Init HTTP 400: {\"error\":{\"message\":\"Error validating access ",
+      "yt_id": "LVTCIlSMXIo",
+      "link_yt": "https://youtube.com/shorts/LVTCIlSMXIo",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": true
+    },
     {
       "ora": "10:53",
       "titolo": "Cannero Riviera lago Maggiore",
