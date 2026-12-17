@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-17",
-  "aggiornato": "17/12/2026 12:27",
+  "aggiornato": "17/12/2026 13:00",
   "totale_previsti": 35,
-  "indice_corrente": 24,
+  "indice_corrente": 25,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Villa_Aragona",
-      "titolo": "Villa Aragona",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Villa_Favara",
       "titolo": "Villa Favara",
       "motivo": "In attesa turno ogni 30 min"
@@ -213,6 +208,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "12:58",
+      "titolo": "Villa Aragona",
+      "prezzo": "Trattativa Riservata",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1nAVNwXJY_bnOJBZnbNADe761WtKvvHmM",
+      "stile": "marketing_banner",
+      "musica": "ambient_calma_2.mp3",
+      "descrizione": "Siamo davvero lieti di mostrarvi l'attenzione dedicata a questo bellissimo Ambiente. Le finiture moderne, unite a un design classico, offrono un colpo d'occhio impareggiabile. Un vero fiore all'occhiello per l'immobile Villa Aragona, ovviamente garantito dall'esperienza di Immobiliare Giancani.",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "ERR: Init HTTP 400: {\"error\":{\"message\":\"Error validating access ",
+      "yt_id": "lHcRrEGfueE",
+      "link_yt": "https://youtube.com/shorts/lHcRrEGfueE",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": true
+    },
     {
       "ora": "12:26",
       "titolo": "Appartamento 2 piano Via Pavia Con vista panoramica",
