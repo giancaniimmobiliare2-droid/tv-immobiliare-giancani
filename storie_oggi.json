@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-17",
-  "aggiornato": "17/12/2026 13:00",
+  "aggiornato": "17/12/2026 13:32",
   "totale_previsti": 35,
-  "indice_corrente": 25,
+  "indice_corrente": 26,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Villa_Favara",
-      "titolo": "Villa Favara",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_primo_piano_rifinito_ad_Aragona_con_box_auto",
       "titolo": "Appartamento primo piano rifinito ad Aragona con box auto",
       "motivo": "In attesa turno ogni 30 min"
@@ -208,6 +203,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "13:31",
+      "titolo": "Villa Favara",
+      "prezzo": "Trattativa Riservata",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1rjNnfjpyxXxbl0EaeOWQQwSxrOCNSJbM",
+      "stile": "cam_hero_badge",
+      "musica": "jazz_lounge_business_7.mp3",
+      "descrizione": "Un dettaglio che salta subito all'occhio visitando questo Ambiente è sicuramente la cura per i particolari. L'immobile Villa Favara è ricco di luce naturale, creando un clima sereno e molto elegante. Affidatevi all'eccellenza dei servizi di Immobiliare Giancani per ogni informazione.",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "ERR: Init HTTP 400: {\"error\":{\"message\":\"Error validating access ",
+      "yt_id": "xfxVMkh_nrg",
+      "link_yt": "https://youtube.com/shorts/xfxVMkh_nrg",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": true
+    },
     {
       "ora": "12:58",
       "titolo": "Villa Aragona",
