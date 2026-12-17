@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-17",
-  "aggiornato": "17/12/2026 16:16",
+  "aggiornato": "17/12/2026 16:49",
   "totale_previsti": 35,
-  "indice_corrente": 31,
+  "indice_corrente": 32,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_via_Antares_villaggio_Mosè_",
-      "titolo": "Appartamento via Antares villaggio Mosè",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "VILLA_FAVARA_RIFINITA",
       "titolo": "VILLA FAVARA RIFINITA",
       "motivo": "In attesa turno ogni 30 min"
@@ -178,6 +173,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "16:47",
+      "titolo": "Appartamento via Antares villaggio Mosè",
+      "prezzo": "Trattativa Riservata",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1VhKN9P-97wkwpJYik3u2UxE3jM9u4dpg",
+      "stile": "esigenze_emerald_clean",
+      "musica": "ambient_ispirazione_1.mp3",
+      "descrizione": "Sembra che i dettagli specifici per la stanza siano momentaneamente disponibili, ma la promessa di lusso e comfort resta intatta in ogni angolo della proprietà. Ogni spazio è stato concepito per offrire un'esperienza abitativa senza pari, dove il design incontra la funzionalità in modo impeccabile. Scopri l'eccellenza che definisce lo standard di vita che cerchi. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "ERR: Init HTTP 400: {\"error\":{\"message\":\"Error validating access ",
+      "yt_id": "jVMbny0zdvQ",
+      "link_yt": "https://youtube.com/shorts/jVMbny0zdvQ",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": true
+    },
     {
       "ora": "16:14",
       "titolo": "Terreno edificabile con progetto approvato",
