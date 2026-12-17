@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-17",
-  "aggiornato": "17/12/2026 13:32",
+  "aggiornato": "17/12/2026 14:05",
   "totale_previsti": 35,
-  "indice_corrente": 26,
+  "indice_corrente": 27,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_primo_piano_rifinito_ad_Aragona_con_box_auto",
-      "titolo": "Appartamento primo piano rifinito ad Aragona con box auto",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_corso_Vittorio_Veneto_1°_piano",
       "titolo": "Appartamento corso Vittorio Veneto 1° piano",
       "motivo": "In attesa turno ogni 30 min"
@@ -203,6 +198,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "14:03",
+      "titolo": "Appartamento primo piano rifinito ad Aragona con box auto",
+      "prezzo": "€ 85000",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/10uliFEMygdGi0C8N5DvXwZyV6a7_Nz1O",
+      "stile": "tempocasa_multiphoto",
+      "musica": "electronic_modern_9.mp3",
+      "descrizione": "Entri in un abbraccio di luce calda, dove i controsoffitti dell'ingresso guidano lo sguardo con eleganza discreta, accendendoti il cuore prima ancora di varcare la soglia. Qui, in questi 120 metri quadri ristrutturati a nuovo, ogni dettaglio profuma di novità e comfort, promettendoti una quotidianità serena e curata nei minimi particolari. Benvenuti in casa, un sogno accessibile che ti aspetta — Immobiliare Giancani. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "ERR: Init HTTP 400: {\"error\":{\"message\":\"Error validating access ",
+      "yt_id": "nlh5ZrEK4vU",
+      "link_yt": "https://youtube.com/shorts/nlh5ZrEK4vU",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": true
+    },
     {
       "ora": "13:31",
       "titolo": "Villa Favara",
