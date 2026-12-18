@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-18",
-  "aggiornato": "18/12/2026 12:05",
+  "aggiornato": "18/12/2026 12:37",
   "totale_previsti": 35,
-  "indice_corrente": 2,
+  "indice_corrente": 3,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -156,11 +156,6 @@
     }
   ],
   "non_caricati": [
-    {
-      "id": "Immobile_ottobre_2026",
-      "titolo": "Immobile ottobre 2026",
-      "motivo": "In attesa turno ogni 30 min"
-    },
     {
       "id": "Villa_contrada_mandrascava",
       "titolo": "Villa contrada mandrascava",
@@ -323,6 +318,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "12:36",
+      "titolo": "Immobile ottobre 2026",
+      "prezzo": "€ 38000",
+      "mq": "310 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1aSvgXXlkq4q3nPGl1wt85_lcVs2b9X7z",
+      "stile": "metroquadro_gradient",
+      "musica": "cinematic_emozione_6.mp3",
+      "descrizione": "Ammirate l'atmosfera calda e curata di Casa Indipendente in questo Casa Indipendente a Agrigento. Un ambiente ottimo stato abitabile subito e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 310 metri quadri complessivi, proposto a € 38.000. 32. metri quadri. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "ERR: Start HTTP 400: {\"error\":{\"message\":\"Error validating access",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "ERR: Init HTTP 400: {\"error\":{\"message\":\"Error validating access ",
+      "yt_id": "mq9xnpgUwe8",
+      "link_yt": "https://youtube.com/shorts/mq9xnpgUwe8",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": true
+    },
     {
       "ora": "12:03",
       "titolo": "Appartamento 2 piano",
