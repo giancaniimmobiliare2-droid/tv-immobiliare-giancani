@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-19",
-  "aggiornato": "19/12/2026 11:00",
+  "aggiornato": "19/12/2026 11:34",
   "totale_previsti": 35,
-  "indice_corrente": 21,
+  "indice_corrente": 22,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Terreno_17.000_mq_a_35.000€",
-      "titolo": "Terreno 17.000 mq a 35.000€",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Villa_Zingarello",
       "titolo": "Villa Zingarello",
       "motivo": "In attesa turno ogni 30 min"
@@ -228,6 +223,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "11:31",
+      "titolo": "Terreno 17.000 mq a 35.000€",
+      "prezzo": "€ 35000",
+      "mq": "17000 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1r0JelqiJ8le-743a6I3KvUya2qSaCCuf",
+      "stile": "capellupo_sidebar",
+      "musica": "ambient_ispirazione_1.mp3",
+      "descrizione": "Immaginate di camminare su questi sedicimila metri quadri di terra viva, dove il profumo degli ulivi e dei mandorli si mescola alla brezza che accarezza il frutteto, evocando la promessa di un futuro costruito a misura vostra. È qui che il vostro sogno prende forma, tra la possibilità di erigere la casa dei vostri ricordi o di abbracciare l'energia pulita del sole con un vostro parco fotovoltaico. Un angolo di paradiso in Contrata Casena, a Favara, che vi aspetta — Immobiliare Giancani. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "MrGIgzQzQ50",
+      "link_yt": "https://youtube.com/shorts/MrGIgzQzQ50",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "10:58",
       "titolo": "Cannero Riviera lago Maggiore",
