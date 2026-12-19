@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-19",
-  "aggiornato": "19/12/2026 13:47",
+  "aggiornato": "19/12/2026 14:20",
   "totale_previsti": 35,
-  "indice_corrente": 26,
+  "indice_corrente": 27,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_primo_piano_rifinito_ad_Aragona_con_box_auto",
-      "titolo": "Appartamento primo piano rifinito ad Aragona con box auto",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_corso_Vittorio_Veneto_1°_piano",
       "titolo": "Appartamento corso Vittorio Veneto 1° piano",
       "motivo": "In attesa turno ogni 30 min"
@@ -203,6 +198,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "14:18",
+      "titolo": "Appartamento primo piano rifinito ad Aragona con box auto",
+      "prezzo": "€ 85000",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1wpdhdsPmuHzakMSop_UZ4NLommt9W_N_",
+      "stile": "al_tuo_fianco_passo_dopo_passo",
+      "musica": "ambient_profondo_3.mp3",
+      "descrizione": "Qui, oltre il vetro, la luce di Aragona danza sui 120 metri quadri di un rifugio perfetto, dove il lusso moderno incontra la calura del sole. Ogni angolo, dai mobili su misura al box auto, racconta una storia di cura maniacale e comfort assoluto. Benvenuti nella vostra nuova vita — Immobiliare Giancani. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "sNKaKTq0KZE",
+      "link_yt": "https://youtube.com/shorts/sNKaKTq0KZE",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "13:44",
       "titolo": "Villa Favara",
