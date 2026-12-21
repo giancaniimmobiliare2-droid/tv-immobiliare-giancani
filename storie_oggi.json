@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-21",
-  "aggiornato": "21/12/2026 12:49",
+  "aggiornato": "21/12/2026 13:22",
   "totale_previsti": 35,
-  "indice_corrente": 23,
+  "indice_corrente": 24,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_2_piano_Via_Pavia_Con_vista_panoramica_",
-      "titolo": "Appartamento 2 piano Via Pavia Con vista panoramica",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Villa_Aragona",
       "titolo": "Villa Aragona",
       "motivo": "In attesa turno ogni 30 min"
@@ -218,6 +213,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "13:20",
+      "titolo": "Appartamento 2 piano Via Pavia Con vista panoramica",
+      "prezzo": "€ 38000",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/12pqQFv2UqPp8aqfBQbSFD9iE5jfVgjSE",
+      "stile": "tempocasa_multiphoto",
+      "musica": "jazz_lounge_business_8.mp3",
+      "descrizione": "Immagina di svegliarti avvolto nella luce dorata del mattino, con la vista panoramica di Favara che abbraccia i tuoi occhi e il cuore, rendendo ogni alba un momento di pura meraviglia. In questi 120 metri quadri, parzialmente ristrutturati e curati, la vita scorre con una serenità rara, dove ogni angolo respira l'essenza di un benessere autentico e accessibile. Vivi la tua nuova dimensione di eleganza quotidiana — Immobiliare Giancani. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "fJd4zeiJbAc",
+      "link_yt": "https://youtube.com/shorts/fJd4zeiJbAc",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "12:46",
       "titolo": "Villa Zingarello",
