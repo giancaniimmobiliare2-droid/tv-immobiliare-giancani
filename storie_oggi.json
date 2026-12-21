@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-21",
-  "aggiornato": "21/12/2026 17:51",
+  "aggiornato": "21/12/2026 18:24",
   "totale_previsti": 35,
-  "indice_corrente": 32,
+  "indice_corrente": 33,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "VILLA_FAVARA_RIFINITA",
-      "titolo": "VILLA FAVARA RIFINITA",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_Via_olanda_3_piano_",
       "titolo": "Appartamento Via olanda 3 piano",
       "motivo": "In attesa turno ogni 30 min"
@@ -173,6 +168,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "18:22",
+      "titolo": "VILLA FAVARA RIFINITA",
+      "prezzo": "Trattativa Riservata",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1nbUq2yNa_m7CXApS8nLTQD8Z9bDdT1mz",
+      "stile": "cb_curved_wave",
+      "musica": "pianoforte_classico_3.mp3",
+      "descrizione": "Questa visuale vi permette di apprezzare pienamente le qualità di questo angolo Barbieque e forno con Veranda esterna. L'organizzazione intelligente degli spazi garantisce estrema versatilità. Che vogliate usarlo per la famiglia o per accogliere amici, la vivibilità è semplicemente eccezionale. — Proposta gestita da Immobiliare Giancani.",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "c7ngK3jsqSE",
+      "link_yt": "https://youtube.com/shorts/c7ngK3jsqSE",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "17:48",
       "titolo": "Appartamento via Antares villaggio Mosè",
