@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-21",
-  "aggiornato": "21/12/2026 14:29",
+  "aggiornato": "21/12/2026 15:03",
   "totale_previsti": 35,
-  "indice_corrente": 26,
+  "indice_corrente": 27,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_primo_piano_rifinito_ad_Aragona_con_box_auto",
-      "titolo": "Appartamento primo piano rifinito ad Aragona con box auto",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_corso_Vittorio_Veneto_1°_piano",
       "titolo": "Appartamento corso Vittorio Veneto 1° piano",
       "motivo": "In attesa turno ogni 30 min"
@@ -203,6 +198,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "15:00",
+      "titolo": "Appartamento primo piano rifinito ad Aragona con box auto",
+      "prezzo": "€ 85000",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1zHDHs86V1RQ4reTMl5cWbd_sfUUOTFDo",
+      "stile": "collage_5foto_editorial",
+      "musica": "ambient_ispirazione_1.mp3",
+      "descrizione": "Immagina di entrare in un nido di 120 metri quadri, dove la luce accarezza ogni angolo ristrutturato con cura, trasformando il quotidiano in un rituale di comfort assoluto. Qui, il calore delle tre camere e la vivacità del living con cucina e zona pranzo vi avvolgono, mentre il box auto su due livelli custodisce i vostri ritmi con discreta eleganza. Un rifugio pronto ad accogliere la vostra vita, firmato da — Immobiliare Giancani. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "Sp5my_MxRTI",
+      "link_yt": "https://youtube.com/shorts/Sp5my_MxRTI",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "14:27",
       "titolo": "Villa Favara",
