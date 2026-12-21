@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-21",
-  "aggiornato": "21/12/2026 03:49",
+  "aggiornato": "21/12/2026 04:22",
   "totale_previsti": 35,
-  "indice_corrente": 7,
+  "indice_corrente": 8,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_via_Aldo_moro",
-      "titolo": "Appartamento via Aldo moro",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_Agrigento",
       "titolo": "Appartamento Agrigento",
       "motivo": "In attesa turno ogni 30 min"
@@ -298,6 +293,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "04:20",
+      "titolo": "Appartamento via Aldo moro",
+      "prezzo": "€ 85000",
+      "mq": "170 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1C3qw6cwq_Q4d02i4wpOKmhK0YF2Fqblw",
+      "stile": "luxury_glass",
+      "musica": "electronic_modern_9.mp3",
+      "descrizione": "Ammirate l'atmosfera calda e curata di Appartamento in questo Appartamento a Favara. Un ambiente ottimo stato abitabile subito e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 170 metri quadri complessivi, proposto a € 85.000. Centrale in via corso Vittorio Veneto vicino scuole e negozi panoramica metri quadri. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "qUlrav3uOcw",
+      "link_yt": "https://youtube.com/shorts/qUlrav3uOcw",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "03:47",
       "titolo": "Immobile novembre 2026",
