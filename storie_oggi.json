@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-22",
-  "aggiornato": "22/12/2026 16:19",
+  "aggiornato": "22/12/2026 16:52",
   "totale_previsti": 35,
-  "indice_corrente": 8,
+  "indice_corrente": 9,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_Agrigento",
-      "titolo": "Appartamento Agrigento",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_villaggio_Mosè_con_vista_panoramica",
       "titolo": "Appartamento villaggio Mosè con vista panoramica",
       "motivo": "In attesa turno ogni 30 min"
@@ -293,6 +288,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "16:50",
+      "titolo": "Appartamento Agrigento",
+      "prezzo": "€ 55000",
+      "mq": "130 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1q-FY6YBcgJ28iYEhjvANTiD4E_GNkPuy",
+      "stile": "vogue_editorial",
+      "musica": "ambient_calma_2.mp3",
+      "descrizione": "Ammirate l'atmosfera calda e curata di Appartamento in questo Appartamento a Agrigento. Un ambiente buono stato parzialmente ristrutturato e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 130 metri quadri complessivi, proposto a € 55.000. Centrale in via centrale vicino scuole e negozi panoramica metri quadri. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "4zdJu9OyulM",
+      "link_yt": "https://youtube.com/shorts/4zdJu9OyulM",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "16:17",
       "titolo": "Appartamento via Aldo moro",
