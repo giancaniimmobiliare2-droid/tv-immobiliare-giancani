@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-22",
-  "aggiornato": "22/12/2026 14:39",
+  "aggiornato": "22/12/2026 15:13",
   "totale_previsti": 35,
-  "indice_corrente": 5,
+  "indice_corrente": 6,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Villa_sanleone",
-      "titolo": "Villa sanleone",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Immobile_novembre_2026",
       "titolo": "Immobile novembre 2026",
       "motivo": "In attesa turno ogni 30 min"
@@ -308,6 +303,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "15:10",
+      "titolo": "Villa sanleone",
+      "prezzo": "€ 125000",
+      "mq": "350 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1wMNERVApEw_TUfD7guwmLyONCt95tnDl",
+      "stile": "twilight_penthouse",
+      "musica": "jazz_eleganza_8.mp3",
+      "descrizione": "Ammirate l'atmosfera calda e curata di Villetta a schiera in questo Villetta a schiera a San leone. Un ambiente ottimo stato abitabile subito e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 350 metri quadri complessivi, proposto a € 125.000. 200. metri quadri. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "grdTJEfhblI",
+      "link_yt": "https://youtube.com/shorts/grdTJEfhblI",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "14:37",
       "titolo": "Appartamento con magazzino favara",
