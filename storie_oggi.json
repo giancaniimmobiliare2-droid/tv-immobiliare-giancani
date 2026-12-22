@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-22",
-  "aggiornato": "22/12/2026 17:59",
+  "aggiornato": "22/12/2026 18:33",
   "totale_previsti": 35,
-  "indice_corrente": 11,
+  "indice_corrente": 12,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Immobile_dicembre_2026",
-      "titolo": "Immobile dicembre 2026",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_4_piano_con_ascensore_villaggio_Mosè",
       "titolo": "Appartamento 4 piano con ascensore villaggio Mosè",
       "motivo": "In attesa turno ogni 30 min"
@@ -278,6 +273,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "18:30",
+      "titolo": "Immobile dicembre 2026",
+      "prezzo": "€ 45000",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1A329s6Nf0clJ-kWLVTfIElo5K5cXJZu9",
+      "stile": "cinematic_hero",
+      "musica": "electronic_modern_9.mp3",
+      "descrizione": "Ammirate l'atmosfera calda e curata di Appartamento in questo Appartamento a Favara. Un ambiente buono stato parzialmente ristrutturato e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 120 metri quadri complessivi, proposto a € 45.000. Centrale in via Olanda vicino scuole e negozi metri quadri. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "SCuHIEabAL4",
+      "link_yt": "https://youtube.com/shorts/SCuHIEabAL4",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "17:56",
       "titolo": "Appartamento 4 piano",
