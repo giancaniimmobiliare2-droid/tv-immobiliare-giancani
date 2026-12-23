@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-23",
-  "aggiornato": "23/12/2026 16:08",
+  "aggiornato": "23/12/2026 16:42",
   "totale_previsti": 35,
-  "indice_corrente": 29,
+  "indice_corrente": 30,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_Piano_Terra_Favara",
-      "titolo": "Appartamento Piano Terra Favara",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Terreno_edificabile_con_progetto_approvato_",
       "titolo": "Terreno edificabile con progetto approvato",
       "motivo": "In attesa turno ogni 30 min"
@@ -188,6 +183,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "16:40",
+      "titolo": "Appartamento Piano Terra Favara",
+      "prezzo": "€ 48000",
+      "mq": "110 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1v8mAKdQKK2N82yJetrb21As9qMM9Y4ge",
+      "stile": "esigenze_emerald_clean",
+      "musica": "ambient_ispirazione_1.mp3",
+      "descrizione": "Benvenuti alla porta della camera singola di questo splendido appartamento di 110 metri quadri a Favara, dove l'atmosfera calda e accogliente accoglie chi varca la soglia. Ingresso al piano rialzato con soli 5 gradini, questo immobile è stato rifinito e ristrutturato a nuovo, garantendo un comfort moderno in un contesto esclusivo. Non lasciatevi sfuggire questa opportunità unica a soli 48.000 euro: — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "Ex5RAIQNvnQ",
+      "link_yt": "https://youtube.com/shorts/Ex5RAIQNvnQ",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "16:06",
       "titolo": "Appartamento rifinito 2° Piano",
