@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-23",
-  "aggiornato": "23/12/2026 01:19",
+  "aggiornato": "23/12/2026 01:52",
   "totale_previsti": 35,
-  "indice_corrente": 3,
+  "indice_corrente": 4,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -156,11 +156,6 @@
     }
   ],
   "non_caricati": [
-    {
-      "id": "Villa_contrada_mandrascava",
-      "titolo": "Villa contrada mandrascava",
-      "motivo": "In attesa turno ogni 30 min"
-    },
     {
       "id": "Appartamento_con_magazzino_favara",
       "titolo": "Appartamento con magazzino favara",
@@ -318,6 +313,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "01:49",
+      "titolo": "Villa contrada mandrascava",
+      "prezzo": "€ 65000",
+      "mq": "90 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1hRwCjGznQ_4dsYvHw7CGwtUjIMuxNohA",
+      "stile": "una_casa_tante_esigenze",
+      "musica": "jazz_lounge_business_8.mp3",
+      "descrizione": "Ammirate l'atmosfera calda e curata di Villa in questo Villa a Agrigento. Un ambiente ottimo stato abitabile subito e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 90 metri quadri complessivi, proposto a € 65.000. Campagna zingarello vicino al mare 3000 metri quadri di terreno agricolo vista mare. Incluso Box Auto Garage. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "wPnFXDm5mH8",
+      "link_yt": "https://youtube.com/shorts/wPnFXDm5mH8",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "01:16",
       "titolo": "Immobile ottobre 2026",
