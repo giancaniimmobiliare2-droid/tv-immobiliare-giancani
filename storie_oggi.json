@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-24",
-  "aggiornato": "24/12/2026 12:27",
+  "aggiornato": "24/12/2026 13:00",
   "totale_previsti": 35,
-  "indice_corrente": 1,
+  "indice_corrente": 2,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -156,11 +156,6 @@
     }
   ],
   "non_caricati": [
-    {
-      "id": "Appartamento_2_piano",
-      "titolo": "Appartamento 2 piano",
-      "motivo": "In attesa turno ogni 30 min"
-    },
     {
       "id": "Immobile_ottobre_2026",
       "titolo": "Immobile ottobre 2026",
@@ -328,6 +323,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "12:58",
+      "titolo": "Appartamento 2 piano",
+      "prezzo": "€ 70000",
+      "mq": "310 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1U5SuzQ8dQsHck5RU5z4Opa9X0NDm9Ei3",
+      "stile": "professionecasa_sidebar",
+      "musica": "cinematic_emozione_6.mp3",
+      "descrizione": "Ammirate l'atmosfera calda e curata di Appartamento in questo Appartamento a Agrigento. Un ambiente ottimo stato abitabile subito e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 310 metri quadri complessivi, proposto a € 70.000. 212. metri quadri. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "dDlHxejPMQg",
+      "link_yt": "https://youtube.com/shorts/dDlHxejPMQg",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "12:24",
       "titolo": "Appartamento 4° Piano corso Vittorio Veneto",
