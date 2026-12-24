@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-24",
-  "aggiornato": "24/12/2026 14:07",
+  "aggiornato": "24/12/2026 14:40",
   "totale_previsti": 35,
-  "indice_corrente": 4,
+  "indice_corrente": 5,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_con_magazzino_favara",
-      "titolo": "Appartamento con magazzino favara",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Villa_sanleone",
       "titolo": "Villa sanleone",
       "motivo": "In attesa turno ogni 30 min"
@@ -313,6 +308,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "14:38",
+      "titolo": "Appartamento con magazzino favara",
+      "prezzo": "€ 85000",
+      "mq": "350 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1fIplY1qdxOSdc14pwralTVbGB45R3Dli",
+      "stile": "gabetti_diagonal",
+      "musica": "cinematic_emozione_6.mp3",
+      "descrizione": "Ammirate l'atmosfera calda e curata di Appartamento in questo Appartamento a San leone. Un ambiente ottimo stato abitabile subito e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 350 metri quadri complessivi, proposto a € 85.000. Centrale in via corso Vittorio Veneto vicino scuole e negozi panoramica Magazzino 90 metri quadri appartamento 180 metri quadri. Incluso Box Auto Garage. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "0mhHctaj8Fs",
+      "link_yt": "https://youtube.com/shorts/0mhHctaj8Fs",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "14:05",
       "titolo": "Villa contrada mandrascava",
