@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-29",
-  "aggiornato": "29/12/2026 17:13",
+  "aggiornato": "29/12/2026 17:46",
   "totale_previsti": 34,
-  "indice_corrente": 16,
+  "indice_corrente": 17,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -153,11 +153,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Casa_Singola_via_buggea",
-      "titolo": "Casa Singola via buggea",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_4_piano_vi_Aldo_Moro",
       "titolo": "Appartamento 4 piano vi Aldo Moro",
       "motivo": "In attesa turno ogni 30 min"
@@ -244,6 +239,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "17:43",
+      "titolo": "Casa Singola via buggea",
+      "prezzo": "Trattativa Riservata",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1fssh-Dve0LofSp8827Bh6oUMFM5KMgKo",
+      "stile": "cam_hero_badge",
+      "musica": "cinematic_emozione.mp3",
+      "descrizione": "Ammirate l'atmosfera calda e curata di Appartamento in questo Appartamento a Favara. Un ambiente rifinito e ristrutturato a nuovo e ricco di fascino, studiato per regalarvi emozioni autentiche e massimo comfort all'interno dei suoi 120 metri quadri complessivi, con trattativa riservata. Un'opportunità immobiliare esclusiva presentata con passione e competenza. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "tKlHg1FoPrk",
+      "link_yt": "https://youtube.com/shorts/tKlHg1FoPrk",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "17:10",
       "titolo": "Appartamento 4 piano senza Ascensore Agrigento",
