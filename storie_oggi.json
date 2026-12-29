@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-29",
-  "aggiornato": "29/12/2026 21:04",
+  "aggiornato": "29/12/2026 21:37",
   "totale_previsti": 34,
-  "indice_corrente": 23,
+  "indice_corrente": 24,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -153,11 +153,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_2_piano_Via_Pavia_Con_vista_panoramica_",
-      "titolo": "Appartamento 2 piano Via Pavia Con vista panoramica",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Villa_Aragona",
       "titolo": "Villa Aragona",
       "motivo": "In attesa turno ogni 30 min"
@@ -209,6 +204,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "21:34",
+      "titolo": "Appartamento 2 piano Via Pavia Con vista panoramica",
+      "prezzo": "€ 38000",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1pJXfCewLxfdfh34Dyb8MiHdAK05L96wk",
+      "stile": "scheda_diagonale",
+      "musica": "jazz_eleganza.mp3",
+      "descrizione": "Immagina di aprire le porte su questa vasta dimora di centoventi metri quadri, dove la luce di Favara bagna ogni angolo con una calda accoglienza. Qui, la vista panoramica abbraccia la città, trasformando ogni momento di relax in un viaggio sensoriale unico. Vivi questa straordinaria opportunità a trentamilaottocento euro — Immobiliare Giancani. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "bN3KOfed5yM",
+      "link_yt": "https://youtube.com/shorts/bN3KOfed5yM",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "21:02",
       "titolo": "Villa Zingarello",
