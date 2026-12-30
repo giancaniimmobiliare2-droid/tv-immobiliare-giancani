@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-30",
-  "aggiornato": "30/12/2026 15:48",
+  "aggiornato": "30/12/2026 16:22",
   "totale_previsti": 34,
-  "indice_corrente": 29,
+  "indice_corrente": 30,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -153,11 +153,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_Piano_Terra_Favara",
-      "titolo": "Appartamento Piano Terra Favara",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Terreno_edificabile_con_progetto_approvato_",
       "titolo": "Terreno edificabile con progetto approvato",
       "motivo": "In attesa turno ogni 30 min"
@@ -179,6 +174,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "16:19",
+      "titolo": "Appartamento Piano Terra Favara",
+      "prezzo": "€ 48000",
+      "mq": "110 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1QOfT7jfqK5i-3-rsrN-uemuKuY40iNlT",
+      "stile": "luxury_glass",
+      "musica": "nuova_vita.mp3",
+      "descrizione": "Il pavimento della cameretta singola, curato nei minimi dettagli, accoglie chi entra con una sensazione di calore e ordine tipica di un immobile rifinito a nuovo. In questo appartamento di 110 metri quadri, situato a Favara, ogni spazio è pensato per offrire comfort e funzionalità quotidiana. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "M2hcd9tIX50",
+      "link_yt": "https://youtube.com/shorts/M2hcd9tIX50",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "15:46",
       "titolo": "Appartamento rifinito 2° Piano",
