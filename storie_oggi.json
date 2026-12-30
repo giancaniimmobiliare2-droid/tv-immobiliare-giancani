@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-30",
-  "aggiornato": "30/12/2026 17:27",
+  "aggiornato": "30/12/2026 18:01",
   "totale_previsti": 34,
-  "indice_corrente": 32,
+  "indice_corrente": 33,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -153,17 +153,35 @@
   ],
   "non_caricati": [
     {
-      "id": "VILLA_FAVARA_RIFINITA",
-      "titolo": "VILLA FAVARA RIFINITA",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_Via_olanda_3_piano_",
       "titolo": "Appartamento Via olanda 3 piano",
       "motivo": "In attesa turno ogni 30 min"
     }
   ],
   "storie": [
+    {
+      "ora": "17:58",
+      "titolo": "VILLA FAVARA RIFINITA",
+      "prezzo": "Trattativa Riservata",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/17VVeDz5XA28TuFo7ewfGu7U3IfUDyHeU",
+      "stile": "minimal_clean",
+      "musica": "sole_di_sicilia.mp3",
+      "descrizione": "Siamo davvero lieti di mostrarvi l'attenzione dedicata a questo bellissimo vista dal lotto di terreno Agricolo 200 metri quadri. Le finiture moderne, unite a un design classico, offrono un colpo d'occhio impareggiabile. Un vero fiore all'occhiello per l'immobile VILLA FAVARA RIFINITA, ovviamente garantito dall'esperienza di Immobiliare Giancani.",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "HfEVc_5O7L0",
+      "link_yt": "https://youtube.com/shorts/HfEVc_5O7L0",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "17:25",
       "titolo": "Appartamento via Antares villaggio Mosè",
