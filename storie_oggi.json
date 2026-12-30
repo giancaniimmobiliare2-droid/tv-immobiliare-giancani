@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-30",
-  "aggiornato": "30/12/2026 09:44",
+  "aggiornato": "30/12/2026 10:17",
   "totale_previsti": 34,
-  "indice_corrente": 18,
+  "indice_corrente": 19,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -153,11 +153,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_4_piano_con_ascensore_via_Aldo_moro",
-      "titolo": "Appartamento 4 piano con ascensore via Aldo moro",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_2_piano_grezzo_favara",
       "titolo": "Appartamento 2 piano grezzo favara",
       "motivo": "In attesa turno ogni 30 min"
@@ -234,6 +229,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "10:14",
+      "titolo": "Appartamento 4 piano con ascensore via Aldo moro",
+      "prezzo": "€ 85000",
+      "mq": "180 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/171xwr72HsSyVUmkk0mnfDwoLWmOHUxek",
+      "stile": "al_tuo_fianco_passo_dopo_passo",
+      "musica": "electronic_modern.mp3",
+      "descrizione": "Appartamento 4 piano con ascensore 2 bagni soggiorno ingresso cucina 3 camere da letto esposto a sud ovest vista panoramica su Agrigento campagne Agrigentine e via Aldo moro favara — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "ptvsfNjYAgc",
+      "link_yt": "https://youtube.com/shorts/ptvsfNjYAgc",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "09:41",
       "titolo": "Appartamento 4 piano vi Aldo Moro",
