@@ -1,10 +1,10 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-30",
-  "aggiornato": "30/12/2026 18:01",
+  "aggiornato": "30/12/2026 18:35",
   "totale_previsti": 34,
-  "indice_corrente": 33,
-  "completato": false,
+  "indice_corrente": 34,
+  "completato": true,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
     "facebook_antonio": "https://www.facebook.com/stories/108297671444008",
@@ -151,14 +151,31 @@
       "titolo": "Appartamento Via olanda 3 piano"
     }
   ],
-  "non_caricati": [
-    {
-      "id": "Appartamento_Via_olanda_3_piano_",
-      "titolo": "Appartamento Via olanda 3 piano",
-      "motivo": "In attesa turno ogni 30 min"
-    }
-  ],
+  "non_caricati": [],
   "storie": [
+    {
+      "ora": "18:32",
+      "titolo": "Appartamento Via olanda 3 piano",
+      "prezzo": "Trattativa Riservata",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1nVZyvnk738wrNPiocltHHjdYkSgjPFky",
+      "stile": "twilight_penthouse",
+      "musica": "festa_in_terrazza.mp3",
+      "descrizione": "Diamo uno sguardo ravvicinato a questo meraviglioso Ambiente. L'illuminazione naturale valorizza ogni dettaglio, esaltando la qualità dei materiali scelti. È un angolo perfetto per rilassarsi o condividere momenti speciali in questo immobile di pregio. Proposta gestita da Immobiliare Giancani.",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "dW-Mz3Kw4gg",
+      "link_yt": "https://youtube.com/shorts/dW-Mz3Kw4gg",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani/754",
+      "status_tg_canale": "OK (Carosello unico)",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "17:58",
       "titolo": "VILLA FAVARA RIFINITA",
