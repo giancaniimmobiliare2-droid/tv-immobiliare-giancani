@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-31",
-  "aggiornato": "31/12/2026 21:37",
+  "aggiornato": "31/12/2026 22:10",
   "totale_previsti": 35,
-  "indice_corrente": 28,
+  "indice_corrente": 29,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_corso_Vittorio_Veneto_1°_piano",
-      "titolo": "Appartamento corso Vittorio Veneto 1° piano",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_rifinito_2°_Piano",
       "titolo": "Appartamento rifinito 2° Piano",
       "motivo": "In attesa turno ogni 30 min"
@@ -193,6 +188,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "22:08",
+      "titolo": "Appartamento corso Vittorio Veneto 1° piano",
+      "prezzo": "Trattativa Riservata",
+      "mq": "220 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1rMfU272Bi_utXE_DUo3aijBVI31g2h5l",
+      "stile": "tech_card_modern",
+      "musica": "ambient_ispirazione.mp3",
+      "descrizione": "Concedetevi una parentesi di puro benessere e freschezza in questo bagno curato nei minimi dettagli, pensato come una piccola spa privata all'interno della propria casa. Superfici armoniose, igiene impeccabile e comfort moderno in un contesto rifinito con cura, a servizio dei 220 metri quadri complessivi dell'immobile, con trattativa riservata. Lo spazio intimo ideale per iniziare e concludere ogni giornata con energia e serenità. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "7QqqxYGkktE",
+      "link_yt": "https://youtube.com/shorts/7QqqxYGkktE",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "21:35",
       "titolo": "Appartamento primo piano rifinito ad Aragona con box auto",
