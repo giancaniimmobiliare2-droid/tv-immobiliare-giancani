@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-31",
-  "aggiornato": "31/12/2026 22:47",
+  "aggiornato": "31/12/2026 23:20",
   "totale_previsti": 35,
-  "indice_corrente": 30,
+  "indice_corrente": 31,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_Piano_Terra_Favara",
-      "titolo": "Appartamento Piano Terra Favara",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Terreno_edificabile_con_progetto_approvato_",
       "titolo": "Terreno edificabile con progetto approvato",
       "motivo": "In attesa turno ogni 30 min"
@@ -183,6 +178,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "23:18",
+      "titolo": "Appartamento Piano Terra Favara",
+      "prezzo": "€ 48000",
+      "mq": "110 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1TO2StwGtmcaL8YGweBXO8gvKvuZvsa5q",
+      "stile": "vogue_editorial",
+      "musica": "vendita_record.mp3",
+      "descrizione": "Benvenuti in questa splendida zona di Favara, dove questo appartamento di 110 metri quadri al piano rialzato offre un'ottima soluzione abitativa con due verandine e un piccolo giardinetto retrostante. Qui siamo davanti alla porta della cameretta singola, che ci introduce verso il fondo dove si trova il bagno, da personalizzare secondo i vostri gusti per completare la ristrutturazione a nuovo. Un'opportunità da non perdere a soli 48.000 euro, pensata per chi cerca spazi ampi e versatili. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "puCIbSmxVuM",
+      "link_yt": "https://youtube.com/shorts/puCIbSmxVuM",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "22:45",
       "titolo": "Appartamento rifinito 2° Piano",
