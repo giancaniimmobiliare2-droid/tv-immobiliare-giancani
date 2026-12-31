@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-31",
-  "aggiornato": "31/12/2026 19:26",
+  "aggiornato": "31/12/2026 19:58",
   "totale_previsti": 35,
-  "indice_corrente": 24,
+  "indice_corrente": 25,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Appartamento_2_piano_Via_Pavia_Con_vista_panoramica_",
-      "titolo": "Appartamento 2 piano Via Pavia Con vista panoramica",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Villa_Aragona",
       "titolo": "Villa Aragona",
       "motivo": "In attesa turno ogni 30 min"
@@ -213,6 +208,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "19:56",
+      "titolo": "Appartamento 2 piano Via Pavia Con vista panoramica",
+      "prezzo": "€ 38000",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1RXy5CcRMdDvRTBCfhZRYYToJQLce61xq",
+      "stile": "arco_architettonico",
+      "musica": "cinematic_emozione.mp3",
+      "descrizione": "Qui la luce del tramonto si fonde con la vista panoramica su Favara, avvolgendoti in un abbraccio di serenità e vastità. Sono 120 metri quadri di pura armonia, ristrutturati con cura per accogliere i tuoi sogni quotidiani. Vivi questa prospettiva unica — Immobiliare Giancani. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "2FwhnFy_sQo",
+      "link_yt": "https://youtube.com/shorts/2FwhnFy_sQo",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "19:23",
       "titolo": "Villa Zingarello",
