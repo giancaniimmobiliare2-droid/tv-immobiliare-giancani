@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-31",
-  "aggiornato": "31/12/2026 20:32",
+  "aggiornato": "31/12/2026 21:04",
   "totale_previsti": 35,
-  "indice_corrente": 26,
+  "indice_corrente": 27,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Villa_Favara",
-      "titolo": "Villa Favara",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_primo_piano_rifinito_ad_Aragona_con_box_auto",
       "titolo": "Appartamento primo piano rifinito ad Aragona con box auto",
       "motivo": "In attesa turno ogni 30 min"
@@ -203,6 +198,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "21:02",
+      "titolo": "Villa Favara",
+      "prezzo": "Trattativa Riservata",
+      "mq": "120 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1Zg4oeremDvFCTjvPXAswRdwbRkth2epn",
+      "stile": "minimal_clean",
+      "musica": "chiavi_in_mano.mp3",
+      "descrizione": "Vi invitiamo ad ammirare l'eleganza discreta e l'ottimo stato di manutenzione di questo Ambiente. Un ambiente pronto da vivere, progettato per soddisfare anche i clienti più esigenti. Proposta gestita da Immobiliare Giancani.",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "7NR2lzA9WQI",
+      "link_yt": "https://youtube.com/shorts/7NR2lzA9WQI",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "20:29",
       "titolo": "Villa Aragona",
