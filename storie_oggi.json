@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2027-01-01",
-  "aggiornato": "01/01/2027 00:25",
+  "aggiornato": "01/01/2027 00:58",
   "totale_previsti": 35,
-  "indice_corrente": 1,
+  "indice_corrente": 2,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -156,11 +156,6 @@
     }
   ],
   "non_caricati": [
-    {
-      "id": "Appartamento_le_dune",
-      "titolo": "Appartamento le dune",
-      "motivo": "In attesa turno ogni 30 min"
-    },
     {
       "id": "Appartamento_2_piano",
       "titolo": "Appartamento 2 piano",
@@ -328,6 +323,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "00:56",
+      "titolo": "Appartamento le dune",
+      "prezzo": "Trattativa Riservata",
+      "mq": "90 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1QGRReX8TUTWmjF-gqUPXayJlMyDvME3P",
+      "stile": "cinematic_hero",
+      "musica": "electronic_modern.mp3",
+      "descrizione": "Ammirate la magnificenza di questa luminosa zona giorno: Salotto concepito per avvolgervi in una sensazione di assoluto benessere e prestigio. Lasciatevi cullare dalla luce pomeridiana che esalta ogni finitura e immaginate la gioia di rilassarvi sul divano dopo una lunga giornata o di brindare con gli amici in uno spazio rifinito e ristrutturato a nuovo con Esposizione sud 750 metri dal mare le dube, che nobilita i suoi 90 metri quadri complessivi a Favara, con trattativa riservata. Il piacere puro e impagabile di sentirsi finalmente e profondamente a casa. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "EwsZKEPwn8Q",
+      "link_yt": "https://youtube.com/shorts/EwsZKEPwn8Q",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "00:23",
       "titolo": "Appartamento 4° Piano corso Vittorio Veneto",
