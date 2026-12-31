@@ -1,9 +1,9 @@
 {
   "brand": "Immobiliare Giancani",
   "data": "2026-12-31",
-  "aggiornato": "31/12/2026 23:20",
+  "aggiornato": "31/12/2026 23:53",
   "totale_previsti": 35,
-  "indice_corrente": 31,
+  "indice_corrente": 32,
   "completato": false,
   "canali": {
     "facebook": "https://www.facebook.com/stories/234931856561526",
@@ -157,11 +157,6 @@
   ],
   "non_caricati": [
     {
-      "id": "Terreno_edificabile_con_progetto_approvato_",
-      "titolo": "Terreno edificabile con progetto approvato",
-      "motivo": "In attesa turno ogni 30 min"
-    },
-    {
       "id": "Appartamento_via_Antares_villaggio_Mosè_",
       "titolo": "Appartamento via Antares villaggio Mosè",
       "motivo": "In attesa turno ogni 30 min"
@@ -178,6 +173,29 @@
     }
   ],
   "storie": [
+    {
+      "ora": "23:51",
+      "titolo": "Terreno edificabile con progetto approvato",
+      "prezzo": "€ 55000",
+      "mq": "5000 metri quadri",
+      "fotoUrl": "https://lh3.googleusercontent.com/d/1K9NKP3DONMDQM1xD-TMevWuynpv2xTC2",
+      "stile": "diamond_prestige",
+      "musica": "ambient_ispirazione.mp3",
+      "descrizione": "Benvenuti in questo splendido lotto di 5000 metri quadri a Favara, dove un progetto approvato vi offre la libertà di costruire 90 metri quadri di abitazione con verande, godendo di una vista mare panoramica sul Priolo. Un'opportunità esclusiva al prezzo di 55.000 euro per realizzare il vostro sogno su un terreno al grezzo, pronto a essere personalizzato secondo i vostri gusti. — Immobiliare Giancani",
+      "link_fb": "https://www.facebook.com/stories/234931856561526",
+      "status_fb": "OK",
+      "link_antonio": "https://www.facebook.com/stories/108297671444008",
+      "status_antonio": "OK",
+      "link_ig": "https://www.instagram.com/giancani_immobiliare/",
+      "status_ig": "OK",
+      "yt_id": "2GQ4CFIv7Fs",
+      "link_yt": "https://youtube.com/shorts/2GQ4CFIv7Fs",
+      "status_yt": "OK",
+      "link_tg_canale": "https://t.me/immobiliaregiancani",
+      "status_tg_canale": "In attesa carosello finale",
+      "caricato_ok": true,
+      "ha_errori": false
+    },
     {
       "ora": "23:18",
       "titolo": "Appartamento Piano Terra Favara",
